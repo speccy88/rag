@@ -25,6 +25,8 @@ Granite FP32 is the preferred measured semantic profile. Unfiltered BM25 covered
 
 The low-memory and offline emergency profiles can use SQLite BM25 with deterministic answers. French and mixed-language profiles can enable Granite, retaining original excerpts. English can use BM25 or Granite with the same UI. Use the packaged product's own Windows acceptance and parity evidence for shipped configuration.
 
+The reranking development slice had 24 answerable questions with frozen synthetic candidates. At depth 10 the disabled list hit 23/24 in the first five, versus 24/24 for each cross-encoder. English MS MARCO MiniLM L6 improved Hit@1 from 18/24 to 21/24, with a pooled median forward time of approximately 131 ms. The multilingual cross-encoder reached 19/24 Hit@1 and approximately 617 ms median forward time. See the individual language groups in the comparison report. The small gains and observed runtime cost leave reranking optional.
+
 ## Generation and answer quality
 
 All six required GGUF comparisons returned tokens on the Windows CPU build. Four used Q4_K_M, and both official Qwen3 Q8_0 exports were run. llama.cpp was launched with zero GPU layers and one generation slot, two inference threads, context 2048 and prompt cache disabled. Qwen3 reasoning was set off. Each model received the same six fixed-evidence industrial fixtures twice when warm, with greedy decoding, seed 874 and a cap of 128 output tokens. Record files contain the raw evidence fixture SHA, TTFT, separate prompt/decode rates, peak process working set and generated text.
@@ -34,6 +36,8 @@ A manual read of the synthetic outputs found that Qwen3-1.7B Q4_K_M retained the
 The native Windows CPU wheel of ONNX Runtime GenAI 0.12.2 ran the pinned community SmolLM2 INT4 CPU conversion. The package explicitly used its CPU default and reported `CPU` as the model device. The conversion also copied misleading document text and occasionally hallucinated a citation ID, so its success establishes runtime compatibility. LFM2.5-1.2B-Instruct was excluded from the corporate candidate pack because its publisher conditions commercial use on the deployer's annual revenue, which was unavailable. The optional DistilCamemBERT alternative is CC BY-NC-SA 3.0 and was excluded. These exclusions leave all required unrestricted generation and QA candidates available for comparison.
 
 ONNX QA spans are limited to context token offsets, scored on overlapping windows and deduplicated by original character span. A null margin is reported as an uncalibrated ranking signal. The SQuAD v1 DistilBERT result may provide a plausible span for unanswerable input. QAmembert must retain CATIE's attribution and DOI 10.57967/hf/0821. Deepset MiniLM uses the published CC BY 4.0 terms and attribution.
+
+Each QA candidate ran against the same 40 fixed-evidence development cases, with 30 answerable questions and 10 negatives. Development-only null-margin calibration observed 4/10 correct abstentions for DistilBERT, 8/10 for deepset, and 10/10 for QAmembert. The same settings incorrectly abstained on 10/30, 18/30 and 14/30 answerable questions respectively. These aggregate development counts include designated language stress cases. `experiments/results/qa-calibration-initial.json` contains the language breakdown and threshold. The calibration is a research profile.
 
 ## References
 

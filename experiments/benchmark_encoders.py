@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import argparse
-import contextlib
 import gc
 import inspect
 import json
@@ -460,6 +459,8 @@ def run_model(write, model, args):
         if repo in LEADING_OPENVINO:
             backend_names.append("openvino-fp32")
     spec = contract(repo, role, folder, tokenizer)
+    if role == "embedding" and args.max_window_tokens:
+        spec["limit"] = min(spec["limit"], args.max_window_tokens)
     reference_results = {}
     for backend_name in backend_names:
         if args.backends and backend_name not in args.backends:
@@ -471,6 +472,7 @@ def run_model(write, model, args):
         try:
             if is_static:
                 adapter, artifact, provider, opsets = make_static(model, backend_name, args)
+                adapter.spec = spec
                 variant = {}
             else:
                 backend = TransformerBackend(repo, role, folder, backend_name, args.threads, tokenizer)
@@ -564,6 +566,7 @@ if __name__ == "__main__":
     parser.add_argument("--labels", type=Path)
     parser.add_argument("--split", choices=("dev", "test", "all"), default="dev")
     parser.add_argument("--origin", choices=("all", "synthetic"), default="all")
+    parser.add_argument("--max-window-tokens", type=int, choices=(128, 256, 512))
     main(parser.parse_args())
 
 
