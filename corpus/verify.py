@@ -44,6 +44,7 @@ def verify():
     split_manifest = load("splits.json")
     assert digest(ROOT / "labels.jsonl") == split_manifest["labels_sha256"]
     assert len(labels) == len({row["id"] for row in labels}) == 240
+    assert len({row["question"] for row in labels}) == len(labels)
     assert not set(split_manifest["families"]["dev"]) & set(split_manifest["families"]["test"])
     for split in ("dev", "test"):
         assert sum(row["split"] == split and not row["answerable"] for row in labels) == 20

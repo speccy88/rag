@@ -1,12 +1,41 @@
 """Create local malformed, encrypted and Unicode-path acceptance fixtures."""
 
 import argparse
+from io import BytesIO
 from pathlib import Path
 
 from pypdf import PdfReader, PdfWriter
+from pypdf.constants import PageLabelStyle
+from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parent
 FIXTURE_PASSWORD = "warehouse-test-only"
+
+
+def write_bookmarked_pdf(path):
+    memory = BytesIO()
+    printout = canvas.Canvas(memory, invariant=True)
+    printout.drawString(45, 760, "Introduction — Capteur U-4421 et registre de l’atelier.")
+    printout.drawString(45, 55, "i")
+    printout.showPage()
+    printout.drawString(45, 760, "Étalonnage de la pompe — Pression de contrôle de 7,1 bar.")
+    printout.drawString(45, 55, "Annex-7")
+    printout.showPage()
+    printout.save()
+
+    output = PdfWriter()
+    for page in PdfReader(memory).pages:
+        output.add_page(page)
+    output.set_page_label(0, 0, style=PageLabelStyle.LOWERCASE_ROMAN, start=1)
+    output.set_page_label(1, 1, style=PageLabelStyle.DECIMAL, prefix="Annex-", start=7)
+    parent = output.add_outline_item("Guide d’atelier", 0)
+    output.add_outline_item("Introduction", 0, parent=parent)
+    chapter = output.add_outline_item("Annexes", 1, parent=parent)
+    output.add_outline_item("Étalonnage de la pompe", 1, parent=chapter)
+    output.write(path)
+    written = PdfReader(path)
+    assert written.page_labels == ["i", "Annex-7"]
+    assert written.outline[1][2][0].title == "Étalonnage de la pompe"
 
 
 def main():
@@ -27,6 +56,7 @@ def main():
     (args.output / "image illisible.png").write_bytes(b"truncated fixture\n")
     (args.output / "Réglage été à Québec 2025.txt").write_text(
         "Poste U-4421. Le seuil d’arrêt relevé est de 7,1 bar à 20 °C.\n", encoding="utf-8", newline="\n")
+    write_bookmarked_pdf(args.output / "repères de pagination.pdf")
     print(f"Wrote acceptance fixtures to {args.output}")
 
 

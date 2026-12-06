@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
+Loading weights:  11%|#1        | 87/770 [00:00<00:00, 762.83it/s]
+Loading weights:  54%|#####4    | 417/770 [00:00<00:00, 2157.54it/s]
+Loading weights: 100%|##########| 770/770 [00:00<00:00, 3257.64it/s]
+docling transfer R2 fr.pdf page 1: measured [{'elapsed_ms': 42532.50579989981, 'iteration': 0, 'tables': 0, 'markers_present': [True, True, True, True, False], 'extraction_characters': 670, 'text_sha256': '56546f8faa75235d1603e071b96d9cb1c2f659312e07902ad79c11f7c6f7665c'}, {'elapsed_ms': 2632.9206000082195, 'iteration': 1, 'tables': 0, 'markers_present': [True, True, True, True, False], 'extraction_characters': 670, 'text_sha256': '56546f8faa75235d1603e071b96d9cb1c2f659312e07902ad79c11f7c6f7665c'}, {'elapsed_ms': 2658.8550000451505, 'iteration': 2, 'tables': 0, 'markers_present': [True, True, True, True, False], 'extraction_characters': 670, 'text_sha256': '56546f8faa75235d1603e071b96d9cb1c2f659312e07902ad79c11f7c6f7665c'}]

@@ -1,0 +1,229 @@
+{
+  "backend": "pdfpig",
+  "device": "CPU",
+  "pages_measured": 4,
+  "pages_planned": 4,
+  "markers_found": 19,
+  "markers_planned": 19,
+  "warm_median_ms": 186.637,
+  "warm_samples": 8,
+  "cases": [
+    {
+      "source": "transfer R2 fr.pdf",
+      "source_sha256": "63ef3bdafaee57dbb5c3197112a5a11cf81853ed62487ff3f4f290c87bd5a5ff",
+      "physical_page": 1,
+      "marker_count": 5,
+      "status": "measured",
+      "runs": [
+        {
+          "iteration": 0,
+          "elapsed_ms": 1159.1612,
+          "words": 110,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 651,
+          "text_sha256": "04437d014d78463d2ba4a4930c1a1f396a870034a026059757bf3595e408a618"
+        },
+        {
+          "iteration": 1,
+          "elapsed_ms": 4.8379,
+          "words": 110,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 651,
+          "text_sha256": "04437d014d78463d2ba4a4930c1a1f396a870034a026059757bf3595e408a618"
+        },
+        {
+          "iteration": 2,
+          "elapsed_ms": 3.3461,
+          "words": 110,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 651,
+          "text_sha256": "04437d014d78463d2ba4a4930c1a1f396a870034a026059757bf3595e408a618"
+        }
+      ]
+    },
+    {
+      "source": "acs355-quick-guide-en.pdf",
+      "source_sha256": "cdeab36fce20aa52e2495c9192cf0bcbf7eee4863349877382c30ea2e257101a",
+      "physical_page": 2,
+      "marker_count": 5,
+      "status": "measured",
+      "runs": [
+        {
+          "iteration": 0,
+          "elapsed_ms": 1924.9005,
+          "words": 3098,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 18397,
+          "text_sha256": "2cf7cfab2856c326092b0b5f8f617d013828184a48ec8c9e115eed0bff64eca5"
+        },
+        {
+          "iteration": 1,
+          "elapsed_ms": 525.2694,
+          "words": 3098,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 18397,
+          "text_sha256": "2cf7cfab2856c326092b0b5f8f617d013828184a48ec8c9e115eed0bff64eca5"
+        },
+        {
+          "iteration": 2,
+          "elapsed_ms": 426.615,
+          "words": 3098,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 18397,
+          "text_sha256": "2cf7cfab2856c326092b0b5f8f617d013828184a48ec8c9e115eed0bff64eca5"
+        }
+      ]
+    },
+    {
+      "source": "ti-lm358.pdf",
+      "source_sha256": "122f7f758102187e208c90cdae82e1a07d24ec0942c6f15758bbd6c3e0a38248",
+      "physical_page": 10,
+      "marker_count": 5,
+      "status": "measured",
+      "runs": [
+        {
+          "iteration": 0,
+          "elapsed_ms": 1395.8289,
+          "words": 653,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 2596,
+          "text_sha256": "f28553bdf9d3e27e5d1d2f20428c033dfb39d192557890f2576cc0f76575cb22"
+        },
+        {
+          "iteration": 1,
+          "elapsed_ms": 213.4469,
+          "words": 653,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 2596,
+          "text_sha256": "f28553bdf9d3e27e5d1d2f20428c033dfb39d192557890f2576cc0f76575cb22"
+        },
+        {
+          "iteration": 2,
+          "elapsed_ms": 191.3222,
+          "words": 653,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 2596,
+          "text_sha256": "f28553bdf9d3e27e5d1d2f20428c033dfb39d192557890f2576cc0f76575cb22"
+        }
+      ]
+    },
+    {
+      "source": "atv320-installation-fr.pdf",
+      "source_sha256": "422a8d5cff59811b7aa746679c9198b053ac3db96e8db997589f36e726be7753",
+      "physical_page": 16,
+      "marker_count": 4,
+      "status": "measured",
+      "runs": [
+        {
+          "iteration": 0,
+          "elapsed_ms": 1323.1875,
+          "words": 302,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 2756,
+          "text_sha256": "02e041a4f69f8a6af406a32a54a2bb2bf6d9c0c3b0b61e993d8d2a9d2925ac1a"
+        },
+        {
+          "iteration": 1,
+          "elapsed_ms": 111.4968,
+          "words": 302,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 2756,
+          "text_sha256": "02e041a4f69f8a6af406a32a54a2bb2bf6d9c0c3b0b61e993d8d2a9d2925ac1a"
+        },
+        {
+          "iteration": 2,
+          "elapsed_ms": 181.9518,
+          "words": 302,
+          "tables": 0,
+          "markers_present": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "extraction_characters": 2756,
+          "text_sha256": "02e041a4f69f8a6af406a32a54a2bb2bf6d9c0c3b0b61e993d8d2a9d2925ac1a"
+        }
+      ]
+    }
+  ],
+  "dependency_versions": {
+    "PdfPig": "0.1.16",
+    "runtime": ".NET 10"
+  }
+}

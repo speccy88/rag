@@ -1,0 +1,23 @@
+
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
+Loading weights:   2%|1         | 12/770 [00:00<00:06, 114.75it/s]
+Loading weights:   4%|3         | 27/770 [00:00<00:06, 115.24it/s]
+Loading weights:  16%|#5        | 122/770 [00:00<00:01, 389.59it/s]
+Loading weights:  30%|##9       | 230/770 [00:00<00:00, 617.33it/s]
+Loading weights:  38%|###8      | 295/770 [00:00<00:00, 608.18it/s]
+Loading weights: 100%|##########| 770/770 [00:00<00:00, 1190.32it/s]
+docling case 1 repetition 1 elapsed 63703.0 ms
+docling case 1 repetition 2 elapsed 21045.9 ms
+docling case 1 repetition 3 elapsed 27679.7 ms
+docling transfer R2 fr.pdf page 1: measured [{'elapsed_ms': 63702.99389993306, 'iteration': 0, 'conversion_status': 'success', 'tables': 0, 'markers_present': [True, True, True, True, False], 'extraction_characters': 670, 'text_sha256': '56546f8faa75235d1603e071b96d9cb1c2f659312e07902ad79c11f7c6f7665c'}, {'elapsed_ms': 21045.9387000883, 'iteration': 1, 'conversion_status': 'success', 'tables': 0, 'markers_present': [True, True, True, True, False], 'extraction_characters': 670, 'text_sha256': '56546f8faa75235d1603e071b96d9cb1c2f659312e07902ad79c11f7c6f7665c'}, {'elapsed_ms': 27679.741300060414, 'iteration': 2, 'conversion_status': 'success', 'tables': 0, 'markers_present': [True, True, True, True, False], 'extraction_characters': 670, 'text_sha256': '56546f8faa75235d1603e071b96d9cb1c2f659312e07902ad79c11f7c6f7665c'}]
+Document processing time (120.062s) exceeded timeout of 120.000s
+Stage table failed for run 4: Stage table stopped during its model call
+Traceback (most recent call last):
+  File "C:\Users\fred_\Documents\Codex\2026-12-06\windows-11-cpu-knowledge-base-implementation\corpus\.docling-venv\Lib\site-packages\docling\pipeline\standard_pdf_pipeline.py", line 392, in _process_batch
+    processed_pages = self._run_model(good[0].conv_res, pages)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fred_\Documents\Codex\2026-12-06\windows-11-cpu-knowledge-base-implementation\corpus\.docling-venv\Lib\site-packages\docling\pipeline\standard_pdf_pipeline.py", line 287, in _run_model
+    raise RuntimeError(f"Stage {self.name} stopped during its model call")
+RuntimeError: Stage table stopped during its model call
+Document processing timeout: reading-order separator extraction exceeded its time budget. Pages processed after the budget ran out fall back to the pre-separator reading order.
+docling case 3 repetition 1 elapsed 121641.7 ms
