@@ -1,0 +1,734 @@
+[
+  {
+    "role": "embedding",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 30,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 30,
+    "labelled_rows": 678,
+    "evidence": [
+      "results/corpus-dev-synthetic-v2.jsonl",
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 30,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 678,
+    "evidence": [
+      "results/corpus-dev-synthetic-v2.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "mit",
+    "source_url": "https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 30,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "mit",
+    "source_url": "https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 678,
+    "evidence": [
+      "results/corpus-dev-synthetic-v2.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": [
+      {
+        "run": "encoder-first",
+        "detail": "KeyError: 'token_type_ids'"
+      }
+    ]
+  },
+  {
+    "role": "embedding",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "mit",
+    "source_url": "https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-follow-up.jsonl"
+    ],
+    "failed_attempts": [
+      {
+        "run": "encoder-first",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\fred_\\\\Documents\\\\Codex\\\\2026-12-06\\\\windows-11-cpu-knowledge-base-implementation\\\\experiments\\\\cache\\\\models\\\\multilingual-e5-small\\\\onnx\\\\u8u8-matmul.partial.onnx'"
+      },
+      {
+        "run": "encoders-all",
+        "detail": "FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\Users\\\\fred_\\\\Documents\\\\Codex\\\\2026-12-06\\\\windows-11-cpu-knowledge-base-implementation\\\\experiments\\\\cache\\\\models\\\\multilingual-e5-small\\\\onnx\\\\u8u8-matmul.partial.onnx'"
+      }
+    ]
+  },
+  {
+    "role": "embedding",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "mit",
+    "source_url": "https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "backend": "openvino-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": [
+      {
+        "run": "encoder-first",
+        "detail": "KeyError: 'token_type_ids'"
+      }
+    ]
+  },
+  {
+    "role": "embedding",
+    "model": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "license": "mit",
+    "source_url": "https://huggingface.co/intfloat/multilingual-e5-base/tree/d128750597153bb5987e10b1c3493a34e5a4502a",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "license": "mit",
+    "source_url": "https://huggingface.co/intfloat/multilingual-e5-base/tree/d128750597153bb5987e10b1c3493a34e5a4502a",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 678,
+    "evidence": [
+      "results/corpus-dev-synthetic-v2.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "license": "mit",
+    "source_url": "https://huggingface.co/intfloat/multilingual-e5-base/tree/d128750597153bb5987e10b1c3493a34e5a4502a",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "minishlab/potion-multilingual-128M",
+    "revision": "73908c3438cf03b6a01bcb9611d62b23d0726f08",
+    "license": "mit",
+    "source_url": "https://huggingface.co/minishlab/potion-multilingual-128M/tree/73908c3438cf03b6a01bcb9611d62b23d0726f08",
+    "backend": "static-native",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 678,
+    "evidence": [
+      "results/corpus-dev-synthetic-v2.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "ibm-granite/granite-embedding-107m-multilingual",
+    "revision": "d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/ibm-granite/granite-embedding-107m-multilingual/tree/d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "ibm-granite/granite-embedding-107m-multilingual",
+    "revision": "d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/ibm-granite/granite-embedding-107m-multilingual/tree/d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 678,
+    "evidence": [
+      "results/corpus-dev-synthetic-v2.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "ibm-granite/granite-embedding-107m-multilingual",
+    "revision": "d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/ibm-granite/granite-embedding-107m-multilingual/tree/d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "embedding",
+    "model": "minishlab/potion-multilingual-128m-onnx",
+    "revision": "3766c5fca8a199c3d6801461f289f4459719ba31",
+    "license": "mit",
+    "source_url": "https://huggingface.co/minishlab/potion-multilingual-128m-onnx/tree/3766c5fca8a199c3d6801461f289f4459719ba31",
+    "backend": "static-onnx",
+    "status": "measured",
+    "samples": 15,
+    "labelled_rows": 678,
+    "evidence": [
+      "results/corpus-dev-synthetic-v2.jsonl",
+      "results/encoders-follow-up.jsonl"
+    ],
+    "failed_attempts": [
+      {
+        "run": "encoders-all",
+        "detail": "ValueError: Tokenizer class TokenizersBackend does not exist or is not currently imported."
+      }
+    ]
+  },
+  {
+    "role": "genai",
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "revision": "b9d816ab510f9a28dca37cb182e9da8b0226e13c",
+    "license": "other",
+    "source_url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/tree/b9d816ab510f9a28dca37cb182e9da8b0226e13c",
+    "backend": "all",
+    "status": "license-restricted",
+    "finding": "LFM Open License v1.0 section 5 conditions commercial rights on the annual revenue threshold. Eligible organization status was not established."
+  },
+  {
+    "role": "qa",
+    "model": "distilbert/distilbert-base-cased-distilled-squad",
+    "revision": "564e9b582944a57a3e586bbb98fd6f0a4118db7f",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad/tree/564e9b582944a57a3e586bbb98fd6f0a4118db7f",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "distilbert/distilbert-base-cased-distilled-squad",
+    "revision": "564e9b582944a57a3e586bbb98fd6f0a4118db7f",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad/tree/564e9b582944a57a3e586bbb98fd6f0a4118db7f",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 40,
+    "evidence": [
+      "results/corpus-qa-dev.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "distilbert/distilbert-base-cased-distilled-squad",
+    "revision": "564e9b582944a57a3e586bbb98fd6f0a4118db7f",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad/tree/564e9b582944a57a3e586bbb98fd6f0a4118db7f",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "deepset/minilm-uncased-squad2",
+    "revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "license": "cc-by-4.0",
+    "source_url": "https://huggingface.co/deepset/minilm-uncased-squad2/tree/934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "deepset/minilm-uncased-squad2",
+    "revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "license": "cc-by-4.0",
+    "source_url": "https://huggingface.co/deepset/minilm-uncased-squad2/tree/934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 40,
+    "evidence": [
+      "results/corpus-qa-dev.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "deepset/minilm-uncased-squad2",
+    "revision": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "license": "cc-by-4.0",
+    "source_url": "https://huggingface.co/deepset/minilm-uncased-squad2/tree/934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "CATIE-AQ/QAmembert",
+    "revision": "dd4f267d69ce996ee0e28df39bdc7c0bfa903aed",
+    "license": "mit",
+    "source_url": "https://huggingface.co/CATIE-AQ/QAmembert/tree/dd4f267d69ce996ee0e28df39bdc7c0bfa903aed",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "CATIE-AQ/QAmembert",
+    "revision": "dd4f267d69ce996ee0e28df39bdc7c0bfa903aed",
+    "license": "mit",
+    "source_url": "https://huggingface.co/CATIE-AQ/QAmembert/tree/dd4f267d69ce996ee0e28df39bdc7c0bfa903aed",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 40,
+    "evidence": [
+      "results/corpus-qa-dev.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "CATIE-AQ/QAmembert",
+    "revision": "dd4f267d69ce996ee0e28df39bdc7c0bfa903aed",
+    "license": "mit",
+    "source_url": "https://huggingface.co/CATIE-AQ/QAmembert/tree/dd4f267d69ce996ee0e28df39bdc7c0bfa903aed",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 8,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "qa",
+    "model": "cmarkea/distilcamembert-base-qa",
+    "revision": "ac8d404abbc3f0fc2651625a460d06b4e12fbd88",
+    "license": "cc-by-nc-sa-3.0",
+    "source_url": "https://huggingface.co/cmarkea/distilcamembert-base-qa/tree/ac8d404abbc3f0fc2651625a460d06b4e12fbd88",
+    "backend": "all",
+    "status": "license-restricted",
+    "finding": "Publisher license CC BY-NC-SA excludes ordinary workplace use."
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/ms-marco-MiniLM-L2-v2",
+    "revision": "1b5cd67b15209f24824c50370e0397743aa9b787",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L2-v2/tree/1b5cd67b15209f24824c50370e0397743aa9b787",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 12,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/ms-marco-MiniLM-L2-v2",
+    "revision": "1b5cd67b15209f24824c50370e0397743aa9b787",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L2-v2/tree/1b5cd67b15209f24824c50370e0397743aa9b787",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 12,
+    "labelled_rows": 102,
+    "evidence": [
+      "results/corpus-rerank-dev.jsonl",
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/ms-marco-MiniLM-L2-v2",
+    "revision": "1b5cd67b15209f24824c50370e0397743aa9b787",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L2-v2/tree/1b5cd67b15209f24824c50370e0397743aa9b787",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 12,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/ms-marco-MiniLM-L2-v2",
+    "revision": "1b5cd67b15209f24824c50370e0397743aa9b787",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L2-v2/tree/1b5cd67b15209f24824c50370e0397743aa9b787",
+    "backend": "openvino-fp32",
+    "status": "measured",
+    "samples": 12,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoder-first.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/tree/233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 6,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/tree/233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 6,
+    "labelled_rows": 102,
+    "evidence": [
+      "results/corpus-rerank-dev.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/tree/233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 6,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1/tree/1427fd652930e4ba29e8149678df786c240d8825",
+    "backend": "pytorch-fp32",
+    "status": "measured",
+    "samples": 6,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1/tree/1427fd652930e4ba29e8149678df786c240d8825",
+    "backend": "onnx-fp32",
+    "status": "measured",
+    "samples": 6,
+    "labelled_rows": 102,
+    "evidence": [
+      "results/corpus-rerank-dev.jsonl",
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1/tree/1427fd652930e4ba29e8149678df786c240d8825",
+    "backend": "onnx-int8",
+    "status": "measured",
+    "samples": 6,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "reranking",
+    "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/cross-encoder/mmarco-mMiniLMv2-L12-H384-v1/tree/1427fd652930e4ba29e8149678df786c240d8825",
+    "backend": "openvino-fp32",
+    "status": "measured",
+    "samples": 6,
+    "labelled_rows": 0,
+    "evidence": [
+      "results/encoders-all.jsonl"
+    ],
+    "failed_attempts": []
+  },
+  {
+    "role": "genai",
+    "model": "gianlucamazza/SmolLM2-360M-Instruct-ort-genai-int4-cpu",
+    "revision": "53249cb8b337c03eff5a97d25ae8f000e7042e00",
+    "license": "apache-2.0",
+    "source_url": "https://huggingface.co/gianlucamazza/SmolLM2-360M-Instruct-ort-genai-int4-cpu/tree/53249cb8b337c03eff5a97d25ae8f000e7042e00",
+    "backend": "ORT GenAI Windows CPU INT4",
+    "status": "measured",
+    "evidence": [
+      "results/genai-cpu-win.jsonl"
+    ],
+    "samples": 12
+  },
+  {
+    "role": "generation",
+    "status": "measured",
+    "model": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "license": "Apache-2.0",
+    "sha256": "9acfc1e001311f34b4252001b626f2e466d592a42065f66571bff3790d4e1b14",
+    "backend": "llama.cpp b12977 Q4_K_M",
+    "samples": 12,
+    "source_url": "https://huggingface.co/bartowski/Qwen_Qwen3-0.6B-GGUF/tree/60b85c0e3d8fe0f6474f406922a26d12aca4550d",
+    "evidence": [
+      "results/generation-q4-small/generation.jsonl"
+    ]
+  },
+  {
+    "role": "generation",
+    "status": "measured",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "license": "Apache-2.0",
+    "sha256": "72c5c3cb38fa32d5256e2fe30d03e7a64c6c79e668ad84057e3bd66e250b24fb",
+    "backend": "llama.cpp b12977 Q4_K_M",
+    "samples": 12,
+    "source_url": "https://huggingface.co/bartowski/Qwen_Qwen3-1.7B-GGUF/tree/dcb19155b962dbb6389f4691a982043a8e651022",
+    "evidence": [
+      "results/generation-q4-other/generation.jsonl"
+    ]
+  },
+  {
+    "role": "generation",
+    "status": "measured",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "Apache-2.0",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "backend": "llama.cpp b12977 Q4_K_M",
+    "samples": 12,
+    "source_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "evidence": [
+      "results/generation-q4-other/generation.jsonl"
+    ]
+  },
+  {
+    "role": "generation",
+    "status": "measured",
+    "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "license": "Apache-2.0",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "backend": "llama.cpp b12977 Q4_K_M",
+    "samples": 12,
+    "source_url": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/tree/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "evidence": [
+      "results/generation-q4-other/generation.jsonl"
+    ]
+  },
+  {
+    "role": "generation",
+    "status": "measured",
+    "model": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "license": "Apache-2.0",
+    "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+    "backend": "llama.cpp b12977 Q8_0",
+    "samples": 12,
+    "source_url": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/tree/23749fefcc72300e3a2ad315e1317431b06b590a",
+    "evidence": [
+      "results/generation-q8/generation.jsonl"
+    ]
+  },
+  {
+    "role": "generation",
+    "status": "measured",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "license": "Apache-2.0",
+    "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+    "backend": "llama.cpp b12977 Q8_0",
+    "samples": 12,
+    "source_url": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/tree/90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+    "evidence": [
+      "results/generation-q8/generation.jsonl"
+    ]
+  }
+]

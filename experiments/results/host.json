@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-06T18:48:41.2050600-05:00",
+  "windows": {
+    "Caption": "Microsoft Windows 11 Pro",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300",
+    "OSArchitecture": "64-bit"
+  },
+  "cpu": {
+    "Name": "Intel(R) Core(TM) i5-9500T CPU @ 2.20GHz",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 6
+  },
+  "physical_memory_bytes": 16943194112,
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "avx": true,
+  "avx2": true,
+  "fma": true,
+  "avx512f": false,
+  "avx_vnni": false,
+  "system_storage": {
+    "FriendlyName": "CUSU CV3500Q 1TB",
+    "MediaType": "SSD",
+    "BusType": "NVMe",
+    "Size": 1024209543168
+  }
+}

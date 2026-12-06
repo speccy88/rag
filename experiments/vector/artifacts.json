@@ -1,0 +1,26 @@
+{
+  "sqlite-vec": {
+    "release": "v0.1.9",
+    "license": "MIT OR Apache-2.0",
+    "url": "https://github.com/asg017/sqlite-vec/releases/download/v0.1.9/sqlite-vec-0.1.9-loadable-windows-x86_64.tar.gz",
+    "archiveSha256": "51581189d52066b4dfc6631f6d7a3eab7dedc2260656ab09ca97ab3fb8165983",
+    "member": "vec0.dll",
+    "dllSha256": "fcf98662a7ad9dce394b96a88f91032047823831b951c76636787c312a6476e6"
+  },
+  "sqlite-vector": {
+    "release": "1.2.0",
+    "license": "Apache-2.0",
+    "url": "https://github.com/sqliteai/sqlite-vector/releases/download/1.2.0/vector-windows-x86_64-1.2.0.zip",
+    "archiveSha256": "bac76b4470c5fad62a4f5d78fd209239a8e98181519e0214a05ef1b595095412",
+    "member": "vector.dll",
+    "dllSha256": "2d48bd00e48382f9162cc3dfb956d513c1c51055bb5956852245bfb1d146cfa0"
+  },
+  "vectorlite": {
+    "release": "v0.2.0",
+    "license": "Apache-2.0",
+    "url": "https://github.com/1yefuwang1/vectorlite/releases/download/v0.2.0/vectorlite_py-0.2.0-py3-none-win_amd64.whl",
+    "archiveSha256": "a9a7c78960c3ed9567c3d836f2727f9ad4a124cc2c44eaa5b3e687db8eeeef00",
+    "member": "vectorlite_py/vectorlite.dll",
+    "dllSha256": "67ac35297f9d2e08d9d733700e559898fc8f89b08d9f16cfac6e8fc44d3fcda4"
+  }
+}

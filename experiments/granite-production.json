@@ -1,0 +1,66 @@
+{
+  "id": "granite-embedding-107m-multilingual",
+  "repo": "ibm-granite/granite-embedding-107m-multilingual",
+  "revision": "d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
+  "role": "embedding",
+  "language": "en,fr",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "remote": null,
+      "file": "model.onnx",
+      "cache_path": "cache/encoders/ibm-granite--granite-embedding-107m-multilingual/onnx/model.onnx",
+      "sha256": "bdf4d61d7a42bb70de48e220f55c8141be8d516045d79601a3a13f7a499e7b73",
+      "bytes": 427488219
+    },
+    {
+      "remote": "tokenizer.json",
+      "file": "tokenizer.json",
+      "cache_path": "cache/encoders/ibm-granite--granite-embedding-107m-multilingual/tokenizer.json",
+      "sha256": "7fc9e475f2ac473f070052d92b0c46ec2b91d9cd672935feb6fd837a65d33f78",
+      "bytes": 9081382
+    },
+    {
+      "remote": "sentencepiece.bpe.model",
+      "file": "sentencepiece.bpe.model",
+      "cache_path": "cache/encoders/ibm-granite--granite-embedding-107m-multilingual/sentencepiece.bpe.model",
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "bytes": 5069051
+    },
+    {
+      "remote": "config.json",
+      "file": "config.json",
+      "cache_path": "cache/encoders/ibm-granite--granite-embedding-107m-multilingual/config.json",
+      "sha256": "aa3b6a5d1d6efeacdb844fb8ba773556463af2195003ad5e70a6f014d11be9cf",
+      "bytes": 697
+    },
+    {
+      "remote": "1_Pooling/config.json",
+      "file": "1_Pooling/config.json",
+      "cache_path": "cache/encoders/ibm-granite--granite-embedding-107m-multilingual/1_Pooling/config.json",
+      "sha256": "7fae3727656cff4a760964a58f1e4b31695c97c75d2e26346df32a87d494bbca",
+      "bytes": 191
+    },
+    {
+      "remote": "sentence_bert_config.json",
+      "file": "sentence_bert_config.json",
+      "cache_path": "cache/encoders/ibm-granite--granite-embedding-107m-multilingual/sentence_bert_config.json",
+      "sha256": "ed20daeb5b882c3e1f116ce7b3d53e6643d11063aa9baaa31f5ae91770cfad8f",
+      "bytes": 54
+    }
+  ],
+  "pooling": "cls",
+  "dimensions": 384,
+  "max_tokens": 512,
+  "l2_normalize": true,
+  "query_prefix": "",
+  "passage_prefix": "",
+  "onnx": {
+    "source": "local PyTorch FP32 export",
+    "opset": 17,
+    "transformers": "4.57.3",
+    "pytorch": "2.9.1+cpu",
+    "source_safetensors_sha256": "ae6f20cc5dc433041118c900b652d87532e1335dade78c37765f0b94d1161283",
+    "entry_point": "experiments/benchmark_encoders.py export_onnx"
+  }
+}

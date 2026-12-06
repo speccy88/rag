@@ -1,0 +1,11 @@
+{
+  "event": "paused-resource-pressure",
+  "timestamp": "2026-12-06T18:53:59.8044564-05:00",
+  "free_physical_bytes": 1928867840,
+  "free_virtual_bytes": 7320498176,
+  "python_pid": 37664,
+  "llama_process_ids": [
+    40540
+  ],
+  "reason": "Paused supplemental corpus generation to free memory for active Granite and E5 full corpus runs. All six fixed-evidence GGUF variants were measured earlier."
+}

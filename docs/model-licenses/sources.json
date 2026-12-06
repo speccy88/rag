@@ -1,0 +1,47 @@
+[
+  {
+    "file": "llama.cpp-MIT.txt",
+    "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b12977/LICENSE"
+  },
+  {
+    "file": "Apache-2.0.txt",
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/LICENSE"
+  },
+  {
+    "file": "E5-small-model-card.md",
+    "sha256": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c",
+    "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md"
+  },
+  {
+    "file": "Granite-model-card.md",
+    "sha256": "965ca920eeee9d263046d84173264d6bc1e2cd922c00d2c5d501a1a9d4e20a79",
+    "url": "https://huggingface.co/ibm-granite/granite-embedding-107m-multilingual/resolve/d6cffd338414d6a1c1f5decfad5fec62eebc90d5/README.md"
+  },
+  {
+    "file": "SmolLM2-model-card.md",
+    "sha256": "6b88794416ac9da8f254ebb0bec228967a2bdd0badf9a2853863928b25facd95",
+    "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/resolve/a10cc1512eabd3dde888204e902eca88bddb4951/README.md"
+  },
+  {
+    "file": "Qwen3-06B-conversion.md",
+    "sha256": "8aa57e7250d096d75f663c62e7a90a28364a01e05fdff7cd6662c0fc030102cf",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-0.6B-GGUF/resolve/60b85c0e3d8fe0f6474f406922a26d12aca4550d/README.md"
+  },
+  {
+    "file": "Qwen3-17B-conversion.md",
+    "sha256": "6c03418b13c55fda53e187433556a3db372c23a6776906c870fc6df5b30aa4f5",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-1.7B-GGUF/resolve/dcb19155b962dbb6389f4691a982043a8e651022/README.md"
+  },
+  {
+    "file": "SmolLM2-conversion.md",
+    "sha256": "dbe976566f5d39b796c7eb44cf08b8d4f3338eedbdf842a4976804df74106d2d",
+    "url": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/README.md"
+  },
+  {
+    "file": "LFM-Open-License-1.0.txt",
+    "sha256": "61d7e939a05911c765b7e98ffaa1ab5ca6c0174a65350766c25cb10197d19fc8",
+    "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/resolve/b9d816ab510f9a28dca37cb182e9da8b0226e13c/LICENSE"
+  }
+]

@@ -1,0 +1,11 @@
+# CPU experiment plan
+
+Host: native Windows x64, Intel Core i5-9500T (six physical/logical cores), 16 GiB installed. Capture exact build, power scheme and runtime versions with each run. Benchmarks use only CPUExecutionProvider, PyTorch CPU wheels and the official llama.cpp Windows CPU build with explicit zero GPU offload.
+
+1. Verify pinned artifacts and run bilingual industrial fixtures on every candidate. Preserve per-candidate errors and input tokens. Provision E5-small FP32 and four Q4 generation artifacts first.
+2. Evaluate exact-cosine retrieval with the same corpus/windows and split for all embedding spaces. Run PyTorch FP32, ONNX FP32 and INT8 inference parity and timing; run static Potion native and ONNX. Use two initial CPU threads, then 1/2/4/6 for selected finalists. Unavailable artifacts, native wheels or failures are reported separately from missing measurements.
+3. Rerank the same frozen corpus candidates with three encoders including disabled, then examine depths 5/10/20 on the strongest measured candidate. Evaluate three QA candidates on shared language-matched/fixed evidence and separately cross-language, recording null score, offsets and span text. Development-only calibration precedes holdout.
+4. Run all four Q4_K_M generators, both required official Q8_0 exports and a bounded ORT GenAI CPU attempt. Start at 2 threads, one generation per process, common evidence and 128 new tokens. Retain every output and prompt/decode/TTFT timings. Cross-language tests of English-only models are exploratory. Fixed evidence is evaluated first.
+5. Report language group, evidence availability, and eligible denominators. Avoid tuning on held-out. Document tests that remain outside a run. Synthetic fixtures report quality separately from public sources; smoke fixtures prove startup and basic inference only.
+
+Initial finite quick run: five tokenizer/encoder probes with three warm repeats, six QA inputs, six generation cases with two warm repeats, and one 1/2/4/6 sweep for E5-small. Corpus comparison uses one frozen development pass and one frozen held-out pass for a selected profile. Full comparisons require the full labelled corpus and separate run records. Raw outputs are retained in `experiments/results`.
