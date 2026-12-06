@@ -1,0 +1,69 @@
+{
+  "title": "R-1191 — Return header",
+  "documentId": "return-en",
+  "family": "return",
+  "language": "en",
+  "revision": "R2",
+  "superseded": false,
+  "date": "2025-05-19",
+  "equipment": [
+    "R-1191"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "2.7",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "R-1191",
+      "verification": "verified",
+      "section": "Nominal pressure",
+      "page": 1,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    },
+    {
+      "key": "High cutoff",
+      "value": "3.6",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "R-1191",
+      "verification": "verified",
+      "section": "High cutoff",
+      "page": 1,
+      "cell": null,
+      "aliases": [
+        "shutdown threshold",
+        "seuil d’arrêt"
+      ]
+    },
+    {
+      "key": "Temperature",
+      "value": "-11",
+      "unit": "°C",
+      "conditions": "idle",
+      "equipment": "R-1191",
+      "verification": "verified",
+      "section": "Temperature",
+      "page": 1,
+      "cell": null,
+      "aliases": []
+    },
+    {
+      "key": "Tank",
+      "value": "1,730",
+      "unit": "L",
+      "conditions": "usable capacity",
+      "equipment": "R-1191",
+      "verification": "verified",
+      "section": "Tank",
+      "page": 1,
+      "cell": null,
+      "aliases": []
+    }
+  ]
+}

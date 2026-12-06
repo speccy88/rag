@@ -1,0 +1,30 @@
+{
+  "title": "R-1191 — Collecteur de retour",
+  "documentId": "return-fr",
+  "family": "return",
+  "language": "fr",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "R-1191"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Pression nominale",
+      "value": "2,4",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "R-1191",
+      "verification": "verified",
+      "section": "Ancienne révision",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

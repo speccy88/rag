@@ -1,0 +1,69 @@
+{
+  "title": "F-9741 — Station de filtration",
+  "documentId": "filter-fr",
+  "family": "filter",
+  "language": "fr",
+  "revision": "R2",
+  "superseded": false,
+  "date": "2025-05-19",
+  "equipment": [
+    "F-9741"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Pression nominale",
+      "value": "9,1",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "F-9741",
+      "verification": "verified",
+      "section": "Pression nominale",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    },
+    {
+      "key": "Coupure haute",
+      "value": "10,5",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "F-9741",
+      "verification": "verified",
+      "section": "Coupure haute",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "shutdown threshold",
+        "seuil d’arrêt"
+      ]
+    },
+    {
+      "key": "Température",
+      "value": "-16",
+      "unit": "°C",
+      "conditions": "hors service",
+      "equipment": "F-9741",
+      "verification": "verified",
+      "section": "Température",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    },
+    {
+      "key": "Cuve",
+      "value": "3 145",
+      "unit": "L",
+      "conditions": "usable capacity",
+      "equipment": "F-9741",
+      "verification": "verified",
+      "section": "Cuve",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    }
+  ]
+}

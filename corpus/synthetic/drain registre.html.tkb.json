@@ -1,0 +1,13 @@
+{
+  "title": "D-7531 — Registre bilingue / Bilingual register",
+  "documentId": "drain-register",
+  "family": "drain",
+  "revision": "R2",
+  "language": "mixed",
+  "date": "2025-05-19",
+  "equipment": [
+    "D-7531",
+    "D-753I"
+  ],
+  "collection": "Test station / Poste d’essai"
+}

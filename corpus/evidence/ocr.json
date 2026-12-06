@@ -1,0 +1,296 @@
+{
+  "tesseract_version": "tesseract v5.4.0.20240606\n leptonica-1.84.1\n  libgif 5.2.1 : libjpeg 8d (libjpeg-turbo 3.0.1) : libpng 1.6.43 : libtiff 4.6.0 : zlib 1.3 : libwebp 1.4.0 : libopenjp2 2.5.2\n Found AVX2\n Found AVX\n Found FMA\n Found SSE4.1\n Found libarchive 3.7.4 zlib/1.3.1 liblzma/5.6.1 bz2lib/1.0.8 liblz4/1.9.4 libzstd/1.5.6\n",
+  "tesseract_sha256": "babb405f4366b480d02cd8ff2bac8d497170f6c1711ce6f3d5d8bf0fb7fa6ed9",
+  "available_languages": "List of available languages in \"C:\\Program Files\\Tesseract-OCR/tessdata/\" (3):\neng\nfra\nosd\n",
+  "traineddata_sha256": {
+    "eng": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "fra": "ced037562e8c80c13122dece28dd477d399af80911a28791a66a63ac1e3445ca"
+  },
+  "inference_options": {
+    "psm": 6,
+    "OMP_THREAD_LIMIT": 1
+  },
+  "summary": {
+    "en": {
+      "unique_documents": 2,
+      "timing_samples": 6,
+      "median_ms": 684.6202500164509,
+      "critical_exact": 15,
+      "critical_total": 16,
+      "word_errors": 1,
+      "reference_words": 179
+    },
+    "fr": {
+      "unique_documents": 2,
+      "timing_samples": 6,
+      "median_ms": 646.7964499606751,
+      "critical_exact": 12,
+      "critical_total": 16,
+      "word_errors": 15,
+      "reference_words": 218
+    }
+  },
+  "runs": [
+    {
+      "path": "booster R2 en.pdf",
+      "sha256": "ba73c9f4acbdca6f1d0daf10452e68c6847700cff24bcefee1114d296721c773",
+      "format": "scan",
+      "language": "en",
+      "repetition": 1,
+      "milliseconds": 825.3514000680298,
+      "critical": {
+        "V-4711": true,
+        "V-471I": true,
+        "E056": true,
+        "20": true,
+        "5.2": true,
+        "6.3": true,
+        "-22": true,
+        "3,150": true
+      },
+      "transcript": "V-4711 \u2014 Booster rack\n\nNominal pressure\n\nThe nominal service pressure for V-4711 is 5.2 bar, with water at 20 \u00b0C.\nHigh cutoff\n\nThe upper shutdown threshold of V-4711 is 6.3 bar, with water at 20 \u00b0C.\nTroubleshooting\n\nWhen alarm E056 appears while V-4711 is starting, first inspect the\ncheck valve seat.\n\nTemperature\n\nThe minimum measured idle temperature on V-4711 is -22 \u00b0C.\n\nTank\n\nThe usable tank capacity of V-4711 is 3,150 L, excluding dead volume.\nNotes\n\nDistinguish V-4711 from V-471I. These values cover water service only.\nNominal values use gauge pressure.\n",
+      "word_errors": 0,
+      "reference_words": 90
+    },
+    {
+      "path": "booster R2 en.pdf",
+      "sha256": "ba73c9f4acbdca6f1d0daf10452e68c6847700cff24bcefee1114d296721c773",
+      "format": "scan",
+      "language": "en",
+      "repetition": 2,
+      "milliseconds": 678.9714000187814,
+      "critical": {
+        "V-4711": true,
+        "V-471I": true,
+        "E056": true,
+        "20": true,
+        "5.2": true,
+        "6.3": true,
+        "-22": true,
+        "3,150": true
+      },
+      "transcript": "V-4711 \u2014 Booster rack\n\nNominal pressure\n\nThe nominal service pressure for V-4711 is 5.2 bar, with water at 20 \u00b0C.\nHigh cutoff\n\nThe upper shutdown threshold of V-4711 is 6.3 bar, with water at 20 \u00b0C.\nTroubleshooting\n\nWhen alarm E056 appears while V-4711 is starting, first inspect the\ncheck valve seat.\n\nTemperature\n\nThe minimum measured idle temperature on V-4711 is -22 \u00b0C.\n\nTank\n\nThe usable tank capacity of V-4711 is 3,150 L, excluding dead volume.\nNotes\n\nDistinguish V-4711 from V-471I. These values cover water service only.\nNominal values use gauge pressure.\n",
+      "word_errors": 0,
+      "reference_words": 90
+    },
+    {
+      "path": "booster R2 en.pdf",
+      "sha256": "ba73c9f4acbdca6f1d0daf10452e68c6847700cff24bcefee1114d296721c773",
+      "format": "scan",
+      "language": "en",
+      "repetition": 3,
+      "milliseconds": 738.4608999127522,
+      "critical": {
+        "V-4711": true,
+        "V-471I": true,
+        "E056": true,
+        "20": true,
+        "5.2": true,
+        "6.3": true,
+        "-22": true,
+        "3,150": true
+      },
+      "transcript": "V-4711 \u2014 Booster rack\n\nNominal pressure\n\nThe nominal service pressure for V-4711 is 5.2 bar, with water at 20 \u00b0C.\nHigh cutoff\n\nThe upper shutdown threshold of V-4711 is 6.3 bar, with water at 20 \u00b0C.\nTroubleshooting\n\nWhen alarm E056 appears while V-4711 is starting, first inspect the\ncheck valve seat.\n\nTemperature\n\nThe minimum measured idle temperature on V-4711 is -22 \u00b0C.\n\nTank\n\nThe usable tank capacity of V-4711 is 3,150 L, excluding dead volume.\nNotes\n\nDistinguish V-4711 from V-471I. These values cover water service only.\nNominal values use gauge pressure.\n",
+      "word_errors": 0,
+      "reference_words": 90
+    },
+    {
+      "path": "booster R2 fr.png",
+      "sha256": "f29827a255b72bd2aa37f745ae247b403daba2d8b0f989ad4d5e1a867981b9e9",
+      "format": "png",
+      "language": "fr",
+      "repetition": 1,
+      "milliseconds": 744.1870000911877,
+      "critical": {
+        "V-4711": true,
+        "V-471I": false,
+        "E056": true,
+        "20": true,
+        "5,2": true,
+        "6,3": true,
+        "-22": true,
+        "3\u202f150": false
+      },
+      "transcript": "V-4711 \u2014 Surpresseur\n\nPression nominale\n\nLa pression de service nominale de V-4711 est de 5,2 bar, pour de l\u2019eau\n\u00e0 20\u00b0C.\n\nCoupure haute\n\nLe seuil de coupure haute de V-4711 est de 6,3 bar, pour de l'eau \u00e0 20\nBC\n\nD\u00e9pannage\n\nLorsque l'alarme E056 survient au d\u00e9marrage de V-4711, inspecter d'abord\nle composant suivant : si\u00e8ge du clapet antiretour.\n\nTemp\u00e9rature\n\nLa temp\u00e9rature minimale mesur\u00e9e hors service est de -22 \u00b0C sur V-4711.\nCuve\n\nLa capacit\u00e9 utile de la cuve de V-4711 est de 3[1150 L, hors du volume\nmort.\n\nNotes\n\nNe pas confondre V-4711 avec V-4711. Ces mesures sont limit\u00e9es \u00e0 l'eau.\nLes valeurs nominales supposent une pression relative.\n",
+      "word_errors": 8,
+      "reference_words": 108
+    },
+    {
+      "path": "booster R2 fr.png",
+      "sha256": "f29827a255b72bd2aa37f745ae247b403daba2d8b0f989ad4d5e1a867981b9e9",
+      "format": "png",
+      "language": "fr",
+      "repetition": 2,
+      "milliseconds": 586.0340000363067,
+      "critical": {
+        "V-4711": true,
+        "V-471I": false,
+        "E056": true,
+        "20": true,
+        "5,2": true,
+        "6,3": true,
+        "-22": true,
+        "3\u202f150": false
+      },
+      "transcript": "V-4711 \u2014 Surpresseur\n\nPression nominale\n\nLa pression de service nominale de V-4711 est de 5,2 bar, pour de l\u2019eau\n\u00e0 20\u00b0C.\n\nCoupure haute\n\nLe seuil de coupure haute de V-4711 est de 6,3 bar, pour de l'eau \u00e0 20\nBC\n\nD\u00e9pannage\n\nLorsque l'alarme E056 survient au d\u00e9marrage de V-4711, inspecter d'abord\nle composant suivant : si\u00e8ge du clapet antiretour.\n\nTemp\u00e9rature\n\nLa temp\u00e9rature minimale mesur\u00e9e hors service est de -22 \u00b0C sur V-4711.\nCuve\n\nLa capacit\u00e9 utile de la cuve de V-4711 est de 3[1150 L, hors du volume\nmort.\n\nNotes\n\nNe pas confondre V-4711 avec V-4711. Ces mesures sont limit\u00e9es \u00e0 l'eau.\nLes valeurs nominales supposent une pression relative.\n",
+      "word_errors": 8,
+      "reference_words": 108
+    },
+    {
+      "path": "booster R2 fr.png",
+      "sha256": "f29827a255b72bd2aa37f745ae247b403daba2d8b0f989ad4d5e1a867981b9e9",
+      "format": "png",
+      "language": "fr",
+      "repetition": 3,
+      "milliseconds": 658.5436000023037,
+      "critical": {
+        "V-4711": true,
+        "V-471I": false,
+        "E056": true,
+        "20": true,
+        "5,2": true,
+        "6,3": true,
+        "-22": true,
+        "3\u202f150": false
+      },
+      "transcript": "V-4711 \u2014 Surpresseur\n\nPression nominale\n\nLa pression de service nominale de V-4711 est de 5,2 bar, pour de l\u2019eau\n\u00e0 20\u00b0C.\n\nCoupure haute\n\nLe seuil de coupure haute de V-4711 est de 6,3 bar, pour de l'eau \u00e0 20\nBC\n\nD\u00e9pannage\n\nLorsque l'alarme E056 survient au d\u00e9marrage de V-4711, inspecter d'abord\nle composant suivant : si\u00e8ge du clapet antiretour.\n\nTemp\u00e9rature\n\nLa temp\u00e9rature minimale mesur\u00e9e hors service est de -22 \u00b0C sur V-4711.\nCuve\n\nLa capacit\u00e9 utile de la cuve de V-4711 est de 3[1150 L, hors du volume\nmort.\n\nNotes\n\nNe pas confondre V-4711 avec V-4711. Ces mesures sont limit\u00e9es \u00e0 l'eau.\nLes valeurs nominales supposent une pression relative.\n",
+      "word_errors": 8,
+      "reference_words": 108
+    },
+    {
+      "path": "spray R2 en.png",
+      "sha256": "1c2836fdf1752614f1d17b9ad7447396358cb7edef19d7aa2d91f148855a762f",
+      "format": "png",
+      "language": "en",
+      "repetition": 1,
+      "milliseconds": 580.9706998988986,
+      "critical": {
+        "S-9401": true,
+        "S-94O1": false,
+        "E118": true,
+        "20": true,
+        "6.7": true,
+        "8.3": true,
+        "-17": true,
+        "2,720": true
+      },
+      "transcript": "S-9401 \u2014 Spray manifold\n\nNominal pressure\n\nThe nominal service pressure for S-9401 is 6.7 bar, with water at 20 \u00b0C.\nHigh cutoff\n\nThe upper shutdown threshold of S-9401 is 8.3 bar, with water at 20 \u00b0C.\nTroubleshooting\n\nWhen alarm E118 appears while S-9401 is starting, first inspect the\nnozzle screen.\n\nTemperature\n\nThe minimum measured idle temperature on S-9401 is -17 \u00b0C.\n\nTank\n\nThe usable tank capacity of S-9401 is 2,720 L, excluding dead volume.\nNotes\n\nDistinguish S-9401 from S-9401. These values cover water service only.\nNominal values use gauge pressure.\n",
+      "word_errors": 1,
+      "reference_words": 89
+    },
+    {
+      "path": "spray R2 en.png",
+      "sha256": "1c2836fdf1752614f1d17b9ad7447396358cb7edef19d7aa2d91f148855a762f",
+      "format": "png",
+      "language": "en",
+      "repetition": 2,
+      "milliseconds": 579.3039000127465,
+      "critical": {
+        "S-9401": true,
+        "S-94O1": false,
+        "E118": true,
+        "20": true,
+        "6.7": true,
+        "8.3": true,
+        "-17": true,
+        "2,720": true
+      },
+      "transcript": "S-9401 \u2014 Spray manifold\n\nNominal pressure\n\nThe nominal service pressure for S-9401 is 6.7 bar, with water at 20 \u00b0C.\nHigh cutoff\n\nThe upper shutdown threshold of S-9401 is 8.3 bar, with water at 20 \u00b0C.\nTroubleshooting\n\nWhen alarm E118 appears while S-9401 is starting, first inspect the\nnozzle screen.\n\nTemperature\n\nThe minimum measured idle temperature on S-9401 is -17 \u00b0C.\n\nTank\n\nThe usable tank capacity of S-9401 is 2,720 L, excluding dead volume.\nNotes\n\nDistinguish S-9401 from S-9401. These values cover water service only.\nNominal values use gauge pressure.\n",
+      "word_errors": 1,
+      "reference_words": 89
+    },
+    {
+      "path": "spray R2 en.png",
+      "sha256": "1c2836fdf1752614f1d17b9ad7447396358cb7edef19d7aa2d91f148855a762f",
+      "format": "png",
+      "language": "en",
+      "repetition": 3,
+      "milliseconds": 690.2691000141203,
+      "critical": {
+        "S-9401": true,
+        "S-94O1": false,
+        "E118": true,
+        "20": true,
+        "6.7": true,
+        "8.3": true,
+        "-17": true,
+        "2,720": true
+      },
+      "transcript": "S-9401 \u2014 Spray manifold\n\nNominal pressure\n\nThe nominal service pressure for S-9401 is 6.7 bar, with water at 20 \u00b0C.\nHigh cutoff\n\nThe upper shutdown threshold of S-9401 is 8.3 bar, with water at 20 \u00b0C.\nTroubleshooting\n\nWhen alarm E118 appears while S-9401 is starting, first inspect the\nnozzle screen.\n\nTemperature\n\nThe minimum measured idle temperature on S-9401 is -17 \u00b0C.\n\nTank\n\nThe usable tank capacity of S-9401 is 2,720 L, excluding dead volume.\nNotes\n\nDistinguish S-9401 from S-9401. These values cover water service only.\nNominal values use gauge pressure.\n",
+      "word_errors": 1,
+      "reference_words": 89
+    },
+    {
+      "path": "spray R2 fr.pdf",
+      "sha256": "102c767a45244963b0ecee6e65e9f4f136bb58c88c8016a612935dfa82e95c41",
+      "format": "scan",
+      "language": "fr",
+      "repetition": 1,
+      "milliseconds": 625.159899936989,
+      "critical": {
+        "S-9401": true,
+        "S-94O1": false,
+        "E118": true,
+        "20": true,
+        "6,7": true,
+        "8,3": true,
+        "-17": true,
+        "2\u202f720": false
+      },
+      "transcript": "S-9401 \u2014 Rampe de pulv\u00e9risation\n\nPression nominale\n\nLa pression de service nominale de S-9401 est de 6,7 bar, pour de l\u2019eau\n\n\u00e0 20\u00b0C.\n\nCoupure haute\n\nLe seuil de coupure haute de S-9401 est de 8,3 bar, pour de l'eau \u00e0 20\n\nBC\n\nD\u00e9pannage\n\nLorsque l'alarme E118 survient au d\u00e9marrage de S-9401, inspecter d\u2019abord\nle composant suivant : tamis de la buse.\n\nTemp\u00e9rature\n\nLa temp\u00e9rature minimale mesur\u00e9e hors service est de -17 \u00b0C sur S-9401.\nCuve\n\nLa capacit\u00e9 utile de la cuve de S-9401 est de 2[1720 L, hors du volume\nmort.\n\nNotes\n\nNe pas confondre S-9401 avec S-9401. Ces mesures sont limit\u00e9es \u00e0 l'eau.\nLes valeurs nominales supposent une pression relative.\n",
+      "word_errors": 7,
+      "reference_words": 110
+    },
+    {
+      "path": "spray R2 fr.pdf",
+      "sha256": "102c767a45244963b0ecee6e65e9f4f136bb58c88c8016a612935dfa82e95c41",
+      "format": "scan",
+      "language": "fr",
+      "repetition": 2,
+      "milliseconds": 648.3783000148833,
+      "critical": {
+        "S-9401": true,
+        "S-94O1": false,
+        "E118": true,
+        "20": true,
+        "6,7": true,
+        "8,3": true,
+        "-17": true,
+        "2\u202f720": false
+      },
+      "transcript": "S-9401 \u2014 Rampe de pulv\u00e9risation\n\nPression nominale\n\nLa pression de service nominale de S-9401 est de 6,7 bar, pour de l\u2019eau\n\n\u00e0 20\u00b0C.\n\nCoupure haute\n\nLe seuil de coupure haute de S-9401 est de 8,3 bar, pour de l'eau \u00e0 20\n\nBC\n\nD\u00e9pannage\n\nLorsque l'alarme E118 survient au d\u00e9marrage de S-9401, inspecter d\u2019abord\nle composant suivant : tamis de la buse.\n\nTemp\u00e9rature\n\nLa temp\u00e9rature minimale mesur\u00e9e hors service est de -17 \u00b0C sur S-9401.\nCuve\n\nLa capacit\u00e9 utile de la cuve de S-9401 est de 2[1720 L, hors du volume\nmort.\n\nNotes\n\nNe pas confondre S-9401 avec S-9401. Ces mesures sont limit\u00e9es \u00e0 l'eau.\nLes valeurs nominales supposent une pression relative.\n",
+      "word_errors": 7,
+      "reference_words": 110
+    },
+    {
+      "path": "spray R2 fr.pdf",
+      "sha256": "102c767a45244963b0ecee6e65e9f4f136bb58c88c8016a612935dfa82e95c41",
+      "format": "scan",
+      "language": "fr",
+      "repetition": 3,
+      "milliseconds": 645.2145999064669,
+      "critical": {
+        "S-9401": true,
+        "S-94O1": false,
+        "E118": true,
+        "20": true,
+        "6,7": true,
+        "8,3": true,
+        "-17": true,
+        "2\u202f720": false
+      },
+      "transcript": "S-9401 \u2014 Rampe de pulv\u00e9risation\n\nPression nominale\n\nLa pression de service nominale de S-9401 est de 6,7 bar, pour de l\u2019eau\n\n\u00e0 20\u00b0C.\n\nCoupure haute\n\nLe seuil de coupure haute de S-9401 est de 8,3 bar, pour de l'eau \u00e0 20\n\nBC\n\nD\u00e9pannage\n\nLorsque l'alarme E118 survient au d\u00e9marrage de S-9401, inspecter d\u2019abord\nle composant suivant : tamis de la buse.\n\nTemp\u00e9rature\n\nLa temp\u00e9rature minimale mesur\u00e9e hors service est de -17 \u00b0C sur S-9401.\nCuve\n\nLa capacit\u00e9 utile de la cuve de S-9401 est de 2[1720 L, hors du volume\nmort.\n\nNotes\n\nNe pas confondre S-9401 avec S-9401. Ces mesures sont limit\u00e9es \u00e0 l'eau.\nLes valeurs nominales supposent une pression relative.\n",
+      "word_errors": 7,
+      "reference_words": 110
+    }
+  ],
+  "malformed": [
+    {
+      "fixture": "malformed.png",
+      "expected": "rejection",
+      "status": "pass",
+      "return_code": 1,
+      "stderr": "Error in findFileFormatStream: truncated file\nLeptonica Error in fopenReadStream: file not found: not a PNG\nLeptonica Error in pixRead: image file not found: not a PNG\nImage file not a PNG cannot be read!\nError during processing.\n"
+    }
+  ]
+}

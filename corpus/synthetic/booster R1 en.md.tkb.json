@@ -1,0 +1,30 @@
+{
+  "title": "V-4711 — Booster rack",
+  "documentId": "booster-en",
+  "family": "booster",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "V-4711"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "4.9",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "V-4711",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

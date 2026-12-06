@@ -1,0 +1,69 @@
+{
+  "title": "Z-5410 — Flush cabinet",
+  "documentId": "flush-en",
+  "family": "flush",
+  "language": "en",
+  "revision": "R2",
+  "superseded": false,
+  "date": "2025-05-19",
+  "equipment": [
+    "Z-5410"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "8.5",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "Z-5410",
+      "verification": "verified",
+      "section": "Nominal pressure",
+      "page": 1,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    },
+    {
+      "key": "High cutoff",
+      "value": "10.4",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "Z-5410",
+      "verification": "verified",
+      "section": "High cutoff",
+      "page": 1,
+      "cell": null,
+      "aliases": [
+        "shutdown threshold",
+        "seuil d’arrêt"
+      ]
+    },
+    {
+      "key": "Temperature",
+      "value": "-24",
+      "unit": "°C",
+      "conditions": "idle",
+      "equipment": "Z-5410",
+      "verification": "verified",
+      "section": "Temperature",
+      "page": 1,
+      "cell": null,
+      "aliases": []
+    },
+    {
+      "key": "Tank",
+      "value": "1,840",
+      "unit": "L",
+      "conditions": "usable capacity",
+      "equipment": "Z-5410",
+      "verification": "verified",
+      "section": "Tank",
+      "page": 1,
+      "cell": null,
+      "aliases": []
+    }
+  ]
+}

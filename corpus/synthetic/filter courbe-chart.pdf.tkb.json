@@ -1,0 +1,35 @@
+{
+  "title": "F-9741 — Courbe de vibration / Vibration curve",
+  "documentId": "filter-curve",
+  "family": "filter",
+  "revision": "R2",
+  "language": "mixed",
+  "date": "2025-05-19",
+  "equipment": [
+    "F-9741"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "figures": [
+    {
+      "title": "Courbe de vibration / Vibration curve",
+      "page": 2,
+      "section": "Vibration curve",
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "series": [
+        {
+          "label": "Série A / Series A"
+        }
+      ],
+      "verification": "axes only"
+    }
+  ]
+}

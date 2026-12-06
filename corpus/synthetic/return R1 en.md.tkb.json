@@ -1,0 +1,30 @@
+{
+  "title": "R-1191 — Return header",
+  "documentId": "return-en",
+  "family": "return",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "R-1191"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "2.4",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "R-1191",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

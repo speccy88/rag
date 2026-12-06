@@ -1,0 +1,30 @@
+{
+  "title": "M-3810 — Module de rinçage",
+  "documentId": "rinse-fr",
+  "family": "rinse",
+  "language": "fr",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "M-3810"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Pression nominale",
+      "value": "4,3",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "M-3810",
+      "verification": "verified",
+      "section": "Ancienne révision",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

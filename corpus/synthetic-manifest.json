@@ -1,0 +1,3261 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "title": "B-6201 — Intake buffer",
+      "documentId": "intake-en",
+      "family": "intake",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "B-6201"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "4.2",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "intake R1 en.md",
+      "sha256": "5c57e19ed5051e85eb868056aaddea13c7e98b376731c08ecfa7866a1e0f06e9"
+    },
+    {
+      "title": "B-6201 — Intake buffer",
+      "documentId": "intake-en",
+      "family": "intake",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "B-6201"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "4.6",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "6.1",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-14",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "1,320",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "intake R2 en.docx",
+      "sha256": "c8a5a07e12365825a09fdc9e2399f1cfda95e6a328f6276bd94f667a126c5f86"
+    },
+    {
+      "title": "B-6201 — Tampon d’admission",
+      "documentId": "intake-fr",
+      "family": "intake",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "B-6201"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "4,2",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "intake R1 fr.md",
+      "sha256": "6a1dec124f7d94993cd6eae0aa725a42e0229ffe21942befa993585f44ddc8ee"
+    },
+    {
+      "title": "B-6201 — Tampon d’admission",
+      "documentId": "intake-fr",
+      "family": "intake",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "B-6201"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "4,6",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": "Mesures!B3",
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "6,1",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": "Mesures!B4",
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-14",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": "Mesures!B6",
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 320",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": "Mesures!B7",
+          "aliases": []
+        }
+      ],
+      "path": "intake R2 fr.xlsx",
+      "sha256": "3c1812862cab1d35889eec5b5f16b844e32c059f713319868e5c53cefe253b06"
+    },
+    {
+      "title": "B-6201 — Courbe de vibration / Vibration curve",
+      "documentId": "intake-curve",
+      "family": "intake",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "B-6201"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "intake courbe-chart.pdf",
+      "sha256": "2dd6bd2b855cb4f071a977d682f94a632ebe143898eb9961f26bb3ce0ea1cc46"
+    },
+    {
+      "title": "B-6201 — Registre bilingue / Bilingual register",
+      "documentId": "intake-register",
+      "family": "intake",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "B-6201",
+        "B-62O1"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "intake registre.html",
+      "sha256": "a906b1f43906b9334fc10118b99d380467cbdf5ddef1fae941374be2c5f3a864"
+    },
+    {
+      "title": "P-612O — Transfer bay",
+      "documentId": "transfer-en",
+      "family": "transfer",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "P-612O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "8.1",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "transfer R1 en.md",
+      "sha256": "ea4729693e8a21838bb0649de15baa1241e321af4d0ef79bd9504ccc9c3eb59f"
+    },
+    {
+      "title": "P-612O — Transfer bay",
+      "documentId": "transfer-en",
+      "family": "transfer",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "P-612O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "8.3",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": "B3",
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "9.7",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": "B4",
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-18",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": "B6",
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "2,080",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": "B7",
+          "aliases": []
+        }
+      ],
+      "path": "transfer R2 en.csv",
+      "sha256": "d400ccaf98489b8942025381ab593305edbb68ca2f06d9d39083fd3d6c928755"
+    },
+    {
+      "title": "P-612O — Baie de transfert",
+      "documentId": "transfer-fr",
+      "family": "transfer",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "P-612O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "8,1",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "transfer R1 fr.md",
+      "sha256": "edf0ea30f644451378bf9edd8ae6cc2874c2ea4072636bcb459ac16e0bfb917a"
+    },
+    {
+      "title": "P-612O — Baie de transfert",
+      "documentId": "transfer-fr",
+      "family": "transfer",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "P-612O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "8,3",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "9,7",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-18",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Température",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "2 080",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "transfer R2 fr.pdf",
+      "sha256": "63ef3bdafaee57dbb5c3197112a5a11cf81853ed62487ff3f4f290c87bd5a5ff"
+    },
+    {
+      "title": "P-612O — Courbe de vibration / Vibration curve",
+      "documentId": "transfer-curve",
+      "family": "transfer",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "P-612O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "transfer courbe-chart.pdf",
+      "sha256": "7fb59af722654ccc5c9e3f0a07c2bde148bd13de5ed71ce6697d740534067911"
+    },
+    {
+      "title": "P-612O — Registre bilingue / Bilingual register",
+      "documentId": "transfer-register",
+      "family": "transfer",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "P-612O",
+        "P-6120"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "transfer registre.html",
+      "sha256": "42eb5d9cc9a0a1e8dbf3d47e95b463d29bde847cb06ef704d2e72943e0b44385"
+    },
+    {
+      "title": "V-4711 — Booster rack",
+      "documentId": "booster-en",
+      "family": "booster",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "V-4711"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "4.9",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "booster R1 en.md",
+      "sha256": "6489c1380c4993b5498cf3cd5f7ed873fa32b1ae2938efb876010f241d11b965"
+    },
+    {
+      "title": "V-4711 — Booster rack",
+      "documentId": "booster-en",
+      "family": "booster",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "V-4711"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "5.2",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "6.3",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-22",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "3,150",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Tank",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "booster R2 en.pdf",
+      "sha256": "ba73c9f4acbdca6f1d0daf10452e68c6847700cff24bcefee1114d296721c773"
+    },
+    {
+      "title": "V-4711 — Surpresseur",
+      "documentId": "booster-fr",
+      "family": "booster",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "V-4711"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "4,9",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "booster R1 fr.md",
+      "sha256": "eba7dd62ec36fc17a0e46033abeeb6dc40d20ab9436a50148e078f6606d1e622"
+    },
+    {
+      "title": "V-4711 — Surpresseur",
+      "documentId": "booster-fr",
+      "family": "booster",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "V-4711"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "5,2",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "6,3",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-22",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Température",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "3 150",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "booster R2 fr.png",
+      "sha256": "f29827a255b72bd2aa37f745ae247b403daba2d8b0f989ad4d5e1a867981b9e9"
+    },
+    {
+      "title": "V-4711 — Courbe de vibration / Vibration curve",
+      "documentId": "booster-curve",
+      "family": "booster",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "V-4711"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "booster courbe-chart.pdf",
+      "sha256": "0188eb5dcabab288d83b677a788adef032d803c861268eb0aa54e43a267a4a35"
+    },
+    {
+      "title": "V-4711 — Registre bilingue / Bilingual register",
+      "documentId": "booster-register",
+      "family": "booster",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "V-4711",
+        "V-471I"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "booster registre.html",
+      "sha256": "721259b2672a66002f793dc098e5d3da64e7395d56809932e34a92386041a188"
+    },
+    {
+      "title": "M-7620 — Wash line",
+      "documentId": "wash-en",
+      "family": "wash",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "M-7620"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "3.2",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "wash R1 en.md",
+      "sha256": "cfdc79f15014a732264c29479b723b8e85d9bc6c2b4dbae8d550511aba2c5641"
+    },
+    {
+      "title": "M-7620 — Wash line",
+      "documentId": "wash-en",
+      "family": "wash",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "M-7620"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "3.8",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "4.9",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-7",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "1,005",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "wash R2 en.html",
+      "sha256": "3f629cadbf34d5ff940a24d0b4761228fa58e2e1bcd86320a5c555fb7ef4768f"
+    },
+    {
+      "title": "M-7620 — Ligne de lavage",
+      "documentId": "wash-fr",
+      "family": "wash",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "M-7620"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "3,2",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "wash R1 fr.md",
+      "sha256": "d5b4ea3a9c70d0dabc8fe0acef77d18ee3f7af97763ca9dc70ab6c8e507a2e95"
+    },
+    {
+      "title": "M-7620 — Ligne de lavage",
+      "documentId": "wash-fr",
+      "family": "wash",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "M-7620"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "3,8",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "4,9",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-7",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 005",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "M-7620",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "wash R2 fr.txt",
+      "sha256": "65f084ebba3bfd48e292a9e16a7c5968b27c9b87d1e7eab55d11cc1711e88954"
+    },
+    {
+      "title": "M-7620 — Courbe de vibration / Vibration curve",
+      "documentId": "wash-curve",
+      "family": "wash",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "M-7620"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "wash courbe-chart.pdf",
+      "sha256": "51cc25e5d30e5482666cbc010ebf5646749ece3f2b3b0548d34dea2a4293dc51"
+    },
+    {
+      "title": "M-7620 — Registre bilingue / Bilingual register",
+      "documentId": "wash-register",
+      "family": "wash",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "M-7620",
+        "M-76Z0"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "wash registre.html",
+      "sha256": "714ecb158ef71234cf7ad45e67a26d3ce54892636ecd26bf465eb7022b839a0e"
+    },
+    {
+      "title": "C-6805 — Cooling loop",
+      "documentId": "loop-en",
+      "family": "loop",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "C-6805"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "6.0",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "loop R1 en.md",
+      "sha256": "5cba9ae25fefa9c3763f095ee90d5d17c2dccde0796bca53b101c10132dd1c5e"
+    },
+    {
+      "title": "C-6805 — Cooling loop",
+      "documentId": "loop-en",
+      "family": "loop",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "C-6805"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "6.4",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": "Readings!B3",
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "7.2",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": "Readings!B4",
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-25",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": "Readings!B6",
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "1,845",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": "Readings!B7",
+          "aliases": []
+        }
+      ],
+      "path": "loop R2 en.xlsx",
+      "sha256": "6fd90cda8aed29d072314d698f85167ffbf7961139ac819298fc54456d67a98f"
+    },
+    {
+      "title": "C-6805 — Boucle de refroidissement",
+      "documentId": "loop-fr",
+      "family": "loop",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "C-6805"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "6,0",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "loop R1 fr.md",
+      "sha256": "dd55eed101b54e14bfd5586f60b823249fab089cd20181259156497ff2854884"
+    },
+    {
+      "title": "C-6805 — Boucle de refroidissement",
+      "documentId": "loop-fr",
+      "family": "loop",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "C-6805"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "6,4",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "7,2",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-25",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 845",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "C-6805",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "loop R2 fr.md",
+      "sha256": "d54aac81d62ffea816e5e91453e59f430d10dc85085e8c53b66563cf47bd1f20"
+    },
+    {
+      "title": "C-6805 — Courbe de vibration / Vibration curve",
+      "documentId": "loop-curve",
+      "family": "loop",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "C-6805"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "loop courbe-chart.pdf",
+      "sha256": "1e2919e683d81b2ac2e35771b5b662a2e2ea6b321436b9c27735a94038e5e363"
+    },
+    {
+      "title": "C-6805 — Registre bilingue / Bilingual register",
+      "documentId": "loop-register",
+      "family": "loop",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "C-6805",
+        "C-68O5"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "loop registre.html",
+      "sha256": "bdf7507d1f35fd83716f68eb969fca62655e8db6d78004dc19b9d57fda2cb43f"
+    },
+    {
+      "title": "R-1191 — Return header",
+      "documentId": "return-en",
+      "family": "return",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "R-1191"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "2.4",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "return R1 en.md",
+      "sha256": "50b5b3dbc3186bf3ec7bd2147e4147ae89a27bd26fa7f0d546e0723af2f4166d"
+    },
+    {
+      "title": "R-1191 — Return header",
+      "documentId": "return-en",
+      "family": "return",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "R-1191"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "2.7",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "3.6",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-11",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "1,730",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Tank",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "return R2 en.pdf",
+      "sha256": "375dedb5eac031e33a4cfca116284408e453ac33bad7cf81f870b93e91965c09"
+    },
+    {
+      "title": "R-1191 — Collecteur de retour",
+      "documentId": "return-fr",
+      "family": "return",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "R-1191"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "2,4",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "return R1 fr.md",
+      "sha256": "c5d73c80e132bbad4a621af86475fce9693ce2e75ef93a82a7c35e720091e0bf"
+    },
+    {
+      "title": "R-1191 — Collecteur de retour",
+      "documentId": "return-fr",
+      "family": "return",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "R-1191"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "2,7",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "3,6",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-11",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 730",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "R-1191",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "return R2 fr.docx",
+      "sha256": "8be4591376b71895a0541b496176daf7f58eb8766be0913082b2c0ffe5a21901"
+    },
+    {
+      "title": "R-1191 — Courbe de vibration / Vibration curve",
+      "documentId": "return-curve",
+      "family": "return",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "R-1191"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "return courbe-chart.pdf",
+      "sha256": "dace737424f67ef6bf13a5fbfd382e132a52f08dcc37e17b67afe9166d444c0b"
+    },
+    {
+      "title": "R-1191 — Registre bilingue / Bilingual register",
+      "documentId": "return-register",
+      "family": "return",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "R-1191",
+        "R-I191"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "return registre.html",
+      "sha256": "88e739e689bbfa5e5d13af694db54dcb98a590cd5be26f4657c2730f3ee39696"
+    },
+    {
+      "title": "S-9401 — Spray manifold",
+      "documentId": "spray-en",
+      "family": "spray",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "S-9401"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "5.9",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "spray R1 en.md",
+      "sha256": "af3a4331d872527fa0a9a99aec9d1b4fcc573a01fcea73fdb57563d7d2503b56"
+    },
+    {
+      "title": "S-9401 — Spray manifold",
+      "documentId": "spray-en",
+      "family": "spray",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "S-9401"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "6.7",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "8.3",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-17",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "2,720",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Tank",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "spray R2 en.png",
+      "sha256": "1c2836fdf1752614f1d17b9ad7447396358cb7edef19d7aa2d91f148855a762f"
+    },
+    {
+      "title": "S-9401 — Rampe de pulvérisation",
+      "documentId": "spray-fr",
+      "family": "spray",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "S-9401"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "5,9",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "spray R1 fr.md",
+      "sha256": "7de4f7b7412f869f757553714828df710e3c1c3de46f76c28f37e0a1a13c8d8f"
+    },
+    {
+      "title": "S-9401 — Rampe de pulvérisation",
+      "documentId": "spray-fr",
+      "family": "spray",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "S-9401"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "6,7",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "8,3",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-17",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Température",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "2 720",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "S-9401",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "spray R2 fr.pdf",
+      "sha256": "102c767a45244963b0ecee6e65e9f4f136bb58c88c8016a612935dfa82e95c41"
+    },
+    {
+      "title": "S-9401 — Courbe de vibration / Vibration curve",
+      "documentId": "spray-curve",
+      "family": "spray",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "S-9401"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "spray courbe-chart.pdf",
+      "sha256": "bdaba34706a466c241cc086e51b13fa92beac5f46d1c41f6d55759aea95b2ce0"
+    },
+    {
+      "title": "S-9401 — Registre bilingue / Bilingual register",
+      "documentId": "spray-register",
+      "family": "spray",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "S-9401",
+        "S-94O1"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "spray registre.html",
+      "sha256": "7edd61aa5a99132ec249902a7ff2889ba4315fda40db2dcf0c43025759181ad9"
+    },
+    {
+      "title": "D-7531 — Drain gallery",
+      "documentId": "drain-en",
+      "family": "drain",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "D-7531"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "7.0",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "drain R1 en.md",
+      "sha256": "a0367302945757bcdd2df49bb899d0023e34d9de7477cca553b44f1bbf587045"
+    },
+    {
+      "title": "D-7531 — Drain gallery",
+      "documentId": "drain-en",
+      "family": "drain",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "D-7531"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "7.9",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": "Readings!B3",
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "9.2",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": "Readings!B4",
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-21",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": "Readings!B6",
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "1,870",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": "Readings!B7",
+          "aliases": []
+        }
+      ],
+      "path": "drain R2 en.xlsx",
+      "sha256": "0b1efddee434d65376dadc59e02a177d2d260599f40d849fc548edc4775aeb65"
+    },
+    {
+      "title": "D-7531 — Galerie de drainage",
+      "documentId": "drain-fr",
+      "family": "drain",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "D-7531"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "7,0",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "drain R1 fr.md",
+      "sha256": "cf11891274c3c871e184692fbd2d69ef18a0f36f27199ef6aa500f9af256435b"
+    },
+    {
+      "title": "D-7531 — Galerie de drainage",
+      "documentId": "drain-fr",
+      "family": "drain",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "D-7531"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "7,9",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": "B3",
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "9,2",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": "B4",
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-21",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": "B6",
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 870",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "D-7531",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": "B7",
+          "aliases": []
+        }
+      ],
+      "path": "drain R2 fr.csv",
+      "sha256": "5d16825c8fa2f422f57a802e7aa154c8471a95d6c96be9f1f9a195fbf625575b"
+    },
+    {
+      "title": "D-7531 — Courbe de vibration / Vibration curve",
+      "documentId": "drain-curve",
+      "family": "drain",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "D-7531"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "drain courbe-chart.pdf",
+      "sha256": "4da87922d9070bc853d81f75beb65eed9d9e02fcd5542ce6db45e7c9a59fd3bf"
+    },
+    {
+      "title": "D-7531 — Registre bilingue / Bilingual register",
+      "documentId": "drain-register",
+      "family": "drain",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "D-7531",
+        "D-753I"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "drain registre.html",
+      "sha256": "18b51478e19589c25e37373eba0b1c2156cda88fc25be1ee1833a2c6e63e21bd"
+    },
+    {
+      "title": "F-9741 — Filtration station",
+      "documentId": "filter-en",
+      "family": "filter",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "F-9741"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "8.8",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "filter R1 en.md",
+      "sha256": "e935967d7b409d01b6c63d91699ec8b93be2863f1ccc349a36e5144cb6b9e784"
+    },
+    {
+      "title": "F-9741 — Filtration station",
+      "documentId": "filter-en",
+      "family": "filter",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "F-9741"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "9.1",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "10.5",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-16",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "3,145",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "filter R2 en.md",
+      "sha256": "4981651b3a9b259f7fa117efb30556a71073e40b0db0fb7723b1ff75caa2f0bc"
+    },
+    {
+      "title": "F-9741 — Station de filtration",
+      "documentId": "filter-fr",
+      "family": "filter",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "F-9741"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "8,8",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "filter R1 fr.md",
+      "sha256": "21dce03580b308ecb99d0745d96946f337aa4b5e515f2f5860fc58377d3488c4"
+    },
+    {
+      "title": "F-9741 — Station de filtration",
+      "documentId": "filter-fr",
+      "family": "filter",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "F-9741"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "9,1",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "10,5",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-16",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "3 145",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "F-9741",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "filter R2 fr.html",
+      "sha256": "716242af75f4cf43c4b775133af112f309457e5f4a89cfde0289474df2edb7e2"
+    },
+    {
+      "title": "F-9741 — Courbe de vibration / Vibration curve",
+      "documentId": "filter-curve",
+      "family": "filter",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "F-9741"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "filter courbe-chart.pdf",
+      "sha256": "461faf53d83a4ce1004df0f25b52493b421775c230e7d9289c25f64df8a5c84b"
+    },
+    {
+      "title": "F-9741 — Registre bilingue / Bilingual register",
+      "documentId": "filter-register",
+      "family": "filter",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "F-9741",
+        "F-974I"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "filter registre.html",
+      "sha256": "afbe474b786db47bb98294c97b20611a4c20e5e090f3320f040641f390e49ad1"
+    },
+    {
+      "title": "M-3810 — Rinse module",
+      "documentId": "rinse-en",
+      "family": "rinse",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "M-3810"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "4.3",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "rinse R1 en.md",
+      "sha256": "8e978dba25cb492964f2c0197bad472fa7fe60233ea3242a49ea8d12eec9651b"
+    },
+    {
+      "title": "M-3810 — Rinse module",
+      "documentId": "rinse-en",
+      "family": "rinse",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "M-3810"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "4.8",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "5.9",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-8",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "1,260",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "rinse R2 en.docx",
+      "sha256": "ace4ebf205a7f2866436e192a60e63de866e8fc005d7a5a88b3e8af67e1b46d5"
+    },
+    {
+      "title": "M-3810 — Module de rinçage",
+      "documentId": "rinse-fr",
+      "family": "rinse",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "M-3810"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "4,3",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "rinse R1 fr.md",
+      "sha256": "c8ba309de4cc2476067f8dffbcbaf8c8ef5bfa07a2ec924131f6f8ec652e23b1"
+    },
+    {
+      "title": "M-3810 — Module de rinçage",
+      "documentId": "rinse-fr",
+      "family": "rinse",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "M-3810"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "4,8",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "5,9",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-8",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Température",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 260",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "M-3810",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "rinse R2 fr.pdf",
+      "sha256": "9978e9832b1d48db324d0d992a5eadf1f3bdde0fc188c00ea02a6c9888a86de3"
+    },
+    {
+      "title": "M-3810 — Courbe de vibration / Vibration curve",
+      "documentId": "rinse-curve",
+      "family": "rinse",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "M-3810"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "rinse courbe-chart.pdf",
+      "sha256": "2e4fbbf3f6d28d37340662e9c7fde6d0356f4c15a23b6b5de82c18f58022dda3"
+    },
+    {
+      "title": "M-3810 — Registre bilingue / Bilingual register",
+      "documentId": "rinse-register",
+      "family": "rinse",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "M-3810",
+        "M-381O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "rinse registre.html",
+      "sha256": "97854d71d6722880677d8c9581532feaec4e63c4b7cbb10348ddeaf79117bf73"
+    },
+    {
+      "title": "K-8081 — Reserve skid",
+      "documentId": "reserve-en",
+      "family": "reserve",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "K-8081"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "5.2",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "reserve R1 en.md",
+      "sha256": "70111940f65c114c8f11d1e4da0a449e057af66640db6604608dea8ea20471a3"
+    },
+    {
+      "title": "K-8081 — Reserve skid",
+      "documentId": "reserve-en",
+      "family": "reserve",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "K-8081"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "5.6",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "7.1",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-12",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "2,915",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Tank",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "reserve R2 en.txt",
+      "sha256": "2da1736a0a96d58e5b86204621912e5290e06578c7912fb47f69fbf11c369b76"
+    },
+    {
+      "title": "K-8081 — Skid de réserve",
+      "documentId": "reserve-fr",
+      "family": "reserve",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "K-8081"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "5,2",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "reserve R1 fr.md",
+      "sha256": "b00602f208a5e101dc92e306450924ae384cf7a64cb798d2e696efeb03b87321"
+    },
+    {
+      "title": "K-8081 — Skid de réserve",
+      "documentId": "reserve-fr",
+      "family": "reserve",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "K-8081"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "5,6",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": "Mesures!B3",
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "7,1",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": "Mesures!B4",
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-12",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": "Mesures!B6",
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "2 915",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "K-8081",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": "Mesures!B7",
+          "aliases": []
+        }
+      ],
+      "path": "reserve R2 fr.xlsx",
+      "sha256": "bab8619ac123cfa21a9425534a272401a88e4ee890c6f0676000964b0a5953b9"
+    },
+    {
+      "title": "K-8081 — Courbe de vibration / Vibration curve",
+      "documentId": "reserve-curve",
+      "family": "reserve",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "K-8081"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "reserve courbe-chart.pdf",
+      "sha256": "49425c9fd466c85736c3a11d28df083a983f4267659e1fa60032d17ed279b974"
+    },
+    {
+      "title": "K-8081 — Registre bilingue / Bilingual register",
+      "documentId": "reserve-register",
+      "family": "reserve",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "K-8081",
+        "K-8O81"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "reserve registre.html",
+      "sha256": "6061ebd72ca382cddb11cbb62e1058cc04f630578e036dd57b66eda3941281e7"
+    },
+    {
+      "title": "Z-5410 — Flush cabinet",
+      "documentId": "flush-en",
+      "family": "flush",
+      "language": "en",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "Z-5410"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "8.0",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Archived record",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "flush R1 en.md",
+      "sha256": "acb481e75291dbcf1530ea0d334b7bb94fe369ae94b1f16cd9f222fce7269331"
+    },
+    {
+      "title": "Z-5410 — Flush cabinet",
+      "documentId": "flush-en",
+      "family": "flush",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "Z-5410"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "8.5",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "10.4",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-24",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "1,840",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Tank",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "flush R2 en.pdf",
+      "sha256": "134d1bd19e11e51bfb1fda0fe251e07d411f71c94326c00c0f72fdf308761cee"
+    },
+    {
+      "title": "Z-5410 — Armoire de rinçage",
+      "documentId": "flush-fr",
+      "family": "flush",
+      "language": "fr",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-15",
+      "equipment": [
+        "Z-5410"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "8,0",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Ancienne révision",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        }
+      ],
+      "path": "flush R1 fr.md",
+      "sha256": "85363726acad4f6a2fb01e77b96e2af1d6c2ea3b61b1bc4f4c519dddeceb2152"
+    },
+    {
+      "title": "Z-5410 — Armoire de rinçage",
+      "documentId": "flush-fr",
+      "family": "flush",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "Z-5410"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "8,5",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "10,4",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-24",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 840",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "Z-5410",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "flush R2 fr.md",
+      "sha256": "3f422c03341c689ffd1be3e63ebf841fbbe671ce83767fdb19ef6518c37b9236"
+    },
+    {
+      "title": "Z-5410 — Courbe de vibration / Vibration curve",
+      "documentId": "flush-curve",
+      "family": "flush",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "Z-5410"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "flush courbe-chart.pdf",
+      "sha256": "d62c1db02fbfe85176da36badf5e33d1d0e98c2caadc6964d4176f20e976afa0"
+    },
+    {
+      "title": "Z-5410 — Registre bilingue / Bilingual register",
+      "documentId": "flush-register",
+      "family": "flush",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "Z-5410",
+        "Z-541O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "path": "flush registre.html",
+      "sha256": "1037a03da48a579a52d983732df1318dd872b3d20d746ea33e5141f730836176"
+    },
+    {
+      "title": "M-4501 — fiche d’entretien archivée de la pompe",
+      "language": "fr",
+      "documentId": "demo-atelier-fr",
+      "family": "demo-atelier",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-10",
+      "equipment": [
+        "M-4501"
+      ],
+      "collection": "Atelier de démonstration",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "pression de service nominale",
+          "aliases": [
+            "nominal service pressure"
+          ],
+          "value": "4,9",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "verification": "verified",
+          "section": "Pression d’essai"
+        }
+      ],
+      "path": "demo-atelier-r1.fr.md",
+      "sha256": "b477b888420980a934891ab72479e1f1b2cdafd8129458e5087b9add30b514f1"
+    },
+    {
+      "title": "M-4501 — workshop pump maintenance record",
+      "language": "en",
+      "documentId": "demo-atelier-en",
+      "family": "demo-atelier",
+      "revision": "R2",
+      "date": "2025-02-12",
+      "equipment": [
+        "M-4501",
+        "ACS880"
+      ],
+      "collection": "Workshop demo",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "nominal service pressure",
+          "aliases": [
+            "pression de service nominale",
+            "nominal pressure"
+          ],
+          "value": "5.4",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "verification": "verified",
+          "section": "Acceptance test"
+        },
+        {
+          "equipment": "M-4501",
+          "key": "shutdown threshold",
+          "aliases": [
+            "seuil d’arrêt",
+            "trip threshold"
+          ],
+          "value": "6.8",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "verification": "verified",
+          "section": "Acceptance test"
+        }
+      ],
+      "path": "demo-atelier-r2.en.md",
+      "sha256": "c0b1b2aa5b66fb48854d9633d168d848d9b6139830d93508ffd2281c1f599344"
+    },
+    {
+      "title": "M-4501 — fiche d’entretien de la pompe de l’atelier",
+      "language": "fr",
+      "documentId": "demo-atelier-fr",
+      "family": "demo-atelier",
+      "revision": "R2",
+      "date": "2025-02-12",
+      "equipment": [
+        "M-4501"
+      ],
+      "collection": "Atelier de démonstration",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "pression de service nominale",
+          "aliases": [
+            "nominal service pressure",
+            "pression nominale"
+          ],
+          "value": "5,4",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "verification": "verified",
+          "section": "Pression d’essai"
+        },
+        {
+          "equipment": "M-4501",
+          "key": "seuil d’arrêt",
+          "aliases": [
+            "shutdown threshold",
+            "seuil de coupure"
+          ],
+          "value": "6,8",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "verification": "verified",
+          "section": "Pression d’essai"
+        }
+      ],
+      "path": "demo-atelier-r2.fr.md",
+      "sha256": "0eac2aa24a77548912e49fa97233da27484e3ed360604296f8a8c8de64581bff"
+    },
+    {
+      "title": "Registre de l’atelier / Workshop equipment register",
+      "language": "mixed",
+      "documentId": "demo-atelier-register",
+      "family": "demo-atelier",
+      "revision": "R2",
+      "date": "2025-02-12",
+      "equipment": [
+        "M-4501",
+        "M-450I",
+        "ACS880"
+      ],
+      "collection": "Workshop demo",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "location",
+          "aliases": [
+            "emplacement",
+            "bay",
+            "baie"
+          ],
+          "value": "3",
+          "unit": "bay / baie",
+          "conditions": "workshop register",
+          "verification": "verified",
+          "section": "Identification"
+        },
+        {
+          "equipment": "M-450I",
+          "key": "location",
+          "aliases": [
+            "emplacement",
+            "bay",
+            "baie"
+          ],
+          "value": "1",
+          "unit": "bay / baie",
+          "conditions": "workshop register",
+          "verification": "verified",
+          "section": "Identification"
+        }
+      ],
+      "path": "demo-registre.md",
+      "sha256": "ae0a041368296422ead78dd6ca717693e3231224901c07570e17198d90b0943d"
+    }
+  ]
+}

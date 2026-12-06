@@ -1,0 +1,30 @@
+{
+  "title": "F-9741 — Filtration station",
+  "documentId": "filter-en",
+  "family": "filter",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "F-9741"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "8.8",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "F-9741",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

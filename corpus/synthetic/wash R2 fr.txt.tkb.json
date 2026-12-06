@@ -1,0 +1,69 @@
+{
+  "title": "M-7620 — Ligne de lavage",
+  "documentId": "wash-fr",
+  "family": "wash",
+  "language": "fr",
+  "revision": "R2",
+  "superseded": false,
+  "date": "2025-05-19",
+  "equipment": [
+    "M-7620"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Pression nominale",
+      "value": "3,8",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "M-7620",
+      "verification": "verified",
+      "section": "Pression nominale",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    },
+    {
+      "key": "Coupure haute",
+      "value": "4,9",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "M-7620",
+      "verification": "verified",
+      "section": "Coupure haute",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "shutdown threshold",
+        "seuil d’arrêt"
+      ]
+    },
+    {
+      "key": "Température",
+      "value": "-7",
+      "unit": "°C",
+      "conditions": "hors service",
+      "equipment": "M-7620",
+      "verification": "verified",
+      "section": "Température",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    },
+    {
+      "key": "Cuve",
+      "value": "1 005",
+      "unit": "L",
+      "conditions": "usable capacity",
+      "equipment": "M-7620",
+      "verification": "verified",
+      "section": "Cuve",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    }
+  ]
+}

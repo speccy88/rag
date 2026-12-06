@@ -1,0 +1,25 @@
+# K-8081 — Reserve skid
+
+## Nominal pressure
+
+The nominal service pressure for K-8081 is 5.6 bar, with water at 20 °C.
+
+## High cutoff
+
+The upper shutdown threshold of K-8081 is 7.1 bar, with water at 20 °C.
+
+## Troubleshooting
+
+When alarm E159 appears while K-8081 is starting, first inspect the bypass indicator.
+
+## Temperature
+
+The minimum measured idle temperature on K-8081 is -12 °C.
+
+## Tank
+
+The usable tank capacity of K-8081 is 2,915 L, excluding dead volume.
+
+## Notes
+
+Distinguish K-8081 from K-8O81. These values cover water service only. Nominal values use gauge pressure.

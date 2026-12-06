@@ -1,0 +1,69 @@
+{
+  "title": "B-6201 — Tampon d’admission",
+  "documentId": "intake-fr",
+  "family": "intake",
+  "language": "fr",
+  "revision": "R2",
+  "superseded": false,
+  "date": "2025-05-19",
+  "equipment": [
+    "B-6201"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Pression nominale",
+      "value": "4,6",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "B-6201",
+      "verification": "verified",
+      "section": "Pression nominale",
+      "page": null,
+      "cell": "Mesures!B3",
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    },
+    {
+      "key": "Coupure haute",
+      "value": "6,1",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "B-6201",
+      "verification": "verified",
+      "section": "Coupure haute",
+      "page": null,
+      "cell": "Mesures!B4",
+      "aliases": [
+        "shutdown threshold",
+        "seuil d’arrêt"
+      ]
+    },
+    {
+      "key": "Température",
+      "value": "-14",
+      "unit": "°C",
+      "conditions": "hors service",
+      "equipment": "B-6201",
+      "verification": "verified",
+      "section": "Température",
+      "page": null,
+      "cell": "Mesures!B6",
+      "aliases": []
+    },
+    {
+      "key": "Cuve",
+      "value": "1 320",
+      "unit": "L",
+      "conditions": "usable capacity",
+      "equipment": "B-6201",
+      "verification": "verified",
+      "section": "Cuve",
+      "page": null,
+      "cell": "Mesures!B7",
+      "aliases": []
+    }
+  ]
+}

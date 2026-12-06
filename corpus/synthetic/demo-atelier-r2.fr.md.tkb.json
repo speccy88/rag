@@ -1,0 +1,14 @@
+{
+  "title": "M-4501 — fiche d’entretien de la pompe de l’atelier",
+  "language": "fr",
+  "documentId": "demo-atelier-fr",
+  "family": "demo-atelier",
+  "revision": "R2",
+  "date": "2025-02-12",
+  "equipment": ["M-4501"],
+  "collection": "Atelier de démonstration",
+  "facts": [
+    {"equipment": "M-4501", "key": "pression de service nominale", "aliases": ["nominal service pressure", "pression nominale"], "value": "5,4", "unit": "bar", "conditions": "eau à 20 °C", "verification": "verified", "section": "Pression d’essai"},
+    {"equipment": "M-4501", "key": "seuil d’arrêt", "aliases": ["shutdown threshold", "seuil de coupure"], "value": "6,8", "unit": "bar", "conditions": "eau à 20 °C", "verification": "verified", "section": "Pression d’essai"}
+  ]
+}

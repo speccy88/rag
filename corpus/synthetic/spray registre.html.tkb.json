@@ -1,0 +1,13 @@
+{
+  "title": "S-9401 — Registre bilingue / Bilingual register",
+  "documentId": "spray-register",
+  "family": "spray",
+  "revision": "R2",
+  "language": "mixed",
+  "date": "2025-05-19",
+  "equipment": [
+    "S-9401",
+    "S-94O1"
+  ],
+  "collection": "Test station / Poste d’essai"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "C-6805 — Boucle de refroidissement",
+  "documentId": "loop-fr",
+  "family": "loop",
+  "language": "fr",
+  "revision": "R2",
+  "superseded": false,
+  "date": "2025-05-19",
+  "equipment": [
+    "C-6805"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Pression nominale",
+      "value": "6,4",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "C-6805",
+      "verification": "verified",
+      "section": "Pression nominale",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    },
+    {
+      "key": "Coupure haute",
+      "value": "7,2",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "C-6805",
+      "verification": "verified",
+      "section": "Coupure haute",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "shutdown threshold",
+        "seuil d’arrêt"
+      ]
+    },
+    {
+      "key": "Température",
+      "value": "-25",
+      "unit": "°C",
+      "conditions": "hors service",
+      "equipment": "C-6805",
+      "verification": "verified",
+      "section": "Température",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    },
+    {
+      "key": "Cuve",
+      "value": "1 845",
+      "unit": "L",
+      "conditions": "usable capacity",
+      "equipment": "C-6805",
+      "verification": "verified",
+      "section": "Cuve",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    }
+  ]
+}

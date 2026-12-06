@@ -1,0 +1,14 @@
+{
+  "title": "M-4501 — workshop pump maintenance record",
+  "language": "en",
+  "documentId": "demo-atelier-en",
+  "family": "demo-atelier",
+  "revision": "R2",
+  "date": "2025-02-12",
+  "equipment": ["M-4501", "ACS880"],
+  "collection": "Workshop demo",
+  "facts": [
+    {"equipment": "M-4501", "key": "nominal service pressure", "aliases": ["pression de service nominale", "nominal pressure"], "value": "5.4", "unit": "bar", "conditions": "water at 20 °C", "verification": "verified", "section": "Acceptance test"},
+    {"equipment": "M-4501", "key": "shutdown threshold", "aliases": ["seuil d’arrêt", "trip threshold"], "value": "6.8", "unit": "bar", "conditions": "water at 20 °C", "verification": "verified", "section": "Acceptance test"}
+  ]
+}

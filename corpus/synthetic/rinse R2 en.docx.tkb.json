@@ -1,0 +1,69 @@
+{
+  "title": "M-3810 — Rinse module",
+  "documentId": "rinse-en",
+  "family": "rinse",
+  "language": "en",
+  "revision": "R2",
+  "superseded": false,
+  "date": "2025-05-19",
+  "equipment": [
+    "M-3810"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "4.8",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "M-3810",
+      "verification": "verified",
+      "section": "Nominal pressure",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    },
+    {
+      "key": "High cutoff",
+      "value": "5.9",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "M-3810",
+      "verification": "verified",
+      "section": "High cutoff",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "shutdown threshold",
+        "seuil d’arrêt"
+      ]
+    },
+    {
+      "key": "Temperature",
+      "value": "-8",
+      "unit": "°C",
+      "conditions": "idle",
+      "equipment": "M-3810",
+      "verification": "verified",
+      "section": "Temperature",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    },
+    {
+      "key": "Tank",
+      "value": "1,260",
+      "unit": "L",
+      "conditions": "usable capacity",
+      "equipment": "M-3810",
+      "verification": "verified",
+      "section": "Tank",
+      "page": null,
+      "cell": null,
+      "aliases": []
+    }
+  ]
+}

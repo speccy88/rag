@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "labels_sha256": "88334e68d03239ff6f3861e44a6cd2ca65c9e680eb1bb11c0a590c6bd0e34ebc",
+  "families": {
+    "dev": [
+      "ABB ACS355",
+      "TI LM358",
+      "booster",
+      "intake",
+      "loop",
+      "return",
+      "transfer",
+      "wash"
+    ],
+    "test": [
+      "Schneider ATV320",
+      "TI LM393",
+      "drain",
+      "filter",
+      "flush",
+      "reserve",
+      "rinse",
+      "spray"
+    ]
+  },
+  "counts": {
+    "dev": {
+      "en_en": 30,
+      "en_fr": 20,
+      "fr_en": 20,
+      "fr_fr": 30,
+      "mixed": 20
+    },
+    "test": {
+      "en_en": 30,
+      "en_fr": 20,
+      "fr_en": 20,
+      "fr_fr": 30,
+      "mixed": 20
+    }
+  }
+}

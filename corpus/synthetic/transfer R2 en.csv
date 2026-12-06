@@ -1,0 +1,8 @@
+Key,Original text
+P-612O — Transfer bay,
+Nominal pressure,"The nominal service pressure for P-612O is 8.3 bar, with water at 20 °C."
+High cutoff,"The upper shutdown threshold of P-612O is 9.7 bar, with water at 20 °C."
+Troubleshooting,"When alarm E049 appears while P-612O is starting, first inspect the suction flange."
+Temperature,The minimum measured idle temperature on P-612O is -18 °C.
+Tank,"The usable tank capacity of P-612O is 2,080 L, excluding dead volume."
+Notes,Distinguish P-612O from P-6120. These values cover water service only. Nominal values use gauge pressure.

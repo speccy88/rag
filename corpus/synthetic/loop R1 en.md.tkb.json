@@ -1,0 +1,30 @@
+{
+  "title": "C-6805 — Cooling loop",
+  "documentId": "loop-en",
+  "family": "loop",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "C-6805"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "6.0",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "C-6805",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

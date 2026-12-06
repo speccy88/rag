@@ -1,0 +1,7 @@
+# Source and label hashes refer to the byte streams recorded by the generator.
+synthetic/** -text
+synthetic/**/*.pdf -diff -merge
+synthetic/**/*.docx -diff -merge
+synthetic/**/*.xlsx -diff -merge
+synthetic/**/*.png -diff -merge
+labels.jsonl -text

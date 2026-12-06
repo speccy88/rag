@@ -1,0 +1,30 @@
+{
+  "title": "B-6201 — Intake buffer",
+  "documentId": "intake-en",
+  "family": "intake",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "B-6201"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "4.2",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "B-6201",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

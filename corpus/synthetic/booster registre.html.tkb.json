@@ -1,0 +1,13 @@
+{
+  "title": "V-4711 — Registre bilingue / Bilingual register",
+  "documentId": "booster-register",
+  "family": "booster",
+  "revision": "R2",
+  "language": "mixed",
+  "date": "2025-05-19",
+  "equipment": [
+    "V-4711",
+    "V-471I"
+  ],
+  "collection": "Test station / Poste d’essai"
+}

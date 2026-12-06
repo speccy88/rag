@@ -1,0 +1,30 @@
+{
+  "title": "K-8081 — Reserve skid",
+  "documentId": "reserve-en",
+  "family": "reserve",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "K-8081"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "5.2",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "K-8081",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "K-8081 — Registre bilingue / Bilingual register",
+  "documentId": "reserve-register",
+  "family": "reserve",
+  "revision": "R2",
+  "language": "mixed",
+  "date": "2025-05-19",
+  "equipment": [
+    "K-8081",
+    "K-8O81"
+  ],
+  "collection": "Test station / Poste d’essai"
+}

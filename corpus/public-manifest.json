@@ -1,0 +1,221 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "id": "acs355-user-manual-en",
+      "revision": "E",
+      "reference": "3AUA0000066143",
+      "language": "en",
+      "family": "ABB ACS355",
+      "equipment": [
+        "ACS355"
+      ],
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/805f31a82d524d8aa8a750011e2cd001/EN_ACS355_UM_E_A5.pdf",
+      "path": "acs355-user-manual-en.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "49aab44098854107ee26a9b702bd23afc004fbb98d7a76d137ba12455699eeac",
+      "bytes": 11378626,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "acs355-user-manual-fr",
+      "revision": "D",
+      "reference": "3AUA0000071760",
+      "language": "fr",
+      "family": "ABB ACS355",
+      "equipment": [
+        "ACS355"
+      ],
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/64c2910050f24049a31e653660fc04d1/FR_ACS355_UM_D.pdf",
+      "path": "acs355-user-manual-fr.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "b0fb1b66dfa88881f8213a586c8aab2551b07d8efa54cb7e9a34ebc47766395b",
+      "bytes": 10099789,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "acs355-quick-guide-en",
+      "revision": "C",
+      "reference": "3AXD50000622467",
+      "language": "en",
+      "family": "ABB ACS355",
+      "equipment": [
+        "ACS355"
+      ],
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/80127fbfd73f4ce98e8228c8dc643a86/EN_ACS355_QISG_C_A3.pdf",
+      "path": "acs355-quick-guide-en.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "cdeab36fce20aa52e2495c9192cf0bcbf7eee4863349877382c30ea2e257101a",
+      "bytes": 2594628,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "acs355-quick-guide-fr",
+      "revision": "A",
+      "reference": "3AXD50000629435",
+      "language": "fr",
+      "family": "ABB ACS355",
+      "equipment": [
+        "ACS355"
+      ],
+      "publisher": "ABB",
+      "url": "https://library.e.abb.com/public/7d85f37f599e4f1da53a482d79c12634/FR_ACS355_QISG_A_A3.pdf",
+      "path": "acs355-quick-guide-fr.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "61e57d9f2b50e7de22f8236893b984a4ae76fe7a57f83994ffdbd517a74c63de",
+      "bytes": 3351825,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "atv320-programming-en",
+      "revision": "06",
+      "reference": "NVE41295",
+      "language": "en",
+      "family": "Schneider ATV320",
+      "equipment": [
+        "ATV320"
+      ],
+      "publisher": "Schneider Electric",
+      "url": "https://download.se.com/files?p_Doc_Ref=NVE41295&p_File_Name=ATV320_Programming_Manual_EN_NVE41295_06.pdf&p_enDocType=User+guide",
+      "path": "atv320-programming-en.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "f5e9bb48167a2787e3186b37a3878e57777debd814ff280b781ecc9271d6d7d5",
+      "bytes": 7165399,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "atv320-programming-fr",
+      "revision": "05",
+      "reference": "NVE41296",
+      "language": "fr",
+      "family": "Schneider ATV320",
+      "equipment": [
+        "ATV320"
+      ],
+      "publisher": "Schneider Electric",
+      "url": "https://download.se.com/files?p_Doc_Ref=NVE41296&p_File_Name=ATV320_Programming_manual_FR_NVE41296_05.pdf&p_enDocType=User+guide",
+      "path": "atv320-programming-fr.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "868734047a7e1551fcc94005491cd274efba0a3c34e845287fb4d4d7b4e3e9dd",
+      "bytes": 5960238,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "atv320-installation-en",
+      "revision": "09",
+      "reference": "NVE41289",
+      "language": "en",
+      "family": "Schneider ATV320",
+      "equipment": [
+        "ATV320"
+      ],
+      "publisher": "Schneider Electric",
+      "url": "https://download.se.com/files?p_Doc_Ref=NVE41289&p_File_Name=ATV320_Installation_manual_EN_NVE41289_09.pdf&p_enDocType=User+guide",
+      "path": "atv320-installation-en.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "c181b4d7f11b1ebdc770c75e87e9431b78663b813836467e3503e50742eaebab",
+      "bytes": 10731478,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "atv320-installation-fr",
+      "revision": "09",
+      "reference": "NVE41290",
+      "language": "fr",
+      "family": "Schneider ATV320",
+      "equipment": [
+        "ATV320"
+      ],
+      "publisher": "Schneider Electric",
+      "url": "https://download.se.com/files?p_Doc_Ref=NVE41290&p_File_Name=ATV320-Installation-manual-FR-NVE41290-09.pdf&p_enDocType=User+guide",
+      "path": "atv320-installation-fr.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "422a8d5cff59811b7aa746679c9198b053ac3db96e8db997589f36e726be7753",
+      "bytes": 23636939,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "atv320-getting-started-en",
+      "revision": "04",
+      "reference": "NVE21763",
+      "language": "en",
+      "family": "Schneider ATV320",
+      "equipment": [
+        "ATV320"
+      ],
+      "publisher": "Schneider Electric",
+      "url": "https://download.se.com/files?p_Doc_Ref=NVE21763&p_File_Name=ATV320_Getting_Started_EN_NVE21763_04.pdf&p_enDocType=Instruction+sheet",
+      "path": "atv320-getting-started-en.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "7dd772a45743f37842dafc1aad952f8afa56726451e7ad7f162b68bbd1300b63",
+      "bytes": 1239077,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "atv320-getting-started-fr",
+      "revision": "04",
+      "reference": "NVE21771",
+      "language": "fr",
+      "family": "Schneider ATV320",
+      "equipment": [
+        "ATV320"
+      ],
+      "publisher": "Schneider Electric",
+      "url": "https://download.se.com/files?p_Doc_Ref=NVE21771&p_File_Name=ATV320_Getting_Started_FR_NVE21771_04.pdf&p_enDocType=Instruction+sheet",
+      "path": "atv320-getting-started-fr.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "c07f13c4db440048af4134b738953ff7e090d82333f35a31b2fc30edb00d1784",
+      "bytes": 1239915,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "ti-lm358",
+      "revision": "AB",
+      "reference": "SLOS068AB",
+      "language": "en",
+      "family": "TI LM358",
+      "equipment": [
+        "LM358"
+      ],
+      "publisher": "Texas Instruments",
+      "url": "https://www.ti.com/lit/ds/symlink/lm358.pdf",
+      "path": "ti-lm358.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "122f7f758102187e208c90cdae82e1a07d24ec0942c6f15758bbd6c3e0a38248",
+      "bytes": 4150759,
+      "retrieved_utc": "2026-12-06"
+    },
+    {
+      "id": "ti-lm393",
+      "revision": "AH",
+      "reference": "SLCS005AH",
+      "language": "en",
+      "family": "TI LM393",
+      "equipment": [
+        "LM393"
+      ],
+      "publisher": "Texas Instruments",
+      "url": "https://www.ti.com/lit/ds/symlink/lm393.pdf",
+      "path": "ti-lm393.pdf",
+      "collection": "Public manufacturer documents",
+      "redistribution": "Direct manufacturer download. Redistribution permission unverified. Excluded from release.",
+      "sha256": "74258554e577e5163ac52d2359c3c6c1e4458033fc74be9411005438fc82c5ba",
+      "bytes": 3290111,
+      "retrieved_utc": "2026-12-06"
+    }
+  ]
+}

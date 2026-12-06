@@ -1,0 +1,30 @@
+{
+  "title": "Z-5410 — Flush cabinet",
+  "documentId": "flush-en",
+  "family": "flush",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "Z-5410"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "8.0",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "Z-5410",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

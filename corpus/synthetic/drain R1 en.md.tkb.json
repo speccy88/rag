@@ -1,0 +1,30 @@
+{
+  "title": "D-7531 — Drain gallery",
+  "documentId": "drain-en",
+  "family": "drain",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "D-7531"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "7.0",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "D-7531",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

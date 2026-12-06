@@ -1,0 +1,30 @@
+{
+  "title": "B-6201 — Tampon d’admission",
+  "documentId": "intake-fr",
+  "family": "intake",
+  "language": "fr",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "B-6201"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Pression nominale",
+      "value": "4,2",
+      "unit": "bar",
+      "conditions": "eau à 20 °C",
+      "equipment": "B-6201",
+      "verification": "verified",
+      "section": "Ancienne révision",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

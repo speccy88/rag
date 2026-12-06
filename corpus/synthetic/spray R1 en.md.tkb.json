@@ -1,0 +1,30 @@
+{
+  "title": "S-9401 — Spray manifold",
+  "documentId": "spray-en",
+  "family": "spray",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "S-9401"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "5.9",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "S-9401",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

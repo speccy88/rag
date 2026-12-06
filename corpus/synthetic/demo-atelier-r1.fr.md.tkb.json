@@ -1,0 +1,14 @@
+{
+  "title": "M-4501 — fiche d’entretien archivée de la pompe",
+  "language": "fr",
+  "documentId": "demo-atelier-fr",
+  "family": "demo-atelier",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-10",
+  "equipment": ["M-4501"],
+  "collection": "Atelier de démonstration",
+  "facts": [
+    {"equipment": "M-4501", "key": "pression de service nominale", "aliases": ["nominal service pressure"], "value": "4,9", "unit": "bar", "conditions": "eau à 20 °C", "verification": "verified", "section": "Pression d’essai"}
+  ]
+}

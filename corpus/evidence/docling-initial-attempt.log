@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\fred_\Documents\Codex\2026-12-06\windows-11-cpu-knowledge-base-implementation\corpus\measure_pdf.py", line 114, in <module>
+    main()
+  File "C:\Users\fred_\Documents\Codex\2026-12-06\windows-11-cpu-knowledge-base-implementation\corpus\measure_pdf.py", line 69, in main
+    docling = docling_runner() if args.backend == "docling" else None
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\fred_\Documents\Codex\2026-12-06\windows-11-cpu-knowledge-base-implementation\corpus\measure_pdf.py", line 41, in docling_runner
+    import torch
+ModuleNotFoundError: No module named 'torch'

@@ -1,0 +1,423 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "title": "M-4501 — fiche d’entretien archivée de la pompe",
+      "language": "fr",
+      "documentId": "demo-atelier-fr",
+      "family": "demo-atelier",
+      "revision": "R1",
+      "superseded": true,
+      "date": "2024-11-10",
+      "equipment": [
+        "M-4501"
+      ],
+      "collection": "Atelier de démonstration",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "pression de service nominale",
+          "aliases": [
+            "nominal service pressure"
+          ],
+          "value": "4,9",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "verification": "verified",
+          "section": "Pression d’essai"
+        }
+      ],
+      "path": "demo-atelier-r1.fr.md",
+      "sha256": "b477b888420980a934891ab72479e1f1b2cdafd8129458e5087b9add30b514f1"
+    },
+    {
+      "title": "M-4501 — workshop pump maintenance record",
+      "language": "en",
+      "documentId": "demo-atelier-en",
+      "family": "demo-atelier",
+      "revision": "R2",
+      "date": "2025-02-12",
+      "equipment": [
+        "M-4501",
+        "ACS880"
+      ],
+      "collection": "Workshop demo",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "nominal service pressure",
+          "aliases": [
+            "pression de service nominale",
+            "nominal pressure"
+          ],
+          "value": "5.4",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "verification": "verified",
+          "section": "Acceptance test"
+        },
+        {
+          "equipment": "M-4501",
+          "key": "shutdown threshold",
+          "aliases": [
+            "seuil d’arrêt",
+            "trip threshold"
+          ],
+          "value": "6.8",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "verification": "verified",
+          "section": "Acceptance test"
+        }
+      ],
+      "path": "demo-atelier-r2.en.md",
+      "sha256": "c0b1b2aa5b66fb48854d9633d168d848d9b6139830d93508ffd2281c1f599344"
+    },
+    {
+      "title": "M-4501 — fiche d’entretien de la pompe de l’atelier",
+      "language": "fr",
+      "documentId": "demo-atelier-fr",
+      "family": "demo-atelier",
+      "revision": "R2",
+      "date": "2025-02-12",
+      "equipment": [
+        "M-4501"
+      ],
+      "collection": "Atelier de démonstration",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "pression de service nominale",
+          "aliases": [
+            "nominal service pressure",
+            "pression nominale"
+          ],
+          "value": "5,4",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "verification": "verified",
+          "section": "Pression d’essai"
+        },
+        {
+          "equipment": "M-4501",
+          "key": "seuil d’arrêt",
+          "aliases": [
+            "shutdown threshold",
+            "seuil de coupure"
+          ],
+          "value": "6,8",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "verification": "verified",
+          "section": "Pression d’essai"
+        }
+      ],
+      "path": "demo-atelier-r2.fr.md",
+      "sha256": "0eac2aa24a77548912e49fa97233da27484e3ed360604296f8a8c8de64581bff"
+    },
+    {
+      "title": "Registre de l’atelier / Workshop equipment register",
+      "language": "mixed",
+      "documentId": "demo-atelier-register",
+      "family": "demo-atelier",
+      "revision": "R2",
+      "date": "2025-02-12",
+      "equipment": [
+        "M-4501",
+        "M-450I",
+        "ACS880"
+      ],
+      "collection": "Workshop demo",
+      "facts": [
+        {
+          "equipment": "M-4501",
+          "key": "location",
+          "aliases": [
+            "emplacement",
+            "bay",
+            "baie"
+          ],
+          "value": "3",
+          "unit": "bay / baie",
+          "conditions": "workshop register",
+          "verification": "verified",
+          "section": "Identification"
+        },
+        {
+          "equipment": "M-450I",
+          "key": "location",
+          "aliases": [
+            "emplacement",
+            "bay",
+            "baie"
+          ],
+          "value": "1",
+          "unit": "bay / baie",
+          "conditions": "workshop register",
+          "verification": "verified",
+          "section": "Identification"
+        }
+      ],
+      "path": "demo-registre.md",
+      "sha256": "ae0a041368296422ead78dd6ca717693e3231224901c07570e17198d90b0943d"
+    },
+    {
+      "title": "B-6201 — Tampon d’admission",
+      "documentId": "intake-fr",
+      "family": "intake",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "B-6201"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "4,6",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": null,
+          "cell": "Mesures!B3",
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "6,1",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": null,
+          "cell": "Mesures!B4",
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-14",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Température",
+          "page": null,
+          "cell": "Mesures!B6",
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "1 320",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "B-6201",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": null,
+          "cell": "Mesures!B7",
+          "aliases": []
+        }
+      ],
+      "path": "intake R2 fr.xlsx",
+      "sha256": "3c1812862cab1d35889eec5b5f16b844e32c059f713319868e5c53cefe253b06"
+    },
+    {
+      "title": "B-6201 — Courbe de vibration / Vibration curve",
+      "documentId": "intake-curve",
+      "family": "intake",
+      "revision": "R2",
+      "language": "mixed",
+      "date": "2025-05-19",
+      "equipment": [
+        "B-6201"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "figures": [
+        {
+          "title": "Courbe de vibration / Vibration curve",
+          "page": 2,
+          "section": "Vibration curve",
+          "axes": {
+            "x": {
+              "label": "Débit / Flow",
+              "unit": "L/min"
+            },
+            "y": {
+              "label": "Vibration",
+              "unit": "mm/s RMS"
+            }
+          },
+          "series": [
+            {
+              "label": "Série A / Series A"
+            }
+          ],
+          "verification": "axes only"
+        }
+      ],
+      "path": "intake courbe-chart.pdf",
+      "sha256": "2dd6bd2b855cb4f071a977d682f94a632ebe143898eb9961f26bb3ce0ea1cc46"
+    },
+    {
+      "title": "P-612O — Baie de transfert",
+      "documentId": "transfer-fr",
+      "family": "transfer",
+      "language": "fr",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "P-612O"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Pression nominale",
+          "value": "8,3",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Pression nominale",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "Coupure haute",
+          "value": "9,7",
+          "unit": "bar",
+          "conditions": "eau à 20 °C",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Coupure haute",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Température",
+          "value": "-18",
+          "unit": "°C",
+          "conditions": "hors service",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Température",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Cuve",
+          "value": "2 080",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "P-612O",
+          "verification": "verified",
+          "section": "Cuve",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "transfer R2 fr.pdf",
+      "sha256": "63ef3bdafaee57dbb5c3197112a5a11cf81853ed62487ff3f4f290c87bd5a5ff"
+    },
+    {
+      "title": "V-4711 — Booster rack",
+      "documentId": "booster-en",
+      "family": "booster",
+      "language": "en",
+      "revision": "R2",
+      "superseded": false,
+      "date": "2025-05-19",
+      "equipment": [
+        "V-4711"
+      ],
+      "collection": "Test station / Poste d’essai",
+      "facts": [
+        {
+          "key": "Nominal pressure",
+          "value": "5.2",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Nominal pressure",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "nominal service pressure",
+            "pression de service nominale"
+          ]
+        },
+        {
+          "key": "High cutoff",
+          "value": "6.3",
+          "unit": "bar",
+          "conditions": "water at 20 °C",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "High cutoff",
+          "page": 1,
+          "cell": null,
+          "aliases": [
+            "shutdown threshold",
+            "seuil d’arrêt"
+          ]
+        },
+        {
+          "key": "Temperature",
+          "value": "-22",
+          "unit": "°C",
+          "conditions": "idle",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Temperature",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        },
+        {
+          "key": "Tank",
+          "value": "3,150",
+          "unit": "L",
+          "conditions": "usable capacity",
+          "equipment": "V-4711",
+          "verification": "verified",
+          "section": "Tank",
+          "page": 1,
+          "cell": null,
+          "aliases": []
+        }
+      ],
+      "path": "booster R2 en.pdf",
+      "sha256": "ba73c9f4acbdca6f1d0daf10452e68c6847700cff24bcefee1114d296721c773"
+    }
+  ],
+  "questions": [
+    "What is the nominal service pressure of M-4501?",
+    "Quel est le seuil d’arrêt de la pompe M-4501 à 20 °C?",
+    "Where is M-450I in the workshop register?",
+    "Que signale le défaut F0001 de M-4501?",
+    "Show the B-6201 vibration curve.",
+    "Quelle est la pression de service nominale de B-6201?"
+  ]
+}

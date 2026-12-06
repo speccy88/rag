@@ -1,0 +1,30 @@
+{
+  "title": "M-7620 — Wash line",
+  "documentId": "wash-en",
+  "family": "wash",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "M-7620"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "3.2",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "M-7620",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

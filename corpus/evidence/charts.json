@@ -1,0 +1,639 @@
+{
+  "method": "single-series connected PDF strokes, numeric text tick calibration",
+  "chart_page_selection": "known page supplied, no retrieval measured here",
+  "charts": 12,
+  "axis_pairs_with_correct_units": 12,
+  "points_within_tolerance": 60,
+  "expected_points": 60,
+  "median_ms": 9.655250003561378,
+  "measurements": [
+    {
+      "path": "intake courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 17.45029992889613,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.0
+        ],
+        [
+          20.0,
+          2.4
+        ],
+        [
+          30.0,
+          3.2
+        ],
+        [
+          40.0,
+          3.4
+        ],
+        [
+          50.0,
+          4.6
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "2dd6bd2b855cb4f071a977d682f94a632ebe143898eb9961f26bb3ce0ea1cc46",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "transfer courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 9.576000040397048,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.8
+        ],
+        [
+          20.0,
+          2.2
+        ],
+        [
+          30.0,
+          2.8
+        ],
+        [
+          40.0,
+          3.5
+        ],
+        [
+          50.0,
+          4.9
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "7fb59af722654ccc5c9e3f0a07c2bde148bd13de5ed71ce6697d740534067911",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "booster courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 12.746299966238439,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          2.0
+        ],
+        [
+          20.0,
+          2.7
+        ],
+        [
+          30.0,
+          3.3
+        ],
+        [
+          40.0,
+          3.1
+        ],
+        [
+          50.0,
+          4.8
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "0188eb5dcabab288d83b677a788adef032d803c861268eb0aa54e43a267a4a35",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "wash courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 7.956999936141074,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.4
+        ],
+        [
+          20.0,
+          1.8
+        ],
+        [
+          30.0,
+          2.1
+        ],
+        [
+          40.0,
+          3.2
+        ],
+        [
+          50.0,
+          3.9
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "51cc25e5d30e5482666cbc010ebf5646749ece3f2b3b0548d34dea2a4293dc51",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "loop courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 8.974500000476837,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.1
+        ],
+        [
+          20.0,
+          1.2
+        ],
+        [
+          30.0,
+          2.3
+        ],
+        [
+          40.0,
+          4.1
+        ],
+        [
+          50.0,
+          4.2
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "1e2919e683d81b2ac2e35771b5b662a2e2ea6b321436b9c27735a94038e5e363",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "return courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 9.83340002130717,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.5
+        ],
+        [
+          20.0,
+          1.8
+        ],
+        [
+          30.0,
+          3.1
+        ],
+        [
+          40.0,
+          3.6
+        ],
+        [
+          50.0,
+          4.2
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "dace737424f67ef6bf13a5fbfd382e132a52f08dcc37e17b67afe9166d444c0b",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "spray courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 9.734499966725707,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          2.5
+        ],
+        [
+          20.0,
+          3.0
+        ],
+        [
+          30.0,
+          3.1
+        ],
+        [
+          40.0,
+          4.0
+        ],
+        [
+          50.0,
+          4.7
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "bdaba34706a466c241cc086e51b13fa92beac5f46d1c41f6d55759aea95b2ce0",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "drain courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 6.1978999292477965,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          2.5
+        ],
+        [
+          20.0,
+          2.2
+        ],
+        [
+          30.0,
+          3.1
+        ],
+        [
+          40.0,
+          3.4
+        ],
+        [
+          50.0,
+          4.9
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "4da87922d9070bc853d81f75beb65eed9d9e02fcd5542ce6db45e7c9a59fd3bf",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "filter courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 25.086300098337233,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          2.0
+        ],
+        [
+          20.0,
+          2.8
+        ],
+        [
+          30.0,
+          3.9
+        ],
+        [
+          40.0,
+          4.7
+        ],
+        [
+          50.0,
+          5.3
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "461faf53d83a4ce1004df0f25b52493b421775c230e7d9289c25f64df8a5c84b",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "rinse courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 8.967799949459732,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.0
+        ],
+        [
+          20.0,
+          1.3
+        ],
+        [
+          30.0,
+          1.8
+        ],
+        [
+          40.0,
+          2.4
+        ],
+        [
+          50.0,
+          3.8
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "2e4fbbf3f6d28d37340662e9c7fde6d0356f4c15a23b6b5de82c18f58022dda3",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "reserve courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 13.183999923057854,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.2
+        ],
+        [
+          20.0,
+          1.6
+        ],
+        [
+          30.0,
+          2.0
+        ],
+        [
+          40.0,
+          2.2
+        ],
+        [
+          50.0,
+          4.7
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "49425c9fd466c85736c3a11d28df083a983f4267659e1fa60032d17ed279b974",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    },
+    {
+      "path": "flush courbe-chart.pdf",
+      "page": 2,
+      "elapsed_ms": 3.923000069335103,
+      "status": "measured",
+      "axes": {
+        "x": {
+          "label": "Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "legend": "Series A",
+      "values": [
+        [
+          10.0,
+          1.8
+        ],
+        [
+          20.0,
+          2.7
+        ],
+        [
+          30.0,
+          3.6
+        ],
+        [
+          40.0,
+          3.1
+        ],
+        [
+          50.0,
+          4.4
+        ]
+      ],
+      "uncertainty": "Reported scale resolution \u00b10.1 mm/s RMS. No interpolation beyond measured chart points.",
+      "sha256": "d62c1db02fbfe85176da36badf5e33d1d0e98c2caadc6964d4176f20e976afa0",
+      "axis_units_match": true,
+      "point_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "points_within_tolerance": 5,
+      "expected_points": 5
+    }
+  ],
+  "public_layout_attempts": [
+    {
+      "path": "ti-lm358.pdf",
+      "page": 15,
+      "elapsed_ms": 94.6338000940159,
+      "status": "unsupported_layout",
+      "reason": "single labelled series with explicit flow and vibration units not recognized"
+    },
+    {
+      "path": "ti-lm393.pdf",
+      "page": 15,
+      "elapsed_ms": 68.67509998846799,
+      "status": "unsupported_layout",
+      "reason": "single labelled series with explicit flow and vibration units not recognized"
+    }
+  ]
+}

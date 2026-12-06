@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+public/
+public-audit/
+derived/
+.docling-venv/
+.docling-cache/
+*.part

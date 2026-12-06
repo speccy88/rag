@@ -1,0 +1,14 @@
+{
+  "title": "Registre de l’atelier / Workshop equipment register",
+  "language": "mixed",
+  "documentId": "demo-atelier-register",
+  "family": "demo-atelier",
+  "revision": "R2",
+  "date": "2025-02-12",
+  "equipment": ["M-4501", "M-450I", "ACS880"],
+  "collection": "Workshop demo",
+  "facts": [
+    {"equipment": "M-4501", "key": "location", "aliases": ["emplacement", "bay", "baie"], "value": "3", "unit": "bay / baie", "conditions": "workshop register", "verification": "verified", "section": "Identification"},
+    {"equipment": "M-450I", "key": "location", "aliases": ["emplacement", "bay", "baie"], "value": "1", "unit": "bay / baie", "conditions": "workshop register", "verification": "verified", "section": "Identification"}
+  ]
+}

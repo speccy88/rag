@@ -1,0 +1,25 @@
+# M-7620 — Ligne de lavage
+
+## Pression nominale
+
+La pression de service nominale de M-7620 est de 3,8 bar, pour de l’eau à 20 °C.
+
+## Coupure haute
+
+Le seuil de coupure haute de M-7620 est de 4,9 bar, pour de l’eau à 20 °C.
+
+## Dépannage
+
+Lorsque l’alarme E071 survient au démarrage de M-7620, inspecter d’abord le composant suivant : électrovanne de vidange.
+
+## Température
+
+La température minimale mesurée hors service est de -7 °C sur M-7620.
+
+## Cuve
+
+La capacité utile de la cuve de M-7620 est de 1 005 L, hors du volume mort.
+
+## Notes
+
+Ne pas confondre M-7620 avec M-76Z0. Ces mesures sont limitées à l’eau. Les valeurs nominales supposent une pression relative.

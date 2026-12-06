@@ -1,0 +1,181 @@
+{
+  "counts": {
+    "synthetic_source_hashes": 76,
+    "workbook_merges_and_formula_caches": 4,
+    "public_source_hashes": 12,
+    "labels": 240,
+    "unanswerable": 40,
+    "public_page_anchors": 14,
+    "labelled_cell_anchors": 41
+  },
+  "splits": {
+    "format": 1,
+    "labels_sha256": "88334e68d03239ff6f3861e44a6cd2ca65c9e680eb1bb11c0a590c6bd0e34ebc",
+    "families": {
+      "dev": [
+        "ABB ACS355",
+        "TI LM358",
+        "booster",
+        "intake",
+        "loop",
+        "return",
+        "transfer",
+        "wash"
+      ],
+      "test": [
+        "Schneider ATV320",
+        "TI LM393",
+        "drain",
+        "filter",
+        "flush",
+        "reserve",
+        "rinse",
+        "spray"
+      ]
+    },
+    "counts": {
+      "dev": {
+        "en_en": 30,
+        "en_fr": 20,
+        "fr_en": 20,
+        "fr_fr": 30,
+        "mixed": 20
+      },
+      "test": {
+        "en_en": 30,
+        "en_fr": 20,
+        "fr_en": 20,
+        "fr_fr": 30,
+        "mixed": 20
+      }
+    }
+  },
+  "public_anchors": [
+    {
+      "id": "TKB-001",
+      "source": "acs355-user-manual-en.pdf",
+      "sha256": "49aab44098854107ee26a9b702bd23afc004fbb98d7a76d137ba12455699eeac",
+      "page": 3,
+      "printed_label_from_pdf": "3",
+      "marker_count": 1,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-002",
+      "source": "ti-lm358.pdf",
+      "sha256": "122f7f758102187e208c90cdae82e1a07d24ec0942c6f15758bbd6c3e0a38248",
+      "page": 10,
+      "printed_label_from_pdf": "10",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-031",
+      "source": "acs355-quick-guide-fr.pdf",
+      "sha256": "61e57d9f2b50e7de22f8236893b984a4ae76fe7a57f83994ffdbd517a74c63de",
+      "page": 2,
+      "printed_label_from_pdf": "2",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-051",
+      "source": "acs355-quick-guide-en.pdf",
+      "sha256": "cdeab36fce20aa52e2495c9192cf0bcbf7eee4863349877382c30ea2e257101a",
+      "page": 2,
+      "printed_label_from_pdf": "2",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-052",
+      "source": "ti-lm358.pdf",
+      "sha256": "122f7f758102187e208c90cdae82e1a07d24ec0942c6f15758bbd6c3e0a38248",
+      "page": 1,
+      "printed_label_from_pdf": "1",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-071",
+      "source": "acs355-quick-guide-fr.pdf",
+      "sha256": "61e57d9f2b50e7de22f8236893b984a4ae76fe7a57f83994ffdbd517a74c63de",
+      "page": 2,
+      "printed_label_from_pdf": "2",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-072",
+      "source": "acs355-user-manual-fr.pdf",
+      "sha256": "b0fb1b66dfa88881f8213a586c8aab2551b07d8efa54cb7e9a34ebc47766395b",
+      "page": 3,
+      "printed_label_from_pdf": "3",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-121",
+      "source": "atv320-programming-en.pdf",
+      "sha256": "f5e9bb48167a2787e3186b37a3878e57777debd814ff280b781ecc9271d6d7d5",
+      "page": 1,
+      "printed_label_from_pdf": "1",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-122",
+      "source": "atv320-getting-started-en.pdf",
+      "sha256": "7dd772a45743f37842dafc1aad952f8afa56726451e7ad7f162b68bbd1300b63",
+      "page": 1,
+      "printed_label_from_pdf": "1",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-123",
+      "source": "ti-lm393.pdf",
+      "sha256": "74258554e577e5163ac52d2359c3c6c1e4458033fc74be9411005438fc82c5ba",
+      "page": 17,
+      "printed_label_from_pdf": "17",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-151",
+      "source": "atv320-installation-fr.pdf",
+      "sha256": "422a8d5cff59811b7aa746679c9198b053ac3db96e8db997589f36e726be7753",
+      "page": 16,
+      "printed_label_from_pdf": "16",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-152",
+      "source": "atv320-getting-started-fr.pdf",
+      "sha256": "c07f13c4db440048af4134b738953ff7e090d82333f35a31b2fc30edb00d1784",
+      "page": 1,
+      "printed_label_from_pdf": "1",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-171",
+      "source": "atv320-installation-en.pdf",
+      "sha256": "c181b4d7f11b1ebdc770c75e87e9431b78663b813836467e3503e50742eaebab",
+      "page": 15,
+      "printed_label_from_pdf": "15",
+      "marker_count": 2,
+      "status": "pass"
+    },
+    {
+      "id": "TKB-191",
+      "source": "atv320-programming-fr.pdf",
+      "sha256": "868734047a7e1551fcc94005491cd274efba0a3c34e845287fb4d4d7b4e3e9dd",
+      "page": 1,
+      "printed_label_from_pdf": "1",
+      "marker_count": 2,
+      "status": "pass"
+    }
+  ]
+}

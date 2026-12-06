@@ -1,0 +1,30 @@
+{
+  "title": "M-3810 — Rinse module",
+  "documentId": "rinse-en",
+  "family": "rinse",
+  "language": "en",
+  "revision": "R1",
+  "superseded": true,
+  "date": "2024-11-15",
+  "equipment": [
+    "M-3810"
+  ],
+  "collection": "Test station / Poste d’essai",
+  "facts": [
+    {
+      "key": "Nominal pressure",
+      "value": "4.3",
+      "unit": "bar",
+      "conditions": "water at 20 °C",
+      "equipment": "M-3810",
+      "verification": "verified",
+      "section": "Archived record",
+      "page": null,
+      "cell": null,
+      "aliases": [
+        "nominal service pressure",
+        "pression de service nominale"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "format": 1,
+  "charts": [
+    {
+      "document": "intake courbe-chart.pdf",
+      "sha256": "2dd6bd2b855cb4f071a977d682f94a632ebe143898eb9961f26bb3ce0ea1cc46",
+      "family": "intake",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.0
+        ],
+        [
+          20,
+          2.4
+        ],
+        [
+          30,
+          3.2
+        ],
+        [
+          40,
+          3.4
+        ],
+        [
+          50,
+          4.6
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "transfer courbe-chart.pdf",
+      "sha256": "7fb59af722654ccc5c9e3f0a07c2bde148bd13de5ed71ce6697d740534067911",
+      "family": "transfer",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.8
+        ],
+        [
+          20,
+          2.2
+        ],
+        [
+          30,
+          2.8
+        ],
+        [
+          40,
+          3.5
+        ],
+        [
+          50,
+          4.9
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "booster courbe-chart.pdf",
+      "sha256": "0188eb5dcabab288d83b677a788adef032d803c861268eb0aa54e43a267a4a35",
+      "family": "booster",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          2.0
+        ],
+        [
+          20,
+          2.7
+        ],
+        [
+          30,
+          3.3
+        ],
+        [
+          40,
+          3.1
+        ],
+        [
+          50,
+          4.8
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "wash courbe-chart.pdf",
+      "sha256": "51cc25e5d30e5482666cbc010ebf5646749ece3f2b3b0548d34dea2a4293dc51",
+      "family": "wash",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.4
+        ],
+        [
+          20,
+          1.8
+        ],
+        [
+          30,
+          2.1
+        ],
+        [
+          40,
+          3.2
+        ],
+        [
+          50,
+          3.9
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "loop courbe-chart.pdf",
+      "sha256": "1e2919e683d81b2ac2e35771b5b662a2e2ea6b321436b9c27735a94038e5e363",
+      "family": "loop",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.1
+        ],
+        [
+          20,
+          1.2
+        ],
+        [
+          30,
+          2.3
+        ],
+        [
+          40,
+          4.1
+        ],
+        [
+          50,
+          4.2
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "return courbe-chart.pdf",
+      "sha256": "dace737424f67ef6bf13a5fbfd382e132a52f08dcc37e17b67afe9166d444c0b",
+      "family": "return",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.5
+        ],
+        [
+          20,
+          1.8
+        ],
+        [
+          30,
+          3.1
+        ],
+        [
+          40,
+          3.6
+        ],
+        [
+          50,
+          4.2
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "spray courbe-chart.pdf",
+      "sha256": "bdaba34706a466c241cc086e51b13fa92beac5f46d1c41f6d55759aea95b2ce0",
+      "family": "spray",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          2.5
+        ],
+        [
+          20,
+          3.0
+        ],
+        [
+          30,
+          3.1
+        ],
+        [
+          40,
+          4.0
+        ],
+        [
+          50,
+          4.7
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "drain courbe-chart.pdf",
+      "sha256": "4da87922d9070bc853d81f75beb65eed9d9e02fcd5542ce6db45e7c9a59fd3bf",
+      "family": "drain",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          2.5
+        ],
+        [
+          20,
+          2.2
+        ],
+        [
+          30,
+          3.1
+        ],
+        [
+          40,
+          3.4
+        ],
+        [
+          50,
+          4.9
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "filter courbe-chart.pdf",
+      "sha256": "461faf53d83a4ce1004df0f25b52493b421775c230e7d9289c25f64df8a5c84b",
+      "family": "filter",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          2.0
+        ],
+        [
+          20,
+          2.8
+        ],
+        [
+          30,
+          3.9
+        ],
+        [
+          40,
+          4.7
+        ],
+        [
+          50,
+          5.3
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "rinse courbe-chart.pdf",
+      "sha256": "2e4fbbf3f6d28d37340662e9c7fde6d0356f4c15a23b6b5de82c18f58022dda3",
+      "family": "rinse",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.0
+        ],
+        [
+          20,
+          1.3
+        ],
+        [
+          30,
+          1.8
+        ],
+        [
+          40,
+          2.4
+        ],
+        [
+          50,
+          3.8
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "reserve courbe-chart.pdf",
+      "sha256": "49425c9fd466c85736c3a11d28df083a983f4267659e1fa60032d17ed279b974",
+      "family": "reserve",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.2
+        ],
+        [
+          20,
+          1.6
+        ],
+        [
+          30,
+          2.0
+        ],
+        [
+          40,
+          2.2
+        ],
+        [
+          50,
+          4.7
+        ]
+      ],
+      "point_tolerance": 0.2
+    },
+    {
+      "document": "flush courbe-chart.pdf",
+      "sha256": "d62c1db02fbfe85176da36badf5e33d1d0e98c2caadc6964d4176f20e976afa0",
+      "family": "flush",
+      "page": 2,
+      "axes": {
+        "x": {
+          "label": "Débit / Flow",
+          "unit": "L/min"
+        },
+        "y": {
+          "label": "Vibration",
+          "unit": "mm/s RMS"
+        }
+      },
+      "conditions": "20 °C, water",
+      "series": "Series A",
+      "values": [
+        [
+          10,
+          1.8
+        ],
+        [
+          20,
+          2.7
+        ],
+        [
+          30,
+          3.6
+        ],
+        [
+          40,
+          3.1
+        ],
+        [
+          50,
+          4.4
+        ]
+      ],
+      "point_tolerance": 0.2
+    }
+  ]
+}
