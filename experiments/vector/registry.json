@@ -1,0 +1,8 @@
+[
+  {"candidate":"SQLite FTS5","version":"SQLite 3.53.3","mode":"unicode61 weighted BM25 and highlights","status":"measured","evidence":"artifacts/storage/acceptance.jsonl"},
+  {"candidate":"NumPy","version":"2.4.3","mode":"single-thread exact FP32 cosine reference","status":"measured","evidence":"artifacts/vector/full/summary.jsonl"},
+  {"candidate":"sqlite-vec","version":"v0.1.9","mode":"exact FP32 and int8 cosine","status":"measured","evidence":"artifacts/vector/full/summary.jsonl"},
+  {"candidate":"sqlite-vector","version":"1.2.0","mode":"ordinary BLOB table exact FP32 and int8 cosine","status":"measured","evidence":"artifacts/vector/full/summary.jsonl"},
+  {"candidate":"vectorlite","version":"v0.2.0","mode":"HNSW cosine","status":"measured","evidence":"artifacts/vector/full/summary.jsonl","durability":"rollback and crash consistency probe failed","recoveryEvidence":"artifacts/vector/recovery/recovery.json"},
+  {"candidate":"sqlite-vss","version":"v0.1.2","mode":"Faiss vector extension compatibility","status":"unsupported","reason":"The exact official GitHub release and its PyPI wheels contain Linux/macOS binaries and no Windows x64 distribution.","artifactSource":"https://github.com/asg017/sqlite-vss/releases/tag/v0.1.2","wheelSource":"https://pypi.org/project/sqlite-vss/0.1.2/#files"}
+]

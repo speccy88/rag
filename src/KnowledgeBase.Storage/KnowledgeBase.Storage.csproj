@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <RootNamespace>TechnicalKnowledgeBase.Storage</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="[10.0.12]" />
+    <PackageReference Include="PdfPig" Version="[0.1.16]" />
+    <PackageReference Include="PDFtoImage" Version="[5.4.0]" />
+    <PackageReference Include="HtmlAgilityPack" Version="[1.13.1]" />
+  </ItemGroup>
+</Project>
