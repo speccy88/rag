@@ -6,16 +6,17 @@ The eight demo files include the bilingual M-4501 workshop example, a superseded
 
 ## Reproduce
 
-Run from the project root on Windows. Only the corpus authoring and benchmarking scripts require Python.
+Run from the project root on Windows. The corpus and reference extraction trials used Python 3.12.10. Only the corpus authoring and benchmarking scripts require Python.
 
 ```powershell
 py -3.12 -m venv corpus/.venv
 corpus/.venv/Scripts/python.exe -m pip install -r corpus/requirements.lock
 corpus/.venv/Scripts/python.exe corpus/download_public.py
-corpus/.venv/Scripts/python.exe corpus/generate.py
 corpus/.venv/Scripts/python.exe corpus/verify.py
 corpus/.venv/Scripts/python.exe corpus/extract_passages.py
 ```
+
+`corpus/.venv/Scripts/python.exe corpus/generate.py` regenerates the synthetic sources and label manifests. Use the committed fixtures for a frozen benchmark. `corpus/.venv/Scripts/python.exe corpus/make_reliability_fixtures.py` creates encrypted and malformed PDFs, an unreadable image and a Unicode test filename under `corpus/derived/reliability/` for application acceptance tests.
 
 `corpus/synthetic/` and `corpus/public/` are the source folders. Each `.tkb.json` sidecar is metadata for its companion file. The exact labels, chart arrays and results stay outside those folders. `corpus/derived/passages.jsonl` includes extracted public-manufacturer text and is a local disposable benchmark artifact. Its sibling `passages.stats.jsonl` records timings and per-file status.
 
