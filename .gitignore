@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+**/__pycache__/
+*.pyc
+.nuget/
+.work/
+.tools/
+.venv/
+artifacts/
+models/
+corpus/public/
+*.part
+*.user
+*.db-wal
+*.db-shm
