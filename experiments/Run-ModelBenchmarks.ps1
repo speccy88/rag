@@ -10,9 +10,13 @@ $python = Join-Path $PSScriptRoot '.venv/Scripts/python.exe'
 if (-not (Test-Path -LiteralPath $python)) {
     throw "Create the experiment environment from experiments/requirements.lock first. The release app does not use it."
 }
-function Invoke-Experiment([string[]]$arguments) {
+function Invoke-Experiment([string[]]$arguments, [switch]$AllowFailure) {
     & $python @arguments
-    if ($LASTEXITCODE -ne 0) { throw "Experiment exited $LASTEXITCODE. Arguments: $arguments" }
+    if ($LASTEXITCODE -ne 0) {
+        $message = "Experiment exited $LASTEXITCODE. Arguments: $arguments"
+        if ($AllowFailure) { Write-Warning $message }
+        else { throw $message }
+    }
 }
 Push-Location -LiteralPath $project
 try {
@@ -20,7 +24,7 @@ try {
     if ($Provision) {
         $artifactSet = if ($Mode -eq 'Full') { 'all' } else { 'core' }
         Invoke-Experiment @('experiments/provision.py',$artifactSet)
-        if ($Mode -eq 'Full') { Invoke-Experiment @('experiments/provision_encoders.py') }
+        if ($Mode -eq 'Full') { Invoke-Experiment @('experiments/provision_encoders.py') -AllowFailure }
     }
     Invoke-Experiment @('experiments/e5_parity.py','--threads',"$Threads",'--output',"experiments/results/e5-parity-$stamp.json")
     if ($Mode -eq 'Quick') {
@@ -28,8 +32,8 @@ try {
     }
     else {
         Invoke-Experiment @('experiments/benchmark_encoders.py','--run',"encoders-full-$stamp",'--threads',"$Threads")
-        Invoke-Experiment @('experiments/benchmark_generation.py','--run',"generation-full-$stamp",'--threads',"$Threads")
-        Invoke-Experiment @('experiments/benchmark_genai.py','--run',"genai-cpu-win-$stamp",'--threads',"$Threads")
+        Invoke-Experiment @('experiments/benchmark_generation.py','--run',"generation-full-$stamp",'--threads',"$Threads") -AllowFailure
+        Invoke-Experiment @('experiments/benchmark_genai.py','--run',"genai-cpu-win-$stamp",'--threads',"$Threads") -AllowFailure
         $passages = 'corpus/derived/passages.jsonl'
         $labels = 'corpus/labels.jsonl'
         if (-not (Test-Path -LiteralPath $passages)) {

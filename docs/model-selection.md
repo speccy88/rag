@@ -23,6 +23,29 @@ Synthetic development retrieval used 113 labelled questions, 93 answerable, agai
 
 Granite FP32 is the preferred measured semantic profile. Unfiltered BM25 covered 23/24 English and 24/24 French same-language items, and covered 1/14 French queries for English evidence and 2/15 English queries for French evidence. It remains the lowest-dependency profile for exact and same-language retrieval. Equal-weight reciprocal rank fusion hurt cross-language in this corpus. A Granite development sweep over depth 10/20, k 12/60 and lexical weights 0–1 selected lexical weight 0.05, vector weight 1, k 12 and depth 10. This yielded 93/93 synthetic Hit@5 versus 81/93 at equal weights, k 60 and depth 20. The paired sample bootstrap interval for the change was +6.45 to +20.43 percentage points. `fusion-development.json` freezes the selection and records all runs. The development fixtures are synthetic and share technical terminology across languages, so the held-out public rows carry separate denominators.
 
+Granite synthetic development windows capped at 128, 256 and 512 tokens all returned 92/93 exact-vector Hit@5. The caps produced 226, 218 and 218 windows respectively from the same source anchors. Retain the checkpoint's 512-token contract for long pages, with explicit overlapping windows and source-anchor deduplication.
+
+Granite's separate thread sweep recorded 30 short warm CPU requests and six 12-record batches per setting. The pooled model p50 values for 1, 2, 4 and 6 threads were 31.9, 36.1, 23.2 and 46.0 ms, respectively. Median batch processing rates were 776, 848, 1,427 and 1,025 input tokens/s. Other indexing tasks were active during these trials. These figures show observed load sensitivity and support limiting background threads on this six-core host. The local search profile starts at two inference threads to leave capacity for other work.
+
+### Full corpus held-out retrieval
+
+The Python ONNX adapter indexed 2,552 extracted source anchors into 3,815 model windows and evaluated both frozen splits. Unfiltered test results below cover the 100 answerable cases out of 120 held out. Weighted fusion uses the setting frozen on synthetic development. Equal-weight comparison uses depth 20 and k 60 for both lists.
+
+| Held-out language or origin | BM25 | Exact Granite | Equal-weight fusion | Tuned Granite fusion |
+| --- | ---: | ---: | ---: | ---: |
+| English to English | 20/26 | 26/26 | 26/26 | 26/26 |
+| French to French | 25/26 | 22/26 | 25/26 | 23/26 |
+| French to English | 1/16 | 16/16 | 11/16 | 16/16 |
+| English to French | 4/16 | 14/16 | 9/16 | 14/16 |
+| Mixed | 13/16 | 16/16 | 16/16 | 16/16 |
+| Public subset | See raw | See raw | 6/7 | 6/7 |
+| Synthetic subset | See raw | See raw | 81/93 | 89/93 |
+| All answerable | 63/100 | 94/100 | 87/100 | 95/100 |
+
+The bootstrap interval for the paired Hit@5 difference against equal weighting was +2 to +14 percentage points, with a point estimate of +8 points. French same-language Hit@5 fell short of the 90% target under the tuned profile and was two cases lower than equal weighting. Both cross-language directions cleared the 80% target in this held-out set. The public subset has seven held-out answerable questions. Indexing took 939.8 s under concurrent workload, and process peak working set was 1.51 GiB. The adapter's median short query model time was 11.30 ms and exact vector scan time was 0.734 ms across the 100 answerable test cases. These numbers exclude the packaged application's request, UI and persistent index overhead.
+
+The duplicate E5-small full-corpus comparison was paused to release memory to the packaged production run after 1,252.9 process CPU seconds and approximately 956 MiB working set. Its completed synthetic development and native backend rows remain in the evidence.
+
 The low-memory and offline emergency profiles can use SQLite BM25 with deterministic answers. French and mixed-language profiles can enable Granite, retaining original excerpts. English can use BM25 or Granite with the same UI. Use the packaged product's own Windows acceptance and parity evidence for shipped configuration.
 
 The reranking development slice had 24 answerable questions with frozen synthetic candidates. At depth 10 the disabled list hit 23/24 in the first five, versus 24/24 for each cross-encoder. English MS MARCO MiniLM L6 improved Hit@1 from 18/24 to 21/24, with a pooled median forward time of approximately 131 ms. The multilingual cross-encoder reached 19/24 Hit@1 and approximately 617 ms median forward time. See the individual language groups in the comparison report. The small gains and observed runtime cost leave reranking optional.
@@ -38,6 +61,10 @@ The native Windows CPU wheel of ONNX Runtime GenAI 0.12.2 ran the pinned communi
 ONNX QA spans are limited to context token offsets, scored on overlapping windows and deduplicated by original character span. A null margin is reported as an uncalibrated ranking signal. The SQuAD v1 DistilBERT result may provide a plausible span for unanswerable input. QAmembert must retain CATIE's attribution and DOI 10.57967/hf/0821. Deepset MiniLM uses the published CC BY 4.0 terms and attribution.
 
 Each QA candidate ran against the same 40 fixed-evidence development cases, with 30 answerable questions and 10 negatives. Development-only null-margin calibration observed 4/10 correct abstentions for DistilBERT, 8/10 for deepset, and 10/10 for QAmembert. The same settings incorrectly abstained on 10/30, 18/30 and 14/30 answerable questions respectively. These aggregate development counts include designated language stress cases. `experiments/results/qa-calibration-initial.json` contains the language breakdown and threshold. The calibration is a research profile.
+
+The frozen fixed-evidence thresholds were tested on 40 held-out cases per QA candidate. DistilBERT, deepset and QAmembert respectively answered 33/40, 15/40 and 16/40, abstained correctly on 1/10, 8/10 and 10/10 negatives, and returned all checked assertions from a correct anchor on 7, 9 and 12 answered items. See the complete breakdown in `qa-calibration.json`. The supplemental corpus generation run was paused under resource pressure after two outputs. The six GGUF fixed-evidence comparisons and the separate GenAI comparison completed.
+
+The first legacy PyTorch exporter run put the wrapper back into training mode on return, which enabled dropout in the reference probes collected immediately after locally exporting Granite and the QA models. The first reference output remains in the raw log. The exported graphs used evaluation mode. The corrected run produced minimum cosine 0.9999999999994376 between Granite's PyTorch and ONNX FP32 outputs across five probes. Token IDs agreed on 5/5, and the largest absolute vector coordinate delta was 2.52e−7. Granite's dynamic INT8 artifact reached a minimum cosine of 0.97223 on the same probes. Each QA candidate's ONNX FP32 graph returned the same eight decoded spans as its corrected PyTorch reference. See `encoder-numerical-parity.json` and `encoders-corrected-fp32.jsonl`.
 
 ## References
 

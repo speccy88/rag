@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import gc
+import hashlib
 import inspect
 import json
 import os
@@ -20,7 +21,7 @@ import torch
 from tokenizers import Tokenizer
 from transformers import AutoModel, AutoModelForQuestionAnswering, AutoModelForSequenceClassification, AutoTokenizer
 
-from provision import ROOT, sha256
+from provision import CACHE, ROOT, sha256
 from provision_encoders import E5, RESTRICTED, STATIC, STATIC_ONNX, load_models, local_path, repository_path
 
 FIXTURES = json.loads((ROOT / "generation-fixtures.json").read_text(encoding="utf-8"))
@@ -151,6 +152,8 @@ class TransformerBackend:
         if "token_type_ids" in self.names and "token_type_ids" not in inputs:
             inputs["token_type_ids"] = np.zeros_like(inputs["input_ids"])
         if self.torch_model:
+            if self.torch_model.training:
+                raise RuntimeError("PyTorch reference must stay in evaluation mode")
             with torch.inference_mode():
                 result = self.torch_model(**{key: torch.from_numpy(value) for key, value in inputs.items()}, return_dict=True)
             if self.role == "qa":
@@ -188,7 +191,8 @@ def export_onnx(reference, tokenizer):
     axes = {name: {0: "batch", 1: "sequence"} for name in names}
     axes.update({name: ({0: "batch"} if role == "reranking" else {0: "batch", 1: "sequence"}) for name in outputs})
     temporary = target.with_name("model.partial.onnx")
-    torch.onnx.export(Wrapper(reference.torch_model), tuple(probe[name] for name in names), str(temporary),
+    wrapper = Wrapper(reference.torch_model).eval()
+    torch.onnx.export(wrapper, tuple(probe[name] for name in names), str(temporary),
                       input_names=names, output_names=outputs, dynamic_axes=axes, opset_version=17,
                       dynamo=False)
     temporary.replace(target)
@@ -355,12 +359,37 @@ def corpus_experiment(write, adapter, args, base):
         public_names = {item.name.casefold() for item in (args.labels.parent / "public").glob("*.pdf")}
         passages = [item for item in passages if item["path"].casefold() not in public_names]
     start = perf_counter_ns()
-    windows = [(idx, window) for idx, item in enumerate(passages) for window in adapter.windows(item["text"], "passage")]
-    windows.sort(key=lambda item: len(item[1]))
-    numpy_chunks = [adapter.run([text for _, text in windows[offset:offset + 12]])[0] for offset in range(0, len(windows), 12)]
-    dense = np.concatenate(numpy_chunks)
-    numpy_indexes = np.asarray([idx for idx, _ in windows])
-    log(write, event="corpus_index", windows=len(windows), passages=len(passages), elapsed_ms=elapsed(start),
+    index_metadata = {
+        "implementation": "fixed-overlap-source-offsets-v1",
+        "extraction_sha256": sha256(args.passages),
+        "tokenizer_sha256": sha256(repository_path(adapter.repo) / "tokenizer.json"),
+        "artifact_sha256": base["artifact_sha256"],
+        "preprocessing": adapter.spec, "origin": args.origin,
+        "passage_id_list": [item["id"] for item in passages],
+    }
+    fingerprint = hashlib.sha256(json.dumps(index_metadata, sort_keys=True).encode("utf-8")).hexdigest()
+    index_file = CACHE / "embedding-indexes" / f"{fingerprint}.npz"
+    reused = args.reuse_index and index_file.is_file()
+    if reused:
+        with np.load(index_file, allow_pickle=False) as snapshot:
+            dense, numpy_indexes = snapshot["values"], snapshot["anchors"]
+    else:
+        windows = [(idx, window) for idx, item in enumerate(passages) for window in adapter.windows(item["text"], "passage")]
+        windows.sort(key=lambda item: len(item[1]))
+        numpy_chunks = []
+        for offset in range(0, len(windows), 12):
+            numpy_chunks.append(adapter.run([text for _, text in windows[offset:offset + 12]])[0])
+            if offset and offset % 1200 == 0:
+                log(write, event="corpus_index_progress", completed=offset, windows=len(windows), elapsed_ms=elapsed(start), **base)
+        dense = np.concatenate(numpy_chunks)
+        numpy_indexes = np.asarray([idx for idx, _ in windows])
+        if args.reuse_index:
+            index_file.parent.mkdir(parents=True, exist_ok=True)
+            temporary = index_file.with_name(f"{fingerprint}-{os.getpid()}.partial.npz")
+            np.savez(temporary, values=dense, anchors=numpy_indexes)
+            temporary.replace(index_file)
+    log(write, event="corpus_index", windows=len(numpy_indexes), passages=len(passages), elapsed_ms=elapsed(start),
+        fingerprint=fingerprint, reused_index=reused,
         origin_scope=args.origin, **base, **mem())
     with sqlite3.connect(":memory:") as db:
         db.execute("create virtual table passages using fts5(title, text, tokenize='unicode61 remove_diacritics 2')")
@@ -409,7 +438,7 @@ def corpus_experiment(write, adapter, args, base):
                         candidate_anchors=[passages[idx]["id"] for idx in ordered[:20]],
                         first=first, found5=len({gold for rank,gold in matches if rank <= 5}), found10=len(found),
                         tokenizer_ms=token_ms, model_ms=model_ms, exact_search_ms=exact_ms, bm25_ms=lexical_ms, fusion_ms=fusion_ms, **base)
-    log(write, event="corpus_summary", label_count=len(labels), windows=len(windows), origin_scope=args.origin, **base)
+    log(write, event="corpus_summary", label_count=len(labels), windows=len(numpy_indexes), origin_scope=args.origin, **base)
 
 
 def is_eligible(item, label, scope):
@@ -480,8 +509,9 @@ def run_model(write, model, args):
                 if role == "embedding":
                     adapter = Embedding(repo, backend_name, tokenizer, backend, spec)
             startup_ms = elapsed(begin)
+            artifact_sha = sha256(artifact)
             log(write, event="startup", startup_ms=startup_ms, provider=provider, opsets=opsets, variant=variant,
-                artifact_sha256=sha256(artifact), artifact_bytes=artifact.stat().st_size, contract=spec, **base, **mem())
+                artifact_sha256=artifact_sha, artifact_bytes=artifact.stat().st_size, contract=spec, **base, **mem())
             if backend_name == "pytorch-fp32":
                 try:
                     export_onnx(backend, tokenizer)
@@ -506,7 +536,7 @@ def run_model(write, model, args):
                             token_ids=encoding["input_ids"][0].tolist(), attention_mask=encoding["attention_mask"][0].tolist(),
                             cosine_to_pytorch=compare, scores=score.tolist(), vector=vector[0].tolist(), **base)
                 if (not args.corpus_backend or backend_name in args.corpus_backend):
-                    corpus_experiment(write, adapter, args, base)
+                    corpus_experiment(write, adapter, args, {**base, "artifact_sha256":artifact_sha})
             elif role == "reranking":
                 rerank(backend, tokenizer, FIXTURES[0], spec["limit"])
                 for fixture in FIXTURES:
@@ -567,6 +597,7 @@ if __name__ == "__main__":
     parser.add_argument("--split", choices=("dev", "test", "all"), default="dev")
     parser.add_argument("--origin", choices=("all", "synthetic"), default="all")
     parser.add_argument("--max-window-tokens", type=int, choices=(128, 256, 512))
+    parser.add_argument("--reuse-index", action="store_true", help="Persist and reuse fingerprinted exact benchmark vectors.")
     main(parser.parse_args())
 
 

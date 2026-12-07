@@ -214,9 +214,17 @@ def encoder_table(encoders):
     for (name,role,model,backend),items in sorted(matched.items()):
         if name == "encoder-first":
             continue
+        # The first legacy export restored the Torch wrapper to train mode.
+        exported_reference = name == "encoders-all" and backend == "pytorch-fp32" and (
+            role == "qa" or model == "ibm-granite/granite-embedding-107m-multilingual"
+        )
+        if exported_reference:
+            continue
         timing = startup[(name,model,backend)]
+        cosine = (None if name == "encoders-all" and model == "ibm-granite/granite-embedding-107m-multilingual"
+                  else p50(items,"cosine_to_pytorch"))
         rows.append((name,role,model,backend,len(items),p50(items,"model_ms"),p95(items,"model_ms"),p50(items,"tokenizer_ms"),
-                     timing["startup_ms"], timing["artifact_bytes"]/(2**20),p50(items,"cosine_to_pytorch")))
+                     timing["startup_ms"], timing["artifact_bytes"]/(2**20),cosine))
     return table(["Run","Role","Model","Backend","n","Model p50 ms","Model p95 ms","Tokenizer p50 ms",
                   "Load ms","Artifact MiB","Cosine to FP32 p50"],rows)
 
@@ -259,6 +267,26 @@ def corp_tables(corpus):
     )
 
 
+def fused_holdout_table():
+    file = ROOT / "results" / "fusion-held-out.json"
+    if not file.is_file():
+        return "<p>The frozen full-corpus fusion report was unavailable at report generation.</p>"
+    data = json.loads(file.read_text(encoding="utf-8"))
+    tuned = data["selected"]["groups"]
+    baseline = data["equal_weight_baseline"]["groups"]
+    rows = [
+        (key, f"{value['hit5']}/{value['n']}", f"{baseline[key]['hit5']}/{baseline[key]['n']}", value["mrr10"], baseline[key]["mrr10"])
+        for key, value in sorted(tuned.items())
+    ]
+    interval = data["paired_hit5"]["paired_percentile_interval"]
+    delta = data["paired_hit5"]["absolute_delta"]
+    return (
+        f"<p>The paired Hit@5 difference is {100*delta:+.1f} percentage points with a percentile interval "
+        f"from {100*interval[0]:+.1f} to {100*interval[1]:+.1f} points.</p>"
+        + table(["Held-out group", "Tuned Hit@5", "Equal-weight Hit@5", "Tuned MRR@10", "Equal-weight MRR@10"], rows)
+    )
+
+
 CSS = """
 *{box-sizing:border-box} body{background:#ebf2f3;color:#172d35;margin:0;font:14px 'Segoe UI',sans-serif}
 main{max-width:1420px;margin:auto;padding:36px 30px} header{border-bottom:2px solid #3b747a;padding:0 0 22px}
@@ -293,6 +321,7 @@ Run windows overlapped with other development activity, so these latency summari
 Each required evidence match checks source hash, revision and an extracted page, cell or section reference.
 BM25 and hybrid use the same anchors. Deduplicated anchor rank is evaluated independently of vector score.</p>
 {corpus_table}
+<h2>Frozen weighted-fusion test</h2>{fused_holdout_table()}
 <h2>Reranking on frozen candidate lists</h2><p>English-only cross-encoder results outside English are exploratory. Timing columns exclude initial retrieval.</p>{rerank_table}
 <h2>Extractive QA</h2><p>Short development slices use local extracted evidence. Regex assertion coverage and provenance are shown with sample counts.
 These rows do not certify abstention. Raw null logit margins and span offsets remain available.</p>{qa_table}

@@ -1,0 +1,678 @@
+{
+  "input_files": [
+    {
+      "path": "experiments\\results\\encoders-all.jsonl",
+      "sha256": "2bfa8a19ebfc710a39faafa82dfb799a992f07851767a19d60d3a45e9851ecb8"
+    },
+    {
+      "path": "experiments\\results\\encoders-follow-up.jsonl",
+      "sha256": "cbc2b305bcd631633ee3d87e5158a2100115ca8624d47e75d2838cf6db1fcf58"
+    },
+    {
+      "path": "experiments\\results\\encoders-corrected-fp32.jsonl",
+      "sha256": "13f5391be7c1618e014366caac48e326f4ff46a4ad64f8143c647c67bd7693fb"
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "ibm-granite/granite-embedding-107m-multilingual",
+      "backend": "onnx-fp32",
+      "reference": "ibm-granite/granite-embedding-107m-multilingual",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9999999999994376,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.999999999999472,
+          "max_absolute_component_delta": 1.8067657947540283e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999995801,
+          "max_absolute_component_delta": 1.4062970876693726e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999995294,
+          "max_absolute_component_delta": 1.5832483768463135e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999994965,
+          "max_absolute_component_delta": 1.564621925354004e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9999999999994376,
+          "max_absolute_component_delta": 2.514570951461792e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "ibm-granite/granite-embedding-107m-multilingual",
+      "backend": "onnx-int8",
+      "reference": "ibm-granite/granite-embedding-107m-multilingual",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9722278527225816,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.9813445357524541,
+          "max_absolute_component_delta": 0.025966941379010677,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9745875129291403,
+          "max_absolute_component_delta": 0.034041634295135736,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9735323707954059,
+          "max_absolute_component_delta": 0.039937183260917664,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9722278527225816,
+          "max_absolute_component_delta": 0.045277535915374756,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9755340056901601,
+          "max_absolute_component_delta": 0.037003885954618454,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-base",
+      "backend": "onnx-fp32",
+      "reference": "intfloat/multilingual-e5-base",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9999999999977576,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 768,
+          "cosine": 0.9999999999991058,
+          "max_absolute_component_delta": 1.825392246246338e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 768,
+          "cosine": 0.9999999999977576,
+          "max_absolute_component_delta": 2.614688128232956e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 768,
+          "cosine": 0.999999999999132,
+          "max_absolute_component_delta": 1.4901161193847656e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 768,
+          "cosine": 0.999999999999113,
+          "max_absolute_component_delta": 1.5087425708770752e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 768,
+          "cosine": 0.9999999999988473,
+          "max_absolute_component_delta": 2.1606683731079102e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-base",
+      "backend": "onnx-int8",
+      "reference": "intfloat/multilingual-e5-base",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9809654057302795,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 768,
+          "cosine": 0.982205833315001,
+          "max_absolute_component_delta": 0.022669188678264618,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 768,
+          "cosine": 0.9852132935704867,
+          "max_absolute_component_delta": 0.02582329325377941,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 768,
+          "cosine": 0.983834089107697,
+          "max_absolute_component_delta": 0.02458038181066513,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 768,
+          "cosine": 0.9854247092724742,
+          "max_absolute_component_delta": 0.018502766266465187,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 768,
+          "cosine": 0.9809654057302795,
+          "max_absolute_component_delta": 0.021685373038053513,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "backend": "onnx-fp32",
+      "reference": "intfloat/multilingual-e5-small",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9999999999997917,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999998169,
+          "max_absolute_component_delta": 8.940696716308594e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999997917,
+          "max_absolute_component_delta": 1.043081283569336e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999998791,
+          "max_absolute_component_delta": 7.450580596923828e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999998228,
+          "max_absolute_component_delta": 8.940696716308594e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.999999999999834,
+          "max_absolute_component_delta": 1.1548399925231934e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "backend": "onnx-int8",
+      "reference": "intfloat/multilingual-e5-small",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9904466712379801,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.9940759450415649,
+          "max_absolute_component_delta": 0.021620796993374825,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9904466712379801,
+          "max_absolute_component_delta": 0.024982905015349388,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9917188117871494,
+          "max_absolute_component_delta": 0.01920568197965622,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9940218566614031,
+          "max_absolute_component_delta": 0.019180454313755035,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9934512041317796,
+          "max_absolute_component_delta": 0.01704012230038643,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "intfloat/multilingual-e5-small",
+      "backend": "openvino-fp32",
+      "reference": "intfloat/multilingual-e5-small",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9999999999998959,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.999999999999908,
+          "max_absolute_component_delta": 8.195638656616211e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999999335,
+          "max_absolute_component_delta": 5.21540641784668e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999998959,
+          "max_absolute_component_delta": 8.940696716308594e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999999265,
+          "max_absolute_component_delta": 5.960464477539063e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9999999999999133,
+          "max_absolute_component_delta": 6.705522537231445e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "minishlab/potion-multilingual-128m-onnx",
+      "backend": "static-onnx",
+      "reference": "minishlab/potion-multilingual-128M",
+      "reference_backend": "static-native",
+      "n": 5,
+      "lowest_cosine": 0.9999999999999991,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 256,
+          "cosine": 0.9999999999999991,
+          "max_absolute_component_delta": 1.4901161193847656e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 256,
+          "cosine": 1.0,
+          "max_absolute_component_delta": 0.0,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 256,
+          "cosine": 0.9999999999999993,
+          "max_absolute_component_delta": 2.9802322387695312e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 256,
+          "cosine": 0.9999999999999996,
+          "max_absolute_component_delta": 7.450580596923828e-09,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 256,
+          "cosine": 0.9999999999999992,
+          "max_absolute_component_delta": 1.4901161193847656e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "backend": "onnx-fp32",
+      "reference": "sentence-transformers/all-MiniLM-L6-v2",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.999999999999741,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999997721,
+          "max_absolute_component_delta": 9.685754776000977e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.999999999999741,
+          "max_absolute_component_delta": 1.0803341865539551e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999997533,
+          "max_absolute_component_delta": 1.1734664440155029e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999997919,
+          "max_absolute_component_delta": 1.0058283805847168e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9999999999998026,
+          "max_absolute_component_delta": 9.452924132347107e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "backend": "onnx-int8",
+      "reference": "sentence-transformers/all-MiniLM-L6-v2",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9907577138034416,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.9946511730426638,
+          "max_absolute_component_delta": 0.017904143780469894,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9908529821319204,
+          "max_absolute_component_delta": 0.02357379160821438,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9907577138034416,
+          "max_absolute_component_delta": 0.01902874279767275,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9941835877906575,
+          "max_absolute_component_delta": 0.017049969639629126,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9950074774307761,
+          "max_absolute_component_delta": 0.015912558883428574,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "backend": "onnx-fp32",
+      "reference": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9999999999997633,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999998788,
+          "max_absolute_component_delta": 8.195638656616211e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999997633,
+          "max_absolute_component_delta": 1.4156103134155273e-07,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9999999999998103,
+          "max_absolute_component_delta": 9.313225746154785e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9999999999998598,
+          "max_absolute_component_delta": 8.381903171539307e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9999999999998574,
+          "max_absolute_component_delta": 7.846392691135406e-08,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    },
+    {
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "backend": "onnx-int8",
+      "reference": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "reference_backend": "pytorch-fp32",
+      "n": 5,
+      "lowest_cosine": 0.9883550478402211,
+      "cases": [
+        {
+          "fixture": "gen-en-table",
+          "group": "en_en",
+          "dimensions": 384,
+          "cosine": 0.9959888232114199,
+          "max_absolute_component_delta": 0.01457158348057419,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-revision",
+          "group": "fr_fr",
+          "dimensions": 384,
+          "cosine": 0.9883550478402211,
+          "max_absolute_component_delta": 0.022561165038496256,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-fr-en",
+          "group": "fr_en",
+          "dimensions": 384,
+          "cosine": 0.9934884020089033,
+          "max_absolute_component_delta": 0.018666699528694153,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-en-fr",
+          "group": "en_fr",
+          "dimensions": 384,
+          "cosine": 0.9967616043570143,
+          "max_absolute_component_delta": 0.012155760079622269,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        },
+        {
+          "fixture": "gen-mixed-conflict",
+          "group": "mixed",
+          "dimensions": 384,
+          "cosine": 0.9930554117005898,
+          "max_absolute_component_delta": 0.017391405999660492,
+          "token_ids_match": true,
+          "attention_mask_matches": true
+        }
+      ]
+    }
+  ]
+}

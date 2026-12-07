@@ -1,0 +1,648 @@
+{
+  "development_sha256": "446c431959e7790beee41ca014a6e57ae498f1a7621b1efb6af7911f9004c329",
+  "thresholds": {
+    "distilbert/distilbert-base-cased-distilled-squad|fixed": {
+      "threshold": 2.933323860168457,
+      "overall": {
+        "n": 40,
+        "answerable": 30,
+        "unanswerable": 10,
+        "answered": 26,
+        "correct_abstentions": 4,
+        "false_abstentions": 10,
+        "answered_unanswerable": 6,
+        "answered_with_all_assertions_and_source": 5,
+        "balanced_answerability_accuracy": 0.5333333333333333
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 6,
+          "correct_abstentions": 0,
+          "false_abstentions": 2,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.3333333333333333
+        },
+        "en_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 5,
+          "correct_abstentions": 0,
+          "false_abstentions": 3,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.25
+        },
+        "fr_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 4,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.8333333333333333
+        },
+        "fr_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 8,
+          "correct_abstentions": 0,
+          "false_abstentions": 0,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.5
+        }
+      }
+    },
+    "distilbert/distilbert-base-cased-distilled-squad|retrieved": {
+      "threshold": 2.973361015319824,
+      "overall": {
+        "n": 34,
+        "answerable": 24,
+        "unanswerable": 10,
+        "answered": 24,
+        "correct_abstentions": 4,
+        "false_abstentions": 6,
+        "answered_unanswerable": 6,
+        "answered_with_all_assertions_and_source": 2,
+        "balanced_answerability_accuracy": 0.575
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 6,
+          "answerable": 4,
+          "unanswerable": 2,
+          "answered": 6,
+          "correct_abstentions": 0,
+          "false_abstentions": 0,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.5
+        },
+        "en_fr": {
+          "n": 7,
+          "answerable": 5,
+          "unanswerable": 2,
+          "answered": 5,
+          "correct_abstentions": 0,
+          "false_abstentions": 2,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.3
+        },
+        "fr_en": {
+          "n": 6,
+          "answerable": 4,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 1,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.875
+        },
+        "fr_fr": {
+          "n": 7,
+          "answerable": 5,
+          "unanswerable": 2,
+          "answered": 2,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.7
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 8,
+          "correct_abstentions": 0,
+          "false_abstentions": 0,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.5
+        }
+      }
+    },
+    "deepset/minilm-uncased-squad2|fixed": {
+      "threshold": 1.278113603591919,
+      "overall": {
+        "n": 40,
+        "answerable": 30,
+        "unanswerable": 10,
+        "answered": 14,
+        "correct_abstentions": 8,
+        "false_abstentions": 18,
+        "answered_unanswerable": 2,
+        "answered_with_all_assertions_and_source": 6,
+        "balanced_answerability_accuracy": 0.6000000000000001
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "en_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 4,
+          "correct_abstentions": 0,
+          "false_abstentions": 4,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.16666666666666666
+        },
+        "fr_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 1,
+          "correct_abstentions": 2,
+          "false_abstentions": 5,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.5833333333333334
+        },
+        "fr_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 0,
+          "correct_abstentions": 2,
+          "false_abstentions": 6,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.5
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 6,
+          "correct_abstentions": 2,
+          "false_abstentions": 0,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 1.0
+        }
+      }
+    },
+    "deepset/minilm-uncased-squad2|retrieved": {
+      "threshold": 2.1569249629974365,
+      "overall": {
+        "n": 34,
+        "answerable": 24,
+        "unanswerable": 10,
+        "answered": 10,
+        "correct_abstentions": 10,
+        "false_abstentions": 14,
+        "answered_unanswerable": 0,
+        "answered_with_all_assertions_and_source": 4,
+        "balanced_answerability_accuracy": 0.7083333333333334
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 6,
+          "answerable": 4,
+          "unanswerable": 2,
+          "answered": 2,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "en_fr": {
+          "n": 7,
+          "answerable": 5,
+          "unanswerable": 2,
+          "answered": 2,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.7
+        },
+        "fr_en": {
+          "n": 6,
+          "answerable": 4,
+          "unanswerable": 2,
+          "answered": 0,
+          "correct_abstentions": 2,
+          "false_abstentions": 4,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.5
+        },
+        "fr_fr": {
+          "n": 7,
+          "answerable": 5,
+          "unanswerable": 2,
+          "answered": 0,
+          "correct_abstentions": 2,
+          "false_abstentions": 5,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.5
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 6,
+          "correct_abstentions": 2,
+          "false_abstentions": 0,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 1.0
+        }
+      }
+    },
+    "CATIE-AQ/QAmembert|fixed": {
+      "threshold": 7.659279704093933,
+      "overall": {
+        "n": 40,
+        "answerable": 30,
+        "unanswerable": 10,
+        "answered": 16,
+        "correct_abstentions": 10,
+        "false_abstentions": 14,
+        "answered_unanswerable": 0,
+        "answered_with_all_assertions_and_source": 8,
+        "balanced_answerability_accuracy": 0.7666666666666666
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "en_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "fr_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 4,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.8333333333333333
+        },
+        "fr_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.75
+        }
+      }
+    },
+    "CATIE-AQ/QAmembert|retrieved": {
+      "threshold": 7.7199387550354,
+      "overall": {
+        "n": 34,
+        "answerable": 24,
+        "unanswerable": 10,
+        "answered": 14,
+        "correct_abstentions": 10,
+        "false_abstentions": 10,
+        "answered_unanswerable": 0,
+        "answered_with_all_assertions_and_source": 7,
+        "balanced_answerability_accuracy": 0.7916666666666667
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 6,
+          "answerable": 4,
+          "unanswerable": 2,
+          "answered": 2,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "en_fr": {
+          "n": 7,
+          "answerable": 5,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.8
+        },
+        "fr_en": {
+          "n": 6,
+          "answerable": 4,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 1,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.875
+        },
+        "fr_fr": {
+          "n": 7,
+          "answerable": 5,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.8
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.75
+        }
+      }
+    }
+  },
+  "selection": "Maximum balanced answerability accuracy on development with supported assertions then higher threshold as tie-breakers.",
+  "test": {
+    "distilbert/distilbert-base-cased-distilled-squad|fixed": {
+      "threshold": 2.933323860168457,
+      "overall": {
+        "n": 40,
+        "answerable": 30,
+        "unanswerable": 10,
+        "answered": 33,
+        "correct_abstentions": 1,
+        "false_abstentions": 6,
+        "answered_unanswerable": 9,
+        "answered_with_all_assertions_and_source": 7,
+        "balanced_answerability_accuracy": 0.45
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 7,
+          "correct_abstentions": 0,
+          "false_abstentions": 1,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.4166666666666667
+        },
+        "en_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 6,
+          "correct_abstentions": 0,
+          "false_abstentions": 2,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.3333333333333333
+        },
+        "fr_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 4,
+          "correct_abstentions": 1,
+          "false_abstentions": 3,
+          "answered_unanswerable": 1,
+          "answered_with_all_assertions_and_source": 3,
+          "balanced_answerability_accuracy": 0.5
+        },
+        "fr_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 8,
+          "correct_abstentions": 0,
+          "false_abstentions": 0,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.5
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 8,
+          "correct_abstentions": 0,
+          "false_abstentions": 0,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 3,
+          "balanced_answerability_accuracy": 0.5
+        }
+      }
+    },
+    "deepset/minilm-uncased-squad2|fixed": {
+      "threshold": 1.278113603591919,
+      "overall": {
+        "n": 40,
+        "answerable": 30,
+        "unanswerable": 10,
+        "answered": 15,
+        "correct_abstentions": 8,
+        "false_abstentions": 17,
+        "answered_unanswerable": 2,
+        "answered_with_all_assertions_and_source": 9,
+        "balanced_answerability_accuracy": 0.6166666666666667
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "en_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 5,
+          "correct_abstentions": 0,
+          "false_abstentions": 3,
+          "answered_unanswerable": 2,
+          "answered_with_all_assertions_and_source": 3,
+          "balanced_answerability_accuracy": 0.25
+        },
+        "fr_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 1,
+          "correct_abstentions": 2,
+          "false_abstentions": 5,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 0,
+          "balanced_answerability_accuracy": 0.5833333333333334
+        },
+        "fr_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 1,
+          "correct_abstentions": 2,
+          "false_abstentions": 5,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 1,
+          "balanced_answerability_accuracy": 0.5833333333333334
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 5,
+          "correct_abstentions": 2,
+          "false_abstentions": 1,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 3,
+          "balanced_answerability_accuracy": 0.9166666666666667
+        }
+      }
+    },
+    "CATIE-AQ/QAmembert|fixed": {
+      "threshold": 7.659279704093933,
+      "overall": {
+        "n": 40,
+        "answerable": 30,
+        "unanswerable": 10,
+        "answered": 16,
+        "correct_abstentions": 10,
+        "false_abstentions": 14,
+        "answered_unanswerable": 0,
+        "answered_with_all_assertions_and_source": 12,
+        "balanced_answerability_accuracy": 0.7666666666666666
+      },
+      "language_groups": {
+        "en_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "en_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 2,
+          "correct_abstentions": 2,
+          "false_abstentions": 4,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.6666666666666666
+        },
+        "fr_en": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 4,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 3,
+          "balanced_answerability_accuracy": 0.8333333333333333
+        },
+        "fr_fr": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 3,
+          "correct_abstentions": 2,
+          "false_abstentions": 3,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 3,
+          "balanced_answerability_accuracy": 0.75
+        },
+        "mixed": {
+          "n": 8,
+          "answerable": 6,
+          "unanswerable": 2,
+          "answered": 4,
+          "correct_abstentions": 2,
+          "false_abstentions": 2,
+          "answered_unanswerable": 0,
+          "answered_with_all_assertions_and_source": 2,
+          "balanced_answerability_accuracy": 0.8333333333333333
+        }
+      }
+    }
+  },
+  "test_sha256": "d59c6bf3aaf9d901d090ee3b216533290e763905e45b8f8286650b2f2c74eb43"
+}

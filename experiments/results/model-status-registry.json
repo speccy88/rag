@@ -245,10 +245,11 @@
     "source_url": "https://huggingface.co/ibm-granite/granite-embedding-107m-multilingual/tree/d6cffd338414d6a1c1f5decfad5fec62eebc90d5",
     "backend": "pytorch-fp32",
     "status": "measured",
-    "samples": 15,
+    "samples": 20,
     "labelled_rows": 0,
     "evidence": [
-      "results/encoders-all.jsonl"
+      "results/encoders-all.jsonl",
+      "results/encoders-corrected-fp32.jsonl"
     ],
     "failed_attempts": []
   },
@@ -261,9 +262,12 @@
     "backend": "onnx-fp32",
     "status": "measured",
     "samples": 15,
-    "labelled_rows": 678,
+    "labelled_rows": 3474,
     "evidence": [
       "results/corpus-dev-synthetic-v2.jsonl",
+      "results/corpus-granite-dev-window128.jsonl",
+      "results/corpus-granite-dev-window256.jsonl",
+      "results/corpus-granite-frozen-full.jsonl",
       "results/encoders-all.jsonl"
     ],
     "failed_attempts": []
@@ -322,10 +326,11 @@
     "source_url": "https://huggingface.co/distilbert/distilbert-base-cased-distilled-squad/tree/564e9b582944a57a3e586bbb98fd6f0a4118db7f",
     "backend": "pytorch-fp32",
     "status": "measured",
-    "samples": 8,
+    "samples": 16,
     "labelled_rows": 0,
     "evidence": [
-      "results/encoders-all.jsonl"
+      "results/encoders-all.jsonl",
+      "results/encoders-corrected-fp32.jsonl"
     ],
     "failed_attempts": []
   },
@@ -338,9 +343,11 @@
     "backend": "onnx-fp32",
     "status": "measured",
     "samples": 8,
-    "labelled_rows": 40,
+    "labelled_rows": 154,
     "evidence": [
       "results/corpus-qa-dev.jsonl",
+      "results/corpus-qa-dev-v2.jsonl",
+      "results/corpus-qa-holdout-fixed.jsonl",
       "results/encoders-all.jsonl"
     ],
     "failed_attempts": []
@@ -368,10 +375,11 @@
     "source_url": "https://huggingface.co/deepset/minilm-uncased-squad2/tree/934656cdda79824eabf503ed56e15c01ddbdbe3f",
     "backend": "pytorch-fp32",
     "status": "measured",
-    "samples": 8,
+    "samples": 16,
     "labelled_rows": 0,
     "evidence": [
-      "results/encoders-all.jsonl"
+      "results/encoders-all.jsonl",
+      "results/encoders-corrected-fp32.jsonl"
     ],
     "failed_attempts": []
   },
@@ -384,9 +392,11 @@
     "backend": "onnx-fp32",
     "status": "measured",
     "samples": 8,
-    "labelled_rows": 40,
+    "labelled_rows": 154,
     "evidence": [
       "results/corpus-qa-dev.jsonl",
+      "results/corpus-qa-dev-v2.jsonl",
+      "results/corpus-qa-holdout-fixed.jsonl",
       "results/encoders-all.jsonl"
     ],
     "failed_attempts": []
@@ -414,10 +424,11 @@
     "source_url": "https://huggingface.co/CATIE-AQ/QAmembert/tree/dd4f267d69ce996ee0e28df39bdc7c0bfa903aed",
     "backend": "pytorch-fp32",
     "status": "measured",
-    "samples": 8,
+    "samples": 16,
     "labelled_rows": 0,
     "evidence": [
-      "results/encoders-all.jsonl"
+      "results/encoders-all.jsonl",
+      "results/encoders-corrected-fp32.jsonl"
     ],
     "failed_attempts": []
   },
@@ -430,9 +441,11 @@
     "backend": "onnx-fp32",
     "status": "measured",
     "samples": 8,
-    "labelled_rows": 40,
+    "labelled_rows": 154,
     "evidence": [
       "results/corpus-qa-dev.jsonl",
+      "results/corpus-qa-dev-v2.jsonl",
+      "results/corpus-qa-holdout-fixed.jsonl",
       "results/encoders-all.jsonl"
     ],
     "failed_attempts": []

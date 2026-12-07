@@ -1,0 +1,20 @@
+[
+  {
+    "event": "paused-resource-priority",
+    "timestamp": "2026-12-06T19:01:33.1543261-05:00",
+    "task": "benchmark_encoders.py --run corpus-e5-frozen-full",
+    "reason": "Secondary full encoder pass paused to free the target machine for the packaged production held-out evaluation.",
+    "cpu_seconds": 1252.9375,
+    "working_set_bytes": 1002328064,
+    "free_physical_bytes": 1125462016
+  },
+  {
+    "event": "paused-resource-priority",
+    "timestamp": "2026-12-06T19:01:34.1631765-05:00",
+    "task": "thread_sweep.py --run e5-thread-sweep-contended",
+    "reason": "Secondary E5 thread sweep paused; the full Granite 1/2/4/6 thread sweep is measured.",
+    "cpu_seconds": 42.140625,
+    "working_set_bytes": 887132160,
+    "free_physical_bytes": 2100129792
+  }
+]
