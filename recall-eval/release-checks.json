@@ -1,0 +1,59 @@
+{
+  "application_zip_sha256": "1e96ed813d5470652ea4e2e099e8c794d804c3d7f86423545e2a11a9c3ec402a",
+  "application_zip_bytes": 191756246,
+  "verified_archive_entries": 537,
+  "model_zip_sha256": "5294b8a8d1f6661332c8e2ce11cfa0b05a414ea4161c3305f36af00eef78cbec",
+  "api": {
+    "provisioned": {
+      "status_counts": {
+        "pass": 13
+      },
+      "sha256": "8130ae2e74fd2df6b43b40013ce5a0024fec8abb29b1f2df4d20930795132089",
+      "local_file": "artifacts/recall-acceptance/provisioned-final/acceptance.json"
+    },
+    "extracted_model_free": {
+      "status_counts": {
+        "pass": 11,
+        "not run": 1
+      },
+      "sha256": "bedf1d6534878b9f1590e6f7a5a4005604e7df8a66595b575a7b237875ed698c",
+      "local_file": "artifacts/recall-archive-verification/model-free-api/acceptance.json"
+    }
+  },
+  "wpf": {
+    "provisioned": {
+      "status": "pass",
+      "requested_mode": "hybrid",
+      "effective_mode": "hybrid",
+      "visible_window": true,
+      "page": 1,
+      "citation": "S1",
+      "input_sha256": "1c2836fdf1752614f1d17b9ad7447396358cb7edef19d7aa2d91f148855a762f",
+      "storage_sha256": "35ac5de46187868816943967d5442fc63ab30e3dfa150eee1c47b5f5823e9bd1",
+      "server_sha256": "e9e0524a987e837640f3ad0189425ba5df76489bd9764e31ce6ea3ed9db892be",
+      "owned_backend_exited": true,
+      "excludes_other_station_instruction": true,
+      "local_file": "artifacts/recall-wpf/provisioned-final/desktop.json"
+    },
+    "extracted_model_free": {
+      "status": "pass",
+      "requested_mode": "bm25",
+      "effective_mode": "bm25",
+      "visible_window": true,
+      "page": 1,
+      "citation": "S1",
+      "input_sha256": "1c2836fdf1752614f1d17b9ad7447396358cb7edef19d7aa2d91f148855a762f",
+      "storage_sha256": "35ac5de46187868816943967d5442fc63ab30e3dfa150eee1c47b5f5823e9bd1",
+      "server_sha256": "e9e0524a987e837640f3ad0189425ba5df76489bd9764e31ce6ea3ed9db892be",
+      "owned_backend_exited": true,
+      "excludes_other_station_instruction": true,
+      "local_file": "artifacts/recall-wpf/archive-final/desktop.json"
+    }
+  },
+  "storage_cases": 17,
+  "storage_acceptance_sha256": "7e60354cefeaac82d9d02d0e3cc8470e0cdfde72ed2face70bf3baf52207d194",
+  "reimported_scans": 4,
+  "identical_scan_regions": 28,
+  "measured_ranking_replay": "results/release-replay.json",
+  "local_hash_inventory": "artifacts/SHA256SUMS.txt"
+}
