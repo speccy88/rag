@@ -1,0 +1,16 @@
+{
+  "port": 7443,
+  "certificatePath": "C:\\Config\\knowledge-base.pfx",
+  "identities": [
+    {
+      "name": "workshop-read",
+      "tokenSha256": "REPLACE_WITH_64_HEXADECIMAL_SHA256_CHARACTERS",
+      "collections": ["Workshop demo"]
+    },
+    {
+      "name": "atelier-read",
+      "tokenSha256": "REPLACE_WITH_A_SEPARATE_64_HEXADECIMAL_SHA256",
+      "collections": ["Atelier de démonstration"]
+    }
+  ]
+}

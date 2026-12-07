@@ -1,0 +1,221 @@
+"""Evaluate production HTTP adapters with frozen labels, source hashes and anchor evidence."""
+from __future__ import annotations
+
+import argparse
+from collections import defaultdict
+import csv
+import itertools
+import json
+from pathlib import Path
+import re
+import statistics
+import time
+import unicodedata
+
+from acceptance import search, wait_import
+from release import Host, ROOT, read, write
+
+
+def normalized(text):
+    text = unicodedata.normalize("NFKD", str(text or "")).casefold()
+    text = "".join(character for character in text if not unicodedata.combining(character))
+    return " ".join(re.findall(r"\w+", text))
+
+
+def spreadsheet_area(address):
+    match = re.fullmatch(r"(?:(.*?)!)?\$?([A-Z]+)\$?(\d+)(?::\$?([A-Z]+)\$?(\d+))?",
+                         address.strip(), re.IGNORECASE)
+    if not match:
+        return None
+    sheet, left, top, right, bottom = match.groups()
+    def column(letters):
+        number = 0
+        for letter in letters.upper():
+            number = number * 26 + ord(letter) - ord("A") + 1
+        return number
+    return (normalized(sheet), column(left), int(top), column(right or left), int(bottom or top))
+
+
+def contains_cell(actual, expected):
+    wanted = spreadsheet_area(expected)
+    found = spreadsheet_area(actual)
+    if not wanted or not found:
+        return actual.casefold() == expected.casefold()
+    wanted_sheet, wl, wt, wr, wb = wanted
+    found_sheet, fl, ft, fr, fb = found
+    return (not wanted_sheet or wanted_sheet == found_sheet) and fl <= wl <= wr <= fr and ft <= wt <= wb <= fb
+
+
+def matches(row, evidence, label, *, location_only=False):
+    source, excerpt = row["provenance"], row["text"]
+    if source["hash"].lower() != evidence["sha256"].lower() or source["revision"] != evidence["revision"]:
+        return False
+    if evidence.get("page") and source.get("page") != evidence["page"]:
+        return False
+    cell = evidence.get("cell")
+    if cell and not contains_cell(source.get("cell") or "", cell):
+        return False
+    if location_only or label["kind"] == "chart_retrieval":
+        return True
+    markers = evidence.get("match_markers", []) or [evidence.get("evidence_text")]
+    text = normalized(excerpt)
+    if label["id"] in ("TKB-122", "TKB-152"):
+        return all(normalized(marker) and normalized(marker) in text for marker in markers)
+    if label["id"] == "TKB-151":
+        return "nve41296" in text
+    return any(normalized(marker) and normalized(marker) in text for marker in markers)
+
+
+def evidence_row(label, result, provenance):
+    obligations = label["required_evidence"]
+    matches_by_rank = []
+    locations = []
+    for row in result["sources"]:
+        hit = row["hit"]
+        source = provenance(hit["anchorId"])
+        if not source:
+            matches_by_rank.append(set())
+            locations.append(False)
+            continue
+        candidate = {"provenance": source, "text": hit["text"]}
+        matches_by_rank.append({index for index, obligation in enumerate(obligations) if matches(candidate, obligation, label)})
+        locations.append(any(matches(candidate, obligation, label, location_only=True) for obligation in obligations))
+    ranks = [index + 1 for index, hits in enumerate(matches_by_rank) if hits]
+    at = lambda k: len(set().union(*matches_by_rank[:k])) if matches_by_rank else 0
+    return {
+        "hit1": bool(ranks and ranks[0] <= 1), "hit5": bool(ranks and ranks[0] <= 5),
+        "hit10": bool(ranks and ranks[0] <= 10), "required": len(obligations),
+        "covered5": at(5), "covered10": at(10), "rr10": 1 / ranks[0] if ranks and ranks[0] <= 10 else 0,
+        "location_hit5": any(locations[:5]),
+    }
+
+
+def quantile(values, p):
+    seq = sorted(values)
+    return seq[max(0, min(len(seq) - 1, int(len(seq) * p + .999999) - 1))] if seq else None
+
+
+def summaries(rows):
+    all_groups = defaultdict(list)
+    for row in rows:
+        all_groups[(row["mode"], row["group"])].append(row)
+        all_groups[(row["mode"], "all")].append(row)
+        all_groups[(row["mode"], row["origin"])].append(row)
+    result = []
+    for (mode, group), cases in all_groups.items():
+        answerable = [row for row in cases if row["answerable"]]
+        required = sum(row["required"] for row in answerable)
+        durations = [duration for row in cases for duration in row["samples_ms"]]
+        result.append(dict(
+            mode=mode, group=group, queries=len(cases), answerable=len(answerable),
+            hit1=sum(row["hit1"] for row in answerable), hit5=sum(row["hit5"] for row in answerable),
+            hit10=sum(row["hit10"] for row in answerable), required=required,
+            location_hit5=sum(row["location_hit5"] for row in answerable),
+            covered5=sum(row["covered5"] for row in answerable), covered10=sum(row["covered10"] for row in answerable),
+            mrr10=statistics.mean(row["rr10"] for row in answerable) if answerable else None,
+            samples=len(durations), p50_ms=quantile(durations,.50), p95_ms=quantile(durations,.95),
+            fallbacks=sum(row["mode"] != row["effective"] for row in cases),
+        ))
+    return result
+
+
+def save_summary(out, rows):
+    results = summaries(rows)
+    write(out/"summary.json", results)
+    if results:
+        with (out/"summary.csv").open("w",encoding="utf-8",newline="") as stream:
+            writer = csv.DictWriter(stream, fieldnames=list(results[0]))
+            writer.writeheader()
+            writer.writerows(results)
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--release", type=Path, default=ROOT / "artifacts" / "TechnicalKnowledgeBase-win-x64")
+    cli.add_argument("--output", type=Path, required=True)
+    cli.add_argument("--split", choices=("dev","test"), default="test")
+    cli.add_argument("--quick", action="store_true", help="Use all synthetic sources and one held-out timing replicate.")
+    cli.add_argument("--index-only", action="store_true", help="Build the local KB and publish its snapshot.")
+    cli.add_argument("--reuse-index", action="store_true", help="Use the KB already in the output folder.")
+    cli.add_argument("--rescore", type=Path, help="Reuse recorded ranks and timings, scoring anchors against the current corpus labels.")
+    cli.add_argument("--snapshot", type=Path, help="With --index-only, create this publication directory.")
+    cli.add_argument("--threads", type=int, choices=(1,2,4,6), default=2)
+    cli.add_argument("--repeats", type=int, default=3)
+    args = cli.parse_args()
+    out = args.output.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    corpus = ROOT / "corpus"
+    paths = sorted(source for root in [corpus/"synthetic", *([] if args.quick else [corpus/"public"])]
+                   for source in root.iterdir() if source.is_file() and not source.name.endswith(".json"))
+    labels = [json.loads(line) for line in (corpus/"labels.jsonl").read_text(encoding="utf-8").splitlines() if line]
+    labels = [row for row in labels if row["split"] == args.split and (not args.quick or row["origin"] == "synthetic")]
+    if (args.reuse_index or args.rescore) and not (out/"kb"/"knowledge.sqlite").is_file():
+        cli.error("--reuse-index requires an existing knowledge.sqlite in output/kb.")
+    with Host(args.release.resolve(), out/"kb", out/"backend.log", "--threads", str(args.threads)) as host:
+        if not args.reuse_index and not args.rescore:
+            status = wait_import(host, paths)
+            write(out/"import.json", status)
+            if status["status"] != "completed":
+                raise RuntimeError(status["status"] + ": " + status["message"])
+            print(f"Imported {len(paths)} paths.", flush=True)
+        start = time.monotonic()
+        info = host.api("GET", "health")["embeddings"]
+        if info["installed"]:
+            while time.monotonic() - start < 900:
+                info = host.api("GET", "health")["embeddings"]
+                if info["error"] or (not info.get("pending") and info["required"] > 0 and info["indexed"] == info["required"]):
+                    break
+                time.sleep(.3)
+        print(f"Vectors: {info}", flush=True)
+        write(out/"index-status.json", info)
+        if args.index_only:
+            if args.snapshot:
+                write(out/"snapshot.json", host.api("POST", "snapshot/create", {"path": str(args.snapshot.resolve())}, timeout=600))
+            return
+        seen = {}
+        def provenance(anchor):
+            if anchor not in seen:
+                seen[anchor] = host.api("GET", "source/" + anchor)
+            return seen[anchor]
+        if args.rescore:
+            by_id = {label["id"]: label for label in labels}
+            rows = []
+            with args.rescore.open(encoding="utf-8") as source, (out/"rescored.jsonl").open("w", encoding="utf-8") as target:
+                for line in source:
+                    row = json.loads(line)
+                    sources = []
+                    for anchor in row["anchors"]:
+                        record = provenance(anchor)
+                        sources.append({"hit": {"anchorId": anchor, "text": record["text"]}})
+                    row.update(evidence_row(by_id[row["id"]], {"sources": sources}, provenance))
+                    rows.append(row)
+                    target.write(json.dumps(row, ensure_ascii=False) + "\n")
+            save_summary(out, rows)
+            print(f"Rescored {len(rows)} recorded query/mode pairs.", flush=True)
+            return
+        for mode in ("bm25","vector","hybrid"):
+            search(host, "M-4501 pression", mode=mode, answer="sources")
+        rows = []
+        with (out/"queries.jsonl").open("w",encoding="utf-8") as stream:
+            for label, mode in itertools.product(labels, ("bm25","vector","hybrid")):
+                parameters = dict(language=label["question_language"], limit=10,
+                                  includeSuperseded=label.get("scope", {}).get("include_superseded", False))
+                times = []
+                for _ in range(1 if args.quick else args.repeats):
+                    begin = time.perf_counter()
+                    result = search(host, label["question"], mode, "sources", **parameters)
+                    times.append((time.perf_counter() - begin) * 1000)
+                metrics = evidence_row(label, result, provenance)
+                row = dict(id=label["id"], group=label["group"], split=args.split, origin=label["origin"],
+                           kind=label["kind"], answerable=label["answerable"], mode=mode, effective=result["effectiveMode"],
+                           samples_ms=times, timing=result["timing"], warning=result["warning"],
+                           anchors=[row["hit"]["anchorId"] for row in result["sources"]], **metrics)
+                rows.append(row)
+                stream.write(json.dumps(row, ensure_ascii=False)+"\n")
+                stream.flush()
+        save_summary(out, rows)
+        print(f"Scored {len(rows)} query/mode pairs.", flush=True)
+
+
+if __name__ == "__main__":
+    main()

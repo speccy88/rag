@@ -14,3 +14,11 @@
 2. Portable sources, notes and publication workflows.
 3. Native neural adapters, candidate evaluation and comparison report.
 4. Portable build and fresh-location Windows acceptance.
+
+## Recorded progress
+
+- The corpus directory contains 76 synthetic originals, a manifest for 12 verified manufacturer PDFs, 240 grouped and frozen questions, and the extraction and chart evidence. Manufacturer originals are kept in the ignored download directory.
+- The WPF vertical slice has been observed through Windows UI Automation. The built-in question returned the English and French M-4501 sources, with 5.4 bar and 5,4 bar at 20 °C from revision R2. Desktop screenshots are in `artifacts/screenshots`.
+- Storage has its own Windows acceptance harness and a separate synthetic vector-engine scale suite. The initial release API acceptance exercised the local demo, notes, imports, provenance, publication and Granite parity; early failures and rebuild logs are preserved.
+- Model experiments include all required encoders and variants, controlled reranking and QA tests, four Q4_K_M and two Q8_0 generator comparisons, and a Windows native GenAI smoke. The selection report distinguishes held-out quality from the production adapter run and identifies restricted models.
+- The model provisioner uses pinned and hashed artifacts. Generation remains optional because the fixed-evidence runs exposed incorrect numeric answers and justification failures.
