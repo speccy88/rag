@@ -5,4 +5,5 @@ public-audit/
 derived/
 .docling-venv/
 .docling-cache/
+evidence/docling-run.log
 *.part

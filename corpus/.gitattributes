@@ -5,3 +5,5 @@ synthetic/**/*.docx -diff -merge
 synthetic/**/*.xlsx -diff -merge
 synthetic/**/*.png -diff -merge
 labels.jsonl -text
+*.lock text eol=lf
+evidence/** text eol=lf
