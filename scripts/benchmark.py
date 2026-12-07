@@ -7,6 +7,7 @@ import csv
 import itertools
 import json
 from pathlib import Path
+import random
 import re
 import statistics
 import time
@@ -127,11 +128,21 @@ def save_summary(out, rows):
             writer = csv.DictWriter(stream, fieldnames=list(results[0]))
             writer.writeheader()
             writer.writerows(results)
+    by_mode = {mode:{row["id"]:int(row["hit5"]) for row in rows if row["mode"]==mode and row["answerable"]}
+               for mode in ("bm25","hybrid")}
+    differences = [by_mode["hybrid"][case]-by_mode["bm25"][case]
+                   for case in sorted(by_mode["bm25"].keys() & by_mode["hybrid"].keys())]
+    if differences:
+        rng = random.Random(42)
+        estimates = [statistics.mean(rng.choices(differences,k=len(differences))) for _ in range(10000)]
+        write(out/"paired-hit5.json",dict(bootstrap_unit="question",seed=42,repetitions=10000,questions=len(differences),
+             comparison="hybrid minus BM25",difference=statistics.mean(differences),
+             interval95=[quantile(estimates,.025),quantile(estimates,.975)]))
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--release", type=Path, default=ROOT / "artifacts" / "TechnicalKnowledgeBase-win-x64")
+    cli.add_argument("--release", type=Path, default=ROOT / "artifacts" / "Technical Knowledge Base")
     cli.add_argument("--output", type=Path, required=True)
     cli.add_argument("--split", choices=("dev","test"), default="test")
     cli.add_argument("--quick", action="store_true", help="Use all synthetic sources and one held-out timing replicate.")
@@ -151,7 +162,8 @@ def main():
     labels = [row for row in labels if row["split"] == args.split and (not args.quick or row["origin"] == "synthetic")]
     if (args.reuse_index or args.rescore) and not (out/"kb"/"knowledge.sqlite").is_file():
         cli.error("--reuse-index requires an existing knowledge.sqlite in output/kb.")
-    with Host(args.release.resolve(), out/"kb", out/"backend.log", "--threads", str(args.threads)) as host:
+    log = out / ("rescore-backend.log" if args.rescore else "backend.log")
+    with Host(args.release.resolve(), out/"kb", log, "--threads", str(args.threads)) as host:
         if not args.reuse_index and not args.rescore:
             status = wait_import(host, paths)
             write(out/"import.json", status)
@@ -167,7 +179,7 @@ def main():
                     break
                 time.sleep(.3)
         print(f"Vectors: {info}", flush=True)
-        write(out/"index-status.json", info)
+        write(out/("rescore-index-status.json" if args.rescore else "index-status.json"), info)
         if args.index_only:
             if args.snapshot:
                 write(out/"snapshot.json", host.api("POST", "snapshot/create", {"path": str(args.snapshot.resolve())}, timeout=600))
@@ -190,6 +202,10 @@ def main():
                     row.update(evidence_row(by_id[row["id"]], {"sources": sources}, provenance))
                     rows.append(row)
                     target.write(json.dumps(row, ensure_ascii=False) + "\n")
+            for extension in ("json", "csv"):
+                original, prior = out/f"summary.{extension}", out/f"summary-original.{extension}"
+                if original.is_file() and not prior.exists():
+                    original.rename(prior)
             save_summary(out, rows)
             print(f"Rescored {len(rows)} recorded query/mode pairs.", flush=True)
             return

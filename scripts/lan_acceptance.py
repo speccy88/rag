@@ -24,7 +24,7 @@ def tcp_port():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--release", type=Path, default=ROOT / "artifacts" / "TechnicalKnowledgeBase-win-x64")
+    parser.add_argument("--release", type=Path, default=ROOT / "artifacts" / "Technical Knowledge Base")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     output = args.output.resolve()

@@ -4,7 +4,10 @@ param(
     [string] $DesktopRoot = $PSScriptRoot,
     [string] $AppRoot = $DesktopRoot,
     [ValidateSet('en', 'fr')] [string] $Language = 'en',
-    [string] $SettingsFile
+    [string] $SettingsFile,
+    [string] $SmokeImport,
+    [string] $SmokeQuery,
+    [string] $SmokeResult
 )
 
 $ErrorActionPreference = 'Stop'
@@ -43,6 +46,7 @@ $script:closed = $false
 $script:currentResponse = $null
 $script:lastHealth = $null
 $script:lastPoll = [datetime]::MinValue
+$script:smokeStarted = $false
 $script:t = Get-Content -LiteralPath (Join-Path $DesktopRoot 'strings.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $script:work = New-Object 'System.Collections.Generic.List[object]'
 
@@ -98,7 +102,7 @@ function Translate {
     [Windows.Automation.AutomationProperties]::SetName($controls.AnswerText, (L answer))
     if ($script:currentResponse) { $controls.AnswerHeading.Text = L $script:currentResponse.answer.kind }
     $retrieval = Combo-Value $controls.Retrieval
-    if (!$retrieval) { $retrieval = 'hybrid' }
+    if (!$retrieval) { $retrieval = 'bm25' }
     $answerMode = Combo-Value $controls.AnswerMode
     if (!$answerMode) { $answerMode = 'extractive' }
     Combo-Items $controls.Retrieval @(@((L hybrid),'hybrid'), @((L bm25),'bm25'), @((L vector),'vector')) $retrieval
@@ -152,6 +156,10 @@ function Check-Health {
             if ($result.embeddings.installed -and $result.embeddings.indexed -lt $result.embeddings.required) {
                 Status ("{0} · {1}/{2}" -f (L ready), $result.embeddings.indexed, $result.embeddings.required)
             } elseif ($controls.Status.Text -eq (L starting)) { Status (L ready) }
+        }
+        if ($SmokeImport -and $SmokeQuery -and $SmokeResult -and !$script:smokeStarted -and !$script:remote) {
+            $script:smokeStarted = $true
+            Start-Import @([IO.Path]::GetFullPath($SmokeImport)) $false
         }
     }
 }
@@ -247,6 +255,11 @@ function Display-Results($response) {
     $controls.Details.SelectedItem = $controls.AnswerTab
     $scores = @($response.sources | ForEach-Object { '[{0}] {1:G7}  {2}' -f $_.citation, $_.hit.score, $_.hit.anchorId })
     $controls.Raw.Text = (($response.timing | ConvertTo-Json) + [Environment]::NewLine + ($scores -join [Environment]::NewLine))
+    if ($script:smokeStarted -and $SmokeResult -and $controls.Query.Text -eq $SmokeQuery) {
+        $observation = @{query=$controls.Query.Text; answer=$controls.AnswerText.Text; sources=$response.sources;
+            visibleWindow=$window.IsVisible; hits=$controls.Results.Items.Count; effectiveMode=$response.effectiveMode}
+        [IO.File]::WriteAllText([IO.Path]::GetFullPath($SmokeResult),($observation | ConvertTo-Json -Depth 10),[Text.Encoding]::UTF8)
+    }
 }
 
 function Start-Search {
@@ -329,6 +342,14 @@ function Poll-Import {
             Status ("{0} · {1}/{2} · {3} {4}" -f (L pending),$progress.completed,$progress.total,$progress.status,$(if ($failed) {"($failed)" }))
             End-Progress
             Refresh-Collections
+            if ($script:smokeStarted -and $SmokeResult -and $progress.status -eq 'completed') {
+                $controls.Query.Text = $SmokeQuery
+                Combo-Items $controls.Retrieval @(@((L hybrid),'hybrid'), @((L bm25),'bm25'), @((L vector),'vector')) 'bm25'
+                foreach ($item in $controls.AnswerMode.Items) {
+                    if ($item.Tag -eq 'extractive') { $controls.AnswerMode.SelectedItem = $item }
+                }
+                Start-Search
+            }
         }
     }
 }

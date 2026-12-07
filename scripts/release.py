@@ -258,24 +258,26 @@ def package(release, prefix, models_only=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--release", type=Path, default=ROOT / "artifacts" / "TechnicalKnowledgeBase-win-x64")
+    parser.add_argument("--release", type=Path, default=ROOT / "artifacts" / "Technical Knowledge Base")
     parser.add_argument("--ocr", type=Path)
     parser.add_argument("--vc-crt", type=Path)
     parser.add_argument("--provisioned", action="store_true")
     parser.add_argument("--archive", action="store_true")
     parser.add_argument("--model-archive", action="store_true")
+    parser.add_argument("--archive-only", action="store_true", help="Archive an existing staged and tested release.")
     parser.add_argument("--reuse-demo", action="store_true")
     args = parser.parse_args()
     release = args.release.resolve()
     if not (release / "backend" / SERVER).is_file():
         parser.error("Publish the self-contained backend before staging.")
-    stage_runtime(release, args.ocr, args.vc_crt)
-    catalog = make_catalog()
-    write(release / "model-catalog.json", catalog)
-    if args.provisioned:
-        install_models(catalog, release)
-    if not args.reuse_demo:
-        demo(release)
+    if not args.archive_only:
+        stage_runtime(release, args.ocr, args.vc_crt)
+        catalog = make_catalog()
+        write(release / "model-catalog.json", catalog)
+        if args.provisioned:
+            install_models(catalog, release)
+        if not args.reuse_demo:
+            demo(release)
     if args.archive:
         package(release, "TechnicalKnowledgeBase-win-x64")
     if args.model_archive:

@@ -233,7 +233,7 @@ def run(args):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--release", type=Path, default=ROOT / "artifacts" / "TechnicalKnowledgeBase-win-x64")
+    cli.add_argument("--release", type=Path, default=ROOT / "artifacts" / "Technical Knowledge Base")
     cli.add_argument("--output", type=Path, required=True)
     cli.add_argument("--port", type=int, default=0)
     raise SystemExit(run(cli.parse_args()))

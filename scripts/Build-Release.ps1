@@ -8,7 +8,7 @@ try {
     $env:NUGET_PACKAGES = Join-Path $root '.nuget'
     $options = @()
     if ($Locked) { $options += '-p:RestoreLockedMode=true' }
-    $release = if ($ReleaseDirectory) { [IO.Path]::GetFullPath($ReleaseDirectory) } else { Join-Path $root 'artifacts\TechnicalKnowledgeBase-win-x64' }
+    $release = if ($ReleaseDirectory) { [IO.Path]::GetFullPath($ReleaseDirectory) } else { Join-Path $root 'artifacts\Technical Knowledge Base' }
     if (!$SkipPublish) {
         dotnet publish src/KnowledgeBase.Server/KnowledgeBase.Server.csproj -c Release -r win-x64 --self-contained -o (Join-Path $release 'backend') @options
         if ($LASTEXITCODE) { exit $LASTEXITCODE }

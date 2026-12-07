@@ -4,7 +4,7 @@ Local Windows 11 x64 desktop search for technical documents and maintenance reco
 
 ## Run
 
-Open `artifacts\TechnicalKnowledgeBase-win-x64\Launch.cmd`. Choose **Try an example** to get a cited pressure specification from the bilingual demo. See the [English quick start](docs/quickstart.en.md) or [guide de démarrage](docs/quickstart.fr.md).
+Open `artifacts\Technical Knowledge Base\Launch.cmd`. Choose **Try an example** to get a cited pressure specification from the bilingual demo. See the [English quick start](docs/quickstart.en.md) or [guide de démarrage](docs/quickstart.fr.md).
 
 The Windows x64 application and the optional offline model pack are separate ZIP files. The application ZIP includes the demo and works with BM25 before models are provisioned. The tested local release folder includes model files.
 

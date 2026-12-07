@@ -8,9 +8,9 @@
 
 ## Models and search
 
-The application opens with hybrid retrieval and cited excerpts. Use **Structured facts** for verified entries with units and conditions. **Mini summary** selects evidence across the first sources. **Section summary** caches a short extractive summary for the selected section.
+The application opens with BM25 and cited excerpts. Choose **Hybrid** or **Vector** when you need evidence in a different language from the question. Use **Structured facts** for verified entries with units and conditions. **Mini summary** selects evidence across the first sources. **Section summary** caches a short extractive summary for the selected section.
 
-To provision offline, extract the optional model ZIP alongside the application so `models` sits next to `Launch.cmd`. Use **Settings** to select a different model or set a writable model folder. Choose **Generated answer** to run the selected GGUF. The displayed sources are available while an answer streams. A generated result can be withheld when its citation IDs or number strings fail validation. Verify the selected source and operating conditions before using a generated result.
+To provision offline, extract the optional model ZIP to a staging folder and copy its `models` directory next to `Launch.cmd`. Keep the model ZIP with its own checksum inventory. Use **Settings** to select a different model or set a writable model folder. Choose **Generated answer** to run the selected GGUF. The displayed sources are available while an answer streams. A generated result can be withheld when its citation IDs or number strings fail validation. Verify the selected source and operating conditions before using a generated result.
 
 The BM25 option stays available without model files. On an 8 GB machine, choose BM25 and turn off background embedding in **Settings** if memory is tight. **Advanced** shows raw rankings (weights and similarities) with per-stage times and opens the benchmark report.
 

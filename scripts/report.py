@@ -44,10 +44,37 @@ def acceptance(path):
     return table(("Check","Status"),[(row["test"],row["status"]) for row in read(path)])
 
 
+def reference_profile():
+    source = ROOT / "experiments" / "results" / "fusion-held-out.json"
+    if not source.is_file():
+        return ""
+    data = read(source)
+    selected, equal = data["selected"]["groups"], data["equal_weight_baseline"]["groups"]
+    rows = [(group, f"{selected[group]['hit5']}/{selected[group]['n']}",
+             f"{equal[group]['hit5']}/{equal[group]['n']}") for group in
+            ("en_en", "fr_fr", "fr_en", "en_fr", "mixed", "public", "synthetic", "all") if group in selected and group in equal]
+    return ("<h3>Python ONNX reference holdout</h3><p>Retrieval on the separately extracted corpus. "
+            "The production adapter uses different anchors and is scored above.</p>" +
+            table(("Slice","Tuned profile Hit@5","Equal-weight RRF Hit@5"),rows))
+
+
+def answers(path):
+    if not path or not path.is_file():
+        return ""
+    rows = [row for row in read(path) if row["group"] == "all"]
+    return ("<h3>Deterministic answer audit</h3>"
+            "<p>Automated checks count explicit assertion strings or numeric values with units, and compare cited anchors to the labels. "
+            "Coverage and evidence checks do not establish broader claim support.</p>" +
+            table(("Mode","Answered","False answers","False abstentions","All checks passed among answered"),
+                  [(row["mode"],f"{row['answered']}/{row['questions']}",row["false_answers"],row["false_abstentions"],
+                    f"{row['fully_checked_answers']}/{row['answered']}") for row in rows]))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--product", type=Path, required=True)
     parser.add_argument("--acceptance", type=Path, required=True)
+    parser.add_argument("--answers", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT / "artifacts" / "report.html")
     args = parser.parse_args()
     intro = """<h1>Technical Knowledge Base</h1>
@@ -77,7 +104,7 @@ th{background:#e4edf0}tbody tr:nth-child(even){background:#f6f9fa}.metric{displa
 meter{width:100%;accent-color:#007a70}nav{margin-bottom:18px}"""
     page = (f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f"<title>Technical Knowledge Base · Windows CPU evaluation</title><style>{styles}</style><main>{intro}"
-            + holdout(args.product) + "</section>" + model + gen + vector + vec
+            + holdout(args.product) + answers(args.answers) + "</section>" + model + reference_profile() + gen + vector + vec
             + '</section><section id="windows"><h2>Windows acceptance</h2>'
             + acceptance(args.acceptance) + '<p><a href="docs/acceptance.md">Acceptance scope and reproduction</a></p></section></main></html>')
     args.output.parent.mkdir(parents=True, exist_ok=True)

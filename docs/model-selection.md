@@ -8,6 +8,16 @@ The registry `experiments/results/model-status-registry.json` lists pinned revis
 
 ## Retrieval
 
+The packaged adapter selects **BM25 for the initial desktop view**. On the strict held-out evidence replay, BM25 found 83/100 answerable cases at five results and retained the best same-language performance of the three production modes. Granite hybrid found 80/100 overall. It improved English-to-French retrieval from 8/16 to 11/16, and it moved French-to-English evidence earlier in the list at the same 13/16 Hit@5. Use the hybrid profile for cross-language work when the added compute is appropriate. Neither same-language production slice reached 90%. The packaged English-to-French result also missed 80%.
+
+| Packaged mode | EN→EN | FR→FR | FR→EN | EN→FR | Mixed | Public |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| BM25 | 23/26 | 23/26 | 13/16 | 8/16 | 16/16 | 3/7 |
+| Granite exact cosine | 22/26 | 19/26 | 13/16 | 11/16 | 15/16 | 3/7 |
+| Granite hybrid | 22/26 | 19/26 | 13/16 | 11/16 | 15/16 | 3/7 |
+
+The packaged run loaded 3,458 active anchors. The replay uses the recorded rankings and checks revision, hash, page and spreadsheet ranges against the labelled evidence text. It counts chart-page retrieval separately from numerical interpretation. It used the full corpus without label-supplied language or family filters. This holdout informed the initial desktop mode change, so use a fresh grouped holdout for subsequent selection claims. The Python reference figures below use a separate extraction and anchor strategy.
+
 The initial production options were E5-small and Granite FP32. Both use 384-dimensional vectors and their own preprocessing fingerprints. E5 uses the literal English prefixes `query: ` and `passage: ` in all query/evidence languages, masked mean pooling, followed by L2 normalization. Granite uses the first token embedding and L2 normalization, with no prefixes. Both cap the complete input at 512 tokens. The published MiniLM limits were 256 for all-MiniLM-L6-v2 and 128 for the multilingual paraphrase checkpoint. Model-specific document windows retained their parent anchor and used maximum similarity before ranking distinct anchors. Potion was run via native Model2Vec and its official ONNX export using the published tokenizer JSON directly.
 
 Synthetic development retrieval used 113 labelled questions, 93 answerable, against 218 source windows for Granite. The corpus retained 7 public development labels for the full-corpus pass. Each entry below is Hit@5 on the 93 answerable synthetic questions with no label-supplied filters.

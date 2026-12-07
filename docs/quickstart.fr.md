@@ -8,9 +8,9 @@
 
 ## Modèles et recherche
 
-La recherche hybride et les extraits cités sont sélectionnés au démarrage. Le mode **Faits structurés** présente les valeurs enregistrées avec leurs unités et conditions. Le **Résumé court** sélectionne des phrases parmi les premières sources. Le **Résumé de section** met en cache un extrait de la section.
+La recherche BM25 et les extraits cités sont sélectionnés au démarrage. Sélectionnez **Hybride** ou **Vecteurs** si vous cherchez des sources dans une autre langue que la question. Le mode **Faits structurés** présente les valeurs enregistrées avec leurs unités et conditions. Le **Résumé court** sélectionne des phrases parmi les premières sources. Le **Résumé de section** met en cache un extrait de la section.
 
-Pour une installation hors ligne, décompressez l’archive facultative de modèles au même endroit que l’application. Le dossier `models` doit se trouver à côté de `Launch.cmd`. Dans **Paramètres**, vous pouvez choisir un autre modèle ou un dossier de modèles accessible en écriture. Le mode **Réponse générée** affiche d’abord les sources, puis le texte en cours de génération. Vérifiez la source et les conditions avant d’utiliser une réponse générée.
+Pour une installation hors ligne, décompressez l’archive facultative de modèles dans un dossier provisoire. Copiez le dossier `models` à côté de `Launch.cmd` et conservez l’archive avec ses empreintes. Dans **Paramètres**, vous pouvez choisir un autre modèle ou un dossier de modèles accessible en écriture. Le mode **Réponse générée** affiche d’abord les sources, puis le texte en cours de génération. Vérifiez la source et les conditions avant d’utiliser une réponse générée.
 
 Le mode BM25 reste accessible sans aucun fichier de modèle. Sur un ordinateur de 8 Go, vous pouvez désactiver l’indexation en arrière-plan dans **Paramètres**. L’onglet **Avancé** affiche les scores bruts et les durées mesurées.
 
