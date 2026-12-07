@@ -1,0 +1,15 @@
+{
+  "profile": "rrf12-depth40-industrial-en-fr-v1",
+  "selected_using": "120 original development questions",
+  "mode_when_encoder_provisioned": "hybrid",
+  "mode_without_encoder": "bm25",
+  "encoder": "granite-embedding-107m-multilingual",
+  "provider": "CPUExecutionProvider",
+  "intra_op_threads": 2,
+  "frozen_server_sha256": "93bd27b2172b622940a79ac32f1fd6798333e6c613a155f6e45641852b096e0d",
+  "frozen_storage_sha256": "04197c7a73fc2084fa748900d1f62902be7a2850a9d0262c700d60fb3dc446d6",
+  "development_prototype_server_sha256": "df2c59175813a8af5d05707c5c9ec2d9160ccc5448867d5893aad264d0e740ac",
+  "build_note": "Final binary includes a guard for a request explicitly naming both languages and exposes the ranking profile in the HTTP response. These source changes preceded unblinding. Run both regression and fresh evaluation on this exact binary.",
+  "fresh_labels_sha256": "a2c88bc809eb59c154ba4379674a559ec8bf172f9dc30f4b96cc6bb5de8ac049",
+  "decision": "Freeze before any fresh or historical-test scoring. No adjustment using their results."
+}

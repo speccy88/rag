@@ -45,6 +45,7 @@ $script:remote = $false
 $script:closed = $false
 $script:currentResponse = $null
 $script:lastHealth = $null
+$script:retrievalTouched = $false
 $script:lastPoll = [datetime]::MinValue
 $script:smokeStarted = $false
 $script:t = Get-Content -LiteralPath (Join-Path $DesktopRoot 'strings.json') -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -149,6 +150,11 @@ function Check-Health {
     Api GET 'health' $null {
         param($result,$ignored,$error)
         if ($error) { Show-Error $error; return }
+        if ($null -eq $script:lastHealth -and !$script:retrievalTouched -and $result.embeddings.installed) {
+            foreach ($item in $controls.Retrieval.Items) {
+                if ($item.Tag -eq 'hybrid') { $controls.Retrieval.SelectedItem = $item; break }
+            }
+        }
         $script:lastHealth = $result
         if ($script:remote) { $controls.ActiveLibrary.Text = $settings.server }
         else { $controls.ActiveLibrary.Text = Split-Path -Leaf $script:basePath; $controls.ActiveLibrary.ToolTip = $script:basePath }
@@ -257,7 +263,8 @@ function Display-Results($response) {
     $controls.Raw.Text = (($response.timing | ConvertTo-Json) + [Environment]::NewLine + ($scores -join [Environment]::NewLine))
     if ($script:smokeStarted -and $SmokeResult -and $controls.Query.Text -eq $SmokeQuery) {
         $observation = @{query=$controls.Query.Text; answer=$controls.AnswerText.Text; sources=$response.sources;
-            visibleWindow=$window.IsVisible; hits=$controls.Results.Items.Count; effectiveMode=$response.effectiveMode}
+            visibleWindow=$window.IsVisible; hits=$controls.Results.Items.Count;
+            requestedMode=$response.requestedMode; effectiveMode=$response.effectiveMode}
         [IO.File]::WriteAllText([IO.Path]::GetFullPath($SmokeResult),($observation | ConvertTo-Json -Depth 10),[Text.Encoding]::UTF8)
     }
 }
@@ -344,7 +351,6 @@ function Poll-Import {
             Refresh-Collections
             if ($script:smokeStarted -and $SmokeResult -and $progress.status -eq 'completed') {
                 $controls.Query.Text = $SmokeQuery
-                Combo-Items $controls.Retrieval @(@((L hybrid),'hybrid'), @((L bm25),'bm25'), @((L vector),'vector')) 'bm25'
                 foreach ($item in $controls.AnswerMode.Items) {
                     if ($item.Tag -eq 'extractive') { $controls.AnswerMode.SelectedItem = $item }
                 }
@@ -754,6 +760,8 @@ $controls.Notes.Add_Click({ Show-Notes })
 $controls.Settings.Add_Click({ Show-Settings })
 $controls.Search.Add_Click({ Start-Search })
 $controls.Results.Add_SelectionChanged({ Display-Evidence })
+$controls.Retrieval.Add_PreviewKeyDown({ $script:retrievalTouched = $true })
+$controls.Retrieval.Add_PreviewMouseDown({ $script:retrievalTouched = $true })
 $controls.Original.Add_Click({ Open-Original })
 $controls.Preview.Add_Click({ Show-Preview })
 $controls.Example.Add_Click({
