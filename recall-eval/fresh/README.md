@@ -17,6 +17,14 @@ py -3 recall-eval/fresh/build.py --download --verify
 
 The second command also checks the proof phrases against the actual physical PDF pages with the existing corpus environment. The regular verifier works with the standard library. The one-time authoring script produced `freeze.json` before candidate scoring. That file covers both labels and the exact source bytes. Source sidecars are included in the digest check.
 
+With the original public corpus provisioned, the following builds a fresh combined index through the local Windows application and then scores it. Set `--release` to the exact build under evaluation when reproducing a comparison. This example uses the installed build. The longer index build runs once.
+
+```powershell
+py -3 scripts/benchmark.py --index-only --source-manifest recall-eval/fresh/sources.json --output artifacts/replay-fresh
+py -3 scripts/benchmark.py --kb artifacts/replay-fresh/kb --output artifacts/replay-fresh/scores --labels recall-eval/fresh/labels.jsonl --split fresh --modes bm25 hybrid --repeats 3
+py -3 scripts/recall_compare.py availability --db artifacts/replay-fresh/kb/knowledge.sqlite --split fresh --labels recall-eval/fresh/labels.jsonl --out artifacts/replay-fresh/proof
+```
+
 ## Scoring plan
 
 1. Make a consistent copy of the full previous 88-document index. Add exactly the 32 files in `sources.json`, preserving their adjacent metadata sidecars. Wait until all vectors are built. Both builds must use this same search corpus. Avoid pooling the fresh set with earlier results.
