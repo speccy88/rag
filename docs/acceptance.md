@@ -1,5 +1,11 @@
 # Windows acceptance
 
+## Recall update
+
+This update has its own [evaluation and scan recovery report](recall-quality.md). The final provisioned WPF trial imported a spray-manifold image, selected hybrid retrieval and displayed the S-9401/E118 procedure with a citation to the correct OCR region. The new scan check in `scripts/acceptance.py` exercises the packaged French image and English scanned PDF in a knowledge base whose path includes accented and Chinese characters. The Windows runs are recorded in `artifacts/recall-acceptance`, `artifacts/recall-wpf` and `artifacts/recall-archive-verification`. For a fresh model-free extraction, use `py -3.12 scripts/recall_desktop.py --release "path to extracted app" --expected-mode bm25 --output artifacts/new-desktop-check`. With the provisioned release use `--expected-mode hybrid`.
+
+## Original release
+
 This run used an Intel Core i5-9500T with six cores, 16 GB RAM and an SSD, on Windows 11 Pro x64 build 26300.9974 in Balanced mode. The account had medium integrity. The API harness starts the self-contained server with System32 as its executable search path, clears Python and .NET development variables and uses a temporary working directory. The subagent vector and model logs record shared Windows load.
 
 | Test group | Result | Evidence |

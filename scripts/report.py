@@ -44,6 +44,42 @@ def acceptance(path):
     return table(("Check","Status"),[(row["test"],row["status"]) for row in read(path)])
 
 
+def recall_followup(directory):
+    baseline = read(directory / "fresh-vs-old-default.json")["groups"]
+    old_hybrid = {row["group"]: row for row in read(directory / "fresh-vs-old-hybrid.json")["groups"]}
+    labels = {"all": "All answerable", "en_en": "English → English", "fr_fr": "French → French",
+              "fr_en": "French → English", "en_fr": "English → French", "mixed": "Mixed evidence",
+              "public": "Public documents", "synthetic": "Synthetic documents"}
+    rows = []
+    for row in baseline:
+        n, k, group = row["answerable"], row["before_required"], row["group"]
+        if group not in labels:
+            continue
+        previous = old_hybrid[group]
+        rows.append((labels[group], f"{row['before_hit5']}/{n}", f"{previous['before_hit5']}/{n}",
+                     f"{row['after_hit5']}/{n}", f"{row['before_covered5']}/{k}", f"{row['after_covered5']}/{k}"))
+    all_cases = next(row for row in baseline if row["group"] == "all")
+    prior_hybrid = old_hybrid["all"]
+    return ('<section><h2>Recall on new source families</h2>'
+            '<p>Both applications searched 120 source revisions on the same i5. The 70 new questions span 12 source '
+            'families. Hit@5 counts questions with at least one required passage in the first five results. '
+            'Evidence coverage counts each required passage, including both sources of a comparison. '
+            'The denominators omit the 12 questions with no supporting evidence.</p>'
+            + table(("Slice", "Former BM25 Hit@5", "Former hybrid Hit@5", "Updated hybrid Hit@5",
+                     "Former BM25 evidence @5", "Updated hybrid evidence @5"), rows)
+            + f"<p>The updated default gained {all_cases['gains']} and lost {all_cases['losses']} answerable "
+              f"cases at rank five. The paired difference was {all_cases['delta_pp']:+.1f} percentage points "
+              f"with a 95% family-bootstrap interval of {all_cases['cluster_ci95_low_pp']:+.1f} to "
+              f"{all_cases['cluster_ci95_high_pp']:+.1f}.</p>"
+            + f"<p>The two hybrid modes had the same fresh Hit@5. The previous hybrid ranked the correct "
+              f"evidence first on {prior_hybrid['before_hit1']}/{prior_hybrid['answerable']} questions and "
+              f"the revision on {prior_hybrid['after_hit1']}/{prior_hybrid['answerable']}. "
+              f"The updated hybrid's warm median and p95 were {all_cases['after_p50_ms']:.0f} and "
+              f"{all_cases['after_p95_ms']:.0f} ms, versus {all_cases['before_p50_ms']:.0f} and "
+              f"{all_cases['before_p95_ms']:.0f} ms for BM25.</p>"
+            + '<p><a href="docs/recall-quality.md">Recall analysis and scan recovery instructions</a></p></section>')
+
+
 def reference_profile():
     source = ROOT / "experiments" / "results" / "fusion-held-out.json"
     if not source.is_file():
@@ -75,6 +111,7 @@ def main():
     parser.add_argument("--product", type=Path, required=True)
     parser.add_argument("--acceptance", type=Path, required=True)
     parser.add_argument("--answers", type=Path)
+    parser.add_argument("--recall", type=Path, help="Directory containing paired fresh-family comparisons.")
     parser.add_argument("--output", type=Path, default=ROOT / "artifacts" / "report.html")
     args = parser.parse_args()
     intro = """<h1>Technical Knowledge Base</h1>
@@ -102,6 +139,9 @@ h1,h2,h3{line-height:1.2}a{color:#00665f}section{padding:16px 20px 24px;backgrou
 table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{padding:7px 9px;border-bottom:1px solid #d4dfe5;text-align:start}
 th{background:#e4edf0}tbody tr:nth-child(even){background:#f6f9fa}.metric{display:grid;grid-template-columns:90px minmax(100px,1fr) 55px;gap:15px;max-width:500px}
 meter{width:100%;accent-color:#007a70}nav{margin-bottom:18px}"""
+    if args.recall:
+        intro = intro.replace('<section id="product">', recall_followup(args.recall) + '<section id="product">')
+        intro = intro.replace("Frozen held-out labels.", "Historical regression on the original test split.")
     page = (f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f"<title>Technical Knowledge Base · Windows CPU evaluation</title><style>{styles}</style><main>{intro}"
             + holdout(args.product) + answers(args.answers) + "</section>" + model + reference_profile() + gen + vector + vec

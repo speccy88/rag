@@ -8,6 +8,8 @@ Open `artifacts\Technical Knowledge Base\Launch.cmd`. Choose **Try an example** 
 
 The Windows x64 application and the optional offline model pack are separate ZIP files. The application ZIP includes the demo and works with BM25 before models are provisioned. The tested local release folder includes model files.
 
+With the bundled encoder installed, the desktop opens with the revised bilingual hybrid search. See the [recall evaluation](docs/recall-quality.md) for results on new document families, including the cost in query latency. To recover an empty scan imported under the previous release, reimport its original file with the original metadata.
+
 ## Reproduce
 
 Run PowerShell from this checkout. The build uses the SDK in `global.json`, Python 3.12 for staging and benchmarks, and project-local dependencies. The ordinary desktop launch requires neither development environment.

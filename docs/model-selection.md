@@ -8,7 +8,11 @@ The registry `experiments/results/model-status-registry.json` lists pinned revis
 
 ## Retrieval
 
-The packaged adapter selects **BM25 for the initial desktop view**. On the strict held-out evidence replay, BM25 found 83/100 answerable cases at five results and retained the best same-language performance of the three production modes. Granite hybrid found 80/100 overall. It improved English-to-French retrieval from 8/16 to 11/16, and it moved French-to-English evidence earlier in the list at the same 13/16 Hit@5. Use the hybrid profile for cross-language work when the added compute is appropriate. Neither same-language production slice reached 90%. The packaged English-to-French result also missed 80%.
+The current release opens with Granite hybrid search when the encoder is installed. A model-free installation opens with BM25. The [recall evaluation](recall-quality.md) compares the new default with both previous modes on new document families, with evidence counts, language slices and Windows latency.
+
+### Original release baseline
+
+The original release opened with BM25. On its strict held-out evidence replay, BM25 found 83/100 answerable cases in the first five results. Granite hybrid found 80/100 overall. It improved English-to-French retrieval from 8/16 to 11/16 and moved French-to-English evidence earlier at the same 13/16 Hit@5. Both same-language slices fell short of the original 90% objective. English-to-French also missed 80%.
 
 | Packaged mode | EN→EN | FR→FR | FR→EN | EN→FR | Mixed | Public |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

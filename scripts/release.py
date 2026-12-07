@@ -175,8 +175,13 @@ def stage_runtime(release, ocr_path, vc_crt):
         for language in ("eng", "fra", "osd"):
             shutil.copy2(ocr_path / "tessdata" / f"{language}.traineddata", data / f"{language}.traineddata")
         shutil.copy2(ocr_path / "doc" / "LICENSE", ocr / "LICENSE")
+    stage_support_files(release)
+
+
+def stage_support_files(release):
     for name in ("research.md", "quickstart.en.md", "quickstart.fr.md", "architecture.md", "third-party.md",
-                 "acceptance.md", "storage.md", "storage-vector.md", "model-selection.md", "model-benchmarks.md", "corpus.md"):
+                 "acceptance.md", "storage.md", "storage-vector.md", "model-selection.md", "model-benchmarks.md", "corpus.md",
+                 "recall-quality.md", "recall-protocol.md"):
         path = ROOT / "docs" / name
         if path.is_file():
             (release / "docs").mkdir(exist_ok=True)
@@ -187,6 +192,17 @@ def stage_runtime(release, ocr_path, vc_crt):
     comparison = ROOT / "docs" / "model-comparison.html"
     if comparison.is_file():
         shutil.copy2(comparison, release / "model-comparison.html")
+    recall = ROOT / "recall-eval"
+    if (recall / "results" / "fresh-vs-old-default.json").is_file():
+        evidence = release / "recall-eval"
+        shutil.copytree(recall / "results", evidence / "results", dirs_exist_ok=True)
+        shutil.copy2(recall / "profile.json", evidence / "profile.json")
+        (evidence / "fresh").mkdir(exist_ok=True)
+        for name in ("README.md", "sources.json", "labels.jsonl", "freeze.json"):
+            shutil.copy2(recall / "fresh" / name, evidence / "fresh" / name)
+        rankings = Path("experiments/results/recall-ranking-dev.json")
+        (release / rankings.parent).mkdir(parents=True, exist_ok=True)
+        shutil.copy2(ROOT / rankings, release / rankings)
     (release / "config").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "config" / "lan.example.json", release / "config" / "lan.example.json")
     for path in [*(ROOT / "docs" / "licenses").glob("*"), *(ROOT / "docs" / "model-licenses").glob("*")]:
@@ -224,16 +240,27 @@ def demo(release):
                     if (not info.get("pending") and info["required"] > 0 and info["indexed"] == info["required"]) or info["error"]:
                         break
                     time.sleep(.3)
+                info = health["embeddings"]
+                if info["error"] or info.get("pending") or info["required"] == 0 or info["indexed"] != info["required"]:
+                    raise RuntimeError(f"Demo vector indexing did not finish: {info}")
             result = host.api("POST", "search", {"query": "nominal service pressure M-4501", "mode": "bm25", "answer": "facts"})
             if not result["sources"] or result["answer"]["abstained"]:
                 raise RuntimeError(f"Demo answer did not resolve: {result}")
+            if health["ocr"]:
+                scan = host.api("POST", "search", {"query": "E056 check valve seat", "mode": "bm25", "answer": "sources"})
+                if not any("check valve seat" in row["hit"]["text"] and row["hit"]["page"] == 1 for row in scan["sources"]):
+                    raise RuntimeError("The packaged demo lost its scanned troubleshooting passage.")
+            staged_demo = work / "portable-demo"
+            staged_demo.mkdir()
+            host.api("POST", "backup", {"path": str(staged_demo / "knowledge.sqlite")})
             write(ROOT / "artifacts" / "logs" / f"demo-{STAMP}.json", {"import": job, "health": health, "result": result})
-        for name in ("host.lock", "knowledge.db-shm", "knowledge.db-wal"):
-            (seed / name).unlink(missing_ok=True)
+        shutil.copytree(seed / "objects", staged_demo / "objects")
         current = release / "demo"
+        if current.resolve().parent != release.resolve() or current.is_symlink() or current.is_junction():
+            raise ValueError("The generated demo must be a directory inside the release.")
         if current.exists():
             shutil.rmtree(current)
-        shutil.copytree(seed, current)
+        shutil.copytree(staged_demo, current)
 
 
 def package(release, prefix, models_only=False):

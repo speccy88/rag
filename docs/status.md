@@ -1,5 +1,7 @@
 # Implementation status
 
+The [recall follow-up](recall-quality.md) records the revised desktop default, scan repair, before/after comparisons and release validation. Earlier results below refer to the original build.
+
 ## Host inspection
 
 - Microsoft Windows 11 Pro, 26H2, build 26300.9974, Windows x64.
