@@ -14,7 +14,7 @@ import time
 import unicodedata
 
 from acceptance import search, wait_import
-from release import Host, ROOT, read, write
+from release import Host, ROOT, sha, write
 
 
 def normalized(text):
@@ -144,7 +144,12 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--release", type=Path, default=ROOT / "artifacts" / "Technical Knowledge Base")
     cli.add_argument("--output", type=Path, required=True)
-    cli.add_argument("--split", choices=("dev","test"), default="test")
+    cli.add_argument("--split", default="test", help="Evaluate only this frozen split.")
+    cli.add_argument("--labels", type=Path, default=ROOT/"corpus"/"labels.jsonl")
+    cli.add_argument("--kb", type=Path, help="Existing local KB directory to evaluate or extend.")
+    cli.add_argument("--modes", nargs="+", choices=("bm25","vector","hybrid"), default=["bm25","vector","hybrid"])
+    cli.add_argument("--additional-sources", type=Path,
+                     help="Import files in this folder, including when using a prebuilt --kb.")
     cli.add_argument("--quick", action="store_true", help="Use all synthetic sources and one held-out timing replicate.")
     cli.add_argument("--index-only", action="store_true", help="Build the local KB and publish its snapshot.")
     cli.add_argument("--reuse-index", action="store_true", help="Use the KB already in the output folder.")
@@ -156,15 +161,28 @@ def main():
     out = args.output.resolve()
     out.mkdir(parents=True, exist_ok=True)
     corpus = ROOT / "corpus"
-    paths = sorted(source for root in [corpus/"synthetic", *([] if args.quick else [corpus/"public"])]
-                   for source in root.iterdir() if source.is_file() and not source.name.endswith(".json"))
-    labels = [json.loads(line) for line in (corpus/"labels.jsonl").read_text(encoding="utf-8").splitlines() if line]
-    labels = [row for row in labels if row["split"] == args.split and (not args.quick or row["origin"] == "synthetic")]
-    if (args.reuse_index or args.rescore) and not (out/"kb"/"knowledge.sqlite").is_file():
-        cli.error("--reuse-index requires an existing knowledge.sqlite in output/kb.")
+    kb = (args.kb or out/"kb").resolve()
+    reuse = bool(args.kb or args.reuse_index or args.rescore)
+    if reuse and not (kb/"knowledge.sqlite").is_file():
+        cli.error(f"An existing local knowledge.sqlite is required in {kb}.")
+    roots = [] if reuse else [corpus/"synthetic", *([] if args.quick else [corpus/"public"])]
+    if args.additional_sources:
+        roots.append(args.additional_sources.resolve())
+    paths = sorted(source for root in roots for source in root.iterdir()
+                   if source.is_file() and not source.name.endswith(".json"))
+    labels = []
+    if not args.index_only:
+        labels = [json.loads(line) for line in args.labels.read_text(encoding="utf-8").splitlines() if line]
+        labels = [row for row in labels if row["split"] == args.split and (not args.quick or row["origin"] == "synthetic")]
+        if not labels:
+            cli.error(f"No matching labels for split {args.split!r} in {args.labels}.")
+        write(out/"run-config.json", dict(split=args.split, labels_sha256=sha(args.labels),
+             modes=args.modes, threads=args.threads, repetitions=1 if args.quick else args.repeats,
+             storage_sha256=sha(args.release/"backend"/"KnowledgeBase.Storage.dll"),
+             server_sha256=sha(args.release/"backend"/"TechnicalKnowledgeBase.Server.dll")))
     log = out / ("rescore-backend.log" if args.rescore else "backend.log")
-    with Host(args.release.resolve(), out/"kb", log, "--threads", str(args.threads)) as host:
-        if not args.reuse_index and not args.rescore:
+    with Host(args.release.resolve(), kb, log, "--threads", str(args.threads)) as host:
+        if paths:
             status = wait_import(host, paths)
             write(out/"import.json", status)
             if status["status"] != "completed":
@@ -209,11 +227,11 @@ def main():
             save_summary(out, rows)
             print(f"Rescored {len(rows)} recorded query/mode pairs.", flush=True)
             return
-        for mode in ("bm25","vector","hybrid"):
+        for mode in args.modes:
             search(host, "M-4501 pression", mode=mode, answer="sources")
         rows = []
         with (out/"queries.jsonl").open("w",encoding="utf-8") as stream:
-            for label, mode in itertools.product(labels, ("bm25","vector","hybrid")):
+            for label, mode in itertools.product(labels, args.modes):
                 parameters = dict(language=label["question_language"], limit=10,
                                   includeSuperseded=label.get("scope", {}).get("include_superseded", False))
                 times = []
@@ -222,7 +240,7 @@ def main():
                     result = search(host, label["question"], mode, "sources", **parameters)
                     times.append((time.perf_counter() - begin) * 1000)
                 metrics = evidence_row(label, result, provenance)
-                row = dict(id=label["id"], group=label["group"], split=args.split, origin=label["origin"],
+                row = dict(id=label["id"], group=label["group"], split=args.split, origin=label["origin"], family=label["family"],
                            kind=label["kind"], answerable=label["answerable"], mode=mode, effective=result["effectiveMode"],
                            samples_ms=times, timing=result["timing"], warning=result["warning"],
                            anchors=[row["hit"]["anchorId"] for row in result["sources"]], **metrics)
