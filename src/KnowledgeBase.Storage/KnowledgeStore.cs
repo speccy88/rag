@@ -72,7 +72,7 @@ public sealed partial class KnowledgeStore
         var language = options.Language ?? ReadString(metadata, "language");
         if (language is not null) language = NormalizeLanguage(language);
         var superseded = options.Superseded ?? ReadBool(metadata, "superseded");
-        var fingerprint = extraction.ProcessingFingerprint();
+        var fingerprint = extraction.ProcessingFingerprint(extension);
         var hash = HashFile(original, ct);
         string identity;
         string revisionId;

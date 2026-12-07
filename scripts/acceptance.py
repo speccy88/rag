@@ -128,6 +128,28 @@ def run(args):
             return status
         test("accented spaced-path import, corrupt PDF isolation, cited answer and original", import_files)
 
+        def scan_evidence():
+            fixtures = ROOT / "corpus" / "synthetic"
+            evidence = {
+                "booster R2 fr.png": ("fr", "E056", "clapet antiretour"),
+                "booster R2 en.pdf": ("en", "E056", "check valve seat"),
+            }
+            job = wait_import(host, [fixtures / name for name in evidence], {"collection": "Scans"})
+            assert all(item["status"] == "ocr-indexed" for item in job["files"]), job
+            details = {}
+            for filename, (language, alarm, component) in evidence.items():
+                response = search(host, f"{alarm} {component}", answer="sources",
+                                  collection="Scans", sourceLanguage=language)
+                anchor = next(row["hit"]["anchorId"] for row in response["sources"]
+                              if alarm in row["hit"]["text"] and component in row["hit"]["text"])
+                source = host.api("GET", "source/" + anchor)
+                assert source["filename"] == filename and source["page"] == 1 and source["boundsJson"], source
+                image = host.api("GET", f"source/{anchor}/preview")
+                assert image.startswith(b"\x89PNG\r\n\x1a\n")
+                details[filename] = dict(anchor=anchor, text=source["text"], bounds=source["boundsJson"])
+            return details
+        test("packaged OCR recovers wrapped evidence and highlighted regions in English PDF and French image", scan_evidence)
+
         def preview():
             response = search(host, "vibration courbe intake", answer="sources", documentType="pdf")
             for source in response["sources"]:

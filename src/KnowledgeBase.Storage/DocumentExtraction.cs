@@ -38,16 +38,18 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
         _ => throw new NotSupportedException("Supported formats are TXT, Markdown, PDF, images, DOCX, XLSX, CSV and saved HTML.")
     };
 
-    public string ProcessingFingerprint()
+    public string ProcessingFingerprint(string extension)
     {
         // OCR availability is part of the retry decision for partially indexed scans.
+        var parser = extension is ".pdf" or ".png" or ".jpg" or ".jpeg" or ".bmp" or ".gif" or ".webp" or ".tif" or ".tiff"
+            ? Fingerprint + ";ocr-paragraph-tsv-v2" : Fingerprint;
         var executable = ResolveTesseract();
-        if (executable is null) return Fingerprint + ";ocr=absent";
+        if (executable is null) return parser + ";ocr=absent";
         var dataDirectory = options.TesseractData ?? Path.Combine(Path.GetDirectoryName(executable)!, "tessdata");
         var version = FileVersionInfo.GetVersionInfo(executable).FileVersion;
         var languages = new[] { "eng", "fra" }.Select(code => new FileInfo(Path.Combine(dataDirectory, code + ".traineddata")))
             .Select(file => file.Exists ? $"{file.Length}/{file.LastWriteTimeUtc.Ticks}" : "missing");
-        return $"{Fingerprint};ocr={version}/{File.GetLastWriteTimeUtc(executable).Ticks}/{string.Join(';', languages)}";
+        return $"{parser};ocr={version}/{File.GetLastWriteTimeUtc(executable).Ticks}/{string.Join(';', languages)}";
     }
 
     public static byte[] RenderPdf(string path, int page, string? bounds)
@@ -189,7 +191,9 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
             process.StartInfo.ArgumentList.Add("--tessdata-dir");
             process.StartInfo.ArgumentList.Add(Path.GetFullPath(options.TesseractData));
         }
-        process.StartInfo.ArgumentList.Add("tsv");
+        // The portable language pack has no tessdata/configs directory.
+        process.StartInfo.ArgumentList.Add("-c");
+        process.StartInfo.ArgumentList.Add("tessedit_create_tsv=1");
         process.StartInfo.Environment["OMP_THREAD_LIMIT"] = "2";
         process.Start();
         using var timeout = CancellationTokenSource.CreateLinkedTokenSource(ct);
@@ -207,12 +211,16 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
         var rows = output.GetAwaiter().GetResult().Split('\n', StringSplitOptions.RemoveEmptyEntries)
             .Select(line => line.TrimEnd('\r').Split('\t', 12)).Where(row => row.Length == 12).ToList();
         var dimension = rows.FirstOrDefault(row => row[0] == "1");
-        if (dimension is null) return [];
+        if (dimension is null)
+            throw new InvalidDataException("OCR returned no TSV page record. " + errors.GetAwaiter().GetResult().Trim());
         var width = int.Parse(dimension[8], CultureInfo.InvariantCulture);
         var height = int.Parse(dimension[9], CultureInfo.InvariantCulture);
         var result = new List<EvidencePart>();
         var location = 0;
-        foreach (var words in rows.Where(row => row[0] == "5" && row[11].Length > 0).GroupBy(row => string.Join('/', row[2..5])))
+        var paragraphs = rows.Where(row => row[0] == "5" && !string.IsNullOrWhiteSpace(row[11]))
+            .GroupBy(row => (Block: row[2], Paragraph: row[3]));
+        foreach (var paragraph in paragraphs)
+        foreach (var words in OcrPassages(paragraph))
         {
             var text = string.Join(' ', words.Select(row => row[11]));
             var left = words.Min(row => int.Parse(row[6], CultureInfo.InvariantCulture));
@@ -224,6 +232,27 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
             location += text.Length + 1;
         }
         return result;
+    }
+
+    // Keep wrapped sentences and their operating conditions in one citable region.
+    // Bound each region on detected word boundaries even on one very large OCR block.
+    private static IEnumerable<List<string[]>> OcrPassages(IEnumerable<string[]> paragraph)
+    {
+        const int maxCharacters = 1800;
+        var words = new List<string[]>();
+        var length = 0;
+        foreach (var word in paragraph)
+        {
+            if (words.Count > 0 && length + 1 + word[11].Length > maxCharacters)
+            {
+                yield return words;
+                words = [];
+                length = 0;
+            }
+            length += (words.Count > 0 ? 1 : 0) + word[11].Length;
+            words.Add(word);
+        }
+        if (words.Count > 0) yield return words;
     }
 
     private string? ResolveTesseract()
