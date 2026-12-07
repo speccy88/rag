@@ -148,8 +148,8 @@ def main():
     cli.add_argument("--labels", type=Path, default=ROOT/"corpus"/"labels.jsonl")
     cli.add_argument("--kb", type=Path, help="Existing local KB directory to evaluate or extend.")
     cli.add_argument("--modes", nargs="+", choices=("bm25","vector","hybrid"), default=["bm25","vector","hybrid"])
-    cli.add_argument("--additional-sources", type=Path,
-                     help="Import files in this folder, including when using a prebuilt --kb.")
+    cli.add_argument("--additional-sources", type=Path, action="append", default=[],
+                     help="Import files in this folder, including when using a prebuilt --kb. Repeat for multiple folders.")
     cli.add_argument("--quick", action="store_true", help="Use all synthetic sources and one held-out timing replicate.")
     cli.add_argument("--index-only", action="store_true", help="Build the local KB and publish its snapshot.")
     cli.add_argument("--reuse-index", action="store_true", help="Use the KB already in the output folder.")
@@ -166,8 +166,7 @@ def main():
     if reuse and not (kb/"knowledge.sqlite").is_file():
         cli.error(f"An existing local knowledge.sqlite is required in {kb}.")
     roots = [] if reuse else [corpus/"synthetic", *([] if args.quick else [corpus/"public"])]
-    if args.additional_sources:
-        roots.append(args.additional_sources.resolve())
+    roots.extend(folder.resolve() for folder in args.additional_sources)
     paths = sorted(source for root in roots for source in root.iterdir()
                    if source.is_file() and not source.name.endswith(".json"))
     labels = []
