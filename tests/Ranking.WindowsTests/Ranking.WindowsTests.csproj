@@ -5,6 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="../../src/KnowledgeBase.Server/HybridRanking.cs" Link="HybridRanking.cs" />
+    <Compile Include="../../src/KnowledgeBase.Server/ExcerptScope.cs" Link="ExcerptScope.cs" />
     <Compile Include="../../src/KnowledgeBase.Storage/Contracts.cs" Link="StorageContracts.cs" />
   </ItemGroup>
 </Project>

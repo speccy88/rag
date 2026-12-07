@@ -114,10 +114,15 @@ internal sealed partial class SearchService(KnowledgeStore store, EmbeddingServi
         if (request.Answer is not ("extractive" or "summary" or "document-summary"))
             return Abstain(request);
         var queryTerms = Terms(request.Query);
+        var scope = new ExcerptScope(request.Query);
         var candidates = sources.Take(request.Answer == "document-summary" ? 1 : 7)
-            .SelectMany((source, rank) => SentenceBreak().Split(source.Hit.Text)
-                .Select(text => text.Trim()).Where(text => text.Length is >= 12 and <= 800)
-                .Select(text => new Sentence(source.Citation, text, Terms(text), rank)))
+            .SelectMany((source, rank) =>
+            {
+                var eligible = scope.ForSource(source.Hit);
+                return SentenceBreak().Split(source.Hit.Text)
+                    .Select(text => text.Trim()).Where(text => text.Length is >= 12 and <= 800 && eligible(text))
+                    .Select(text => new Sentence(source.Citation, text, Terms(text), rank));
+            })
             .DistinctBy(candidate => candidate.Text)
             .ToArray();
         var chosen = new List<Sentence>();
