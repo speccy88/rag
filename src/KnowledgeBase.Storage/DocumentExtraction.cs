@@ -53,7 +53,8 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
     public static byte[] RenderPdf(string path, int page, string? bounds)
     {
         if (!OperatingSystem.IsWindows()) throw new PlatformNotSupportedException("The bundled PDF renderer targets Windows.");
-        var size = Conversion.GetPageSize(path, page: page - 1);
+        using var dimensions = File.OpenRead(path);
+        var size = Conversion.GetPageSizes(dimensions, leaveOpen: true).ElementAt(page - 1);
         using var input = File.OpenRead(path);
         using var bitmap = Conversion.ToImage(input, page: page - 1, options: PdfRenderOptions(size.Width, size.Height, 144, 2640));
         return EncodePreview(bitmap, bounds);
