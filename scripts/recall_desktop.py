@@ -64,6 +64,11 @@ def run(args):
             raise RuntimeError(f"Wrong selected or executed default: {record['requestedMode']}, {record['effectiveMode']}")
         if not record["visibleWindow"] or record["query"] != QUERY or PROOF not in record["answer"].casefold():
             raise RuntimeError("Expected visible WPF answer was missing.")
+        answer_text = record["answer"].casefold()
+        other_station = ("v-4711", "e056", "check valve seat")
+        if any(marker in answer_text for marker in other_station):
+            raise RuntimeError("The S-9401 answer contains a maintenance instruction from the V-4711/E056 case.")
+        result["excludes_other_station_instruction"] = True
         with sqlite3.connect((kb / "knowledge.sqlite").resolve().as_uri() + "?mode=ro", uri=True) as db:
             for ranked in record["sources"]:
                 anchor = ranked["hit"]["anchorId"]
