@@ -1,0 +1,102 @@
+{
+  "ignore_in_query_records": [
+    "samples_ms",
+    "timing"
+  ],
+  "splits": [
+    {
+      "split": "dev",
+      "queries": 120,
+      "ordered_anchors": 1200,
+      "records_equal": true,
+      "differences": [],
+      "frozen_records_sha256": "d71dd37605cb819f17c525ea1e460af35acc85f5639c28d204c18de255c819eb",
+      "release_records_sha256": "d71dd37605cb819f17c525ea1e460af35acc85f5639c28d204c18de255c819eb",
+      "frozen_config": {
+        "split": "dev",
+        "labels_sha256": "88334e68d03239ff6f3861e44a6cd2ca65c9e680eb1bb11c0a590c6bd0e34ebc",
+        "modes": [
+          "hybrid"
+        ],
+        "threads": 2,
+        "repetitions": 1,
+        "storage_sha256": "04197c7a73fc2084fa748900d1f62902be7a2850a9d0262c700d60fb3dc446d6",
+        "server_sha256": "93bd27b2172b622940a79ac32f1fd6798333e6c613a155f6e45641852b096e0d"
+      },
+      "release_config": {
+        "split": "dev",
+        "labels_sha256": "88334e68d03239ff6f3861e44a6cd2ca65c9e680eb1bb11c0a590c6bd0e34ebc",
+        "modes": [
+          "hybrid"
+        ],
+        "threads": 2,
+        "repetitions": 1,
+        "storage_sha256": "35ac5de46187868816943967d5442fc63ab30e3dfa150eee1c47b5f5823e9bd1",
+        "server_sha256": "e9e0524a987e837640f3ad0189425ba5df76489bd9764e31ce6ea3ed9db892be"
+      }
+    },
+    {
+      "split": "historical",
+      "queries": 120,
+      "ordered_anchors": 1200,
+      "records_equal": true,
+      "differences": [],
+      "frozen_records_sha256": "12fd8adc5c23c9699dcb2e2175c8aa3a74c6d2cd717be6d7ca17721080e4932c",
+      "release_records_sha256": "12fd8adc5c23c9699dcb2e2175c8aa3a74c6d2cd717be6d7ca17721080e4932c",
+      "frozen_config": {
+        "split": "test",
+        "labels_sha256": "88334e68d03239ff6f3861e44a6cd2ca65c9e680eb1bb11c0a590c6bd0e34ebc",
+        "modes": [
+          "hybrid"
+        ],
+        "threads": 2,
+        "repetitions": 1,
+        "storage_sha256": "04197c7a73fc2084fa748900d1f62902be7a2850a9d0262c700d60fb3dc446d6",
+        "server_sha256": "93bd27b2172b622940a79ac32f1fd6798333e6c613a155f6e45641852b096e0d"
+      },
+      "release_config": {
+        "split": "test",
+        "labels_sha256": "88334e68d03239ff6f3861e44a6cd2ca65c9e680eb1bb11c0a590c6bd0e34ebc",
+        "modes": [
+          "hybrid"
+        ],
+        "threads": 2,
+        "repetitions": 1,
+        "storage_sha256": "35ac5de46187868816943967d5442fc63ab30e3dfa150eee1c47b5f5823e9bd1",
+        "server_sha256": "e9e0524a987e837640f3ad0189425ba5df76489bd9764e31ce6ea3ed9db892be"
+      }
+    },
+    {
+      "split": "fresh",
+      "queries": 70,
+      "ordered_anchors": 700,
+      "records_equal": true,
+      "differences": [],
+      "frozen_records_sha256": "0146d7197bdfd56c1870aa9fd28a459613dfe9531fb09bcf06a81627e15a311a",
+      "release_records_sha256": "0146d7197bdfd56c1870aa9fd28a459613dfe9531fb09bcf06a81627e15a311a",
+      "frozen_config": {
+        "split": "fresh",
+        "labels_sha256": "a2c88bc809eb59c154ba4379674a559ec8bf172f9dc30f4b96cc6bb5de8ac049",
+        "modes": [
+          "hybrid"
+        ],
+        "threads": 2,
+        "repetitions": 3,
+        "storage_sha256": "04197c7a73fc2084fa748900d1f62902be7a2850a9d0262c700d60fb3dc446d6",
+        "server_sha256": "93bd27b2172b622940a79ac32f1fd6798333e6c613a155f6e45641852b096e0d"
+      },
+      "release_config": {
+        "split": "fresh",
+        "labels_sha256": "a2c88bc809eb59c154ba4379674a559ec8bf172f9dc30f4b96cc6bb5de8ac049",
+        "modes": [
+          "hybrid"
+        ],
+        "threads": 2,
+        "repetitions": 1,
+        "storage_sha256": "35ac5de46187868816943967d5442fc63ab30e3dfa150eee1c47b5f5823e9bd1",
+        "server_sha256": "e9e0524a987e837640f3ad0189425ba5df76489bd9764e31ce6ea3ed9db892be"
+      }
+    }
+  ],
+  "passed": true
+}

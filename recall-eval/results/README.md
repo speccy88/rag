@@ -16,3 +16,11 @@ foreach ($prior in 'bm25', 'hybrid') {
 The fresh source identity audit covers document ID, file SHA-256, revision, collection, language and supersession for every indexed revision. The eligibility rules were unchanged. The candidate index includes text recovered from four existing blank scans. The development availability summaries enumerate strict matches across the complete eligible index. They measure the indexing ceiling separately from ranking.
 
 Full source and experiment setup are described in [the protocol](../../docs/recall-protocol.md) and [the fresh fixture](../fresh/README.md). The [profile](../profile.json) pins the server, storage assembly and labels.
+
+## Release replay
+
+The shipped build includes a Windows Unicode-path fix for Tesseract and equipment filtering in the extractive answer path. We replayed the frozen hybrid profile on the existing development, historical and fresh indexes from the installed application folder. The [final release certificate](release-replay.json) records the server and storage hashes, the exact number of ranked anchors and the SHA-256 of each canonical query stream. The verifier compares its UTF-8 bytes, including ordered anchors, warnings, effective mode and every evidence metric. It excludes the two timing fields. The original fresh comparison supplies the controlled latency results. The [intermediate OCR-build receipt](shipped-ocr-replay.json) preserves the separate check before the answer change.
+
+```powershell
+py -3 scripts/recall_compare.py verify-replay --frozen-root artifacts/recall-comparisons --replay-root artifacts/recall-installed-replay --out artifacts/replayed-certificate.json
+```
