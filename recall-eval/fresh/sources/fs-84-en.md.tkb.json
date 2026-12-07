@@ -1,0 +1,13 @@
+{
+  "title": "FS-84 — adjacent station log",
+  "documentId": "followup-FS-84-en",
+  "family": "Finch optical sorter",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "FS-84"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "fs-84-en.md"
+}

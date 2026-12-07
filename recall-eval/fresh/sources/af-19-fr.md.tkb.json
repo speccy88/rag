@@ -1,0 +1,13 @@
+{
+  "title": "Carnet de contrôle de la pellicule Alder",
+  "documentId": "followup-AF-19-fr",
+  "family": "Alder film gauge",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "AF-19"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "af-19-fr.md"
+}

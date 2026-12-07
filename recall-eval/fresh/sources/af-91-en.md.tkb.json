@@ -1,0 +1,13 @@
+{
+  "title": "AF-91 — adjacent station log",
+  "documentId": "followup-AF-91-en",
+  "family": "Alder film gauge",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "AF-91"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "af-91-en.md"
+}

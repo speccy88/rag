@@ -1,0 +1,13 @@
+{
+  "language": "en",
+  "equipment": [
+    "TMP117"
+  ],
+  "family": "TI TMP117",
+  "revision": "SNOSD82D",
+  "title": "TMP117 high-accuracy digital temperature sensor",
+  "date": "2022-09-01",
+  "documentId": "followup-public-TMP117",
+  "relativeSource": "TMP117.pdf",
+  "collection": "Public documentation"
+}

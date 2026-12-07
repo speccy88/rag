@@ -1,0 +1,13 @@
+{
+  "title": "HT-23 — adjacent station log",
+  "documentId": "followup-HT-23-en",
+  "family": "Heron texture tester",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "HT-23"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "ht-23-en.md"
+}

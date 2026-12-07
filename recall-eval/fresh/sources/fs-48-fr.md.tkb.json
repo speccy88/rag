@@ -1,0 +1,13 @@
+{
+  "title": "Fiche de tri optique Finch",
+  "documentId": "followup-FS-48-fr",
+  "family": "Finch optical sorter",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "FS-48"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "fs-48-fr.md"
+}

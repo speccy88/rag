@@ -1,0 +1,13 @@
+{
+  "title": "RD-64 — adjacent station log",
+  "documentId": "followup-RD-64-en",
+  "family": "Rowan drum logger",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "RD-64"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "rd-64-en.md"
+}

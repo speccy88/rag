@@ -1,0 +1,13 @@
+{
+  "title": "WC-75 — adjacent station log",
+  "documentId": "followup-WC-75-en",
+  "family": "Willow counter jig",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "WC-75"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "wc-75-en.md"
+}

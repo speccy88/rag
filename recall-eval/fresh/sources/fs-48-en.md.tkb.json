@@ -1,0 +1,13 @@
+{
+  "title": "Finch sorting cell shift report",
+  "documentId": "followup-FS-48-en",
+  "family": "Finch optical sorter",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "FS-48"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "fs-48-en.md"
+}

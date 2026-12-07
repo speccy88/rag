@@ -1,0 +1,13 @@
+{
+  "title": "Rowan barrel logger check",
+  "documentId": "followup-RD-46-en",
+  "family": "Rowan drum logger",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "RD-46"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "rd-46-en.md"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "KP-26 — cahier du poste voisin",
+  "documentId": "followup-KP-26-fr",
+  "family": "Kestrel print station",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "KP-26"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "kp-26-fr.md"
+}

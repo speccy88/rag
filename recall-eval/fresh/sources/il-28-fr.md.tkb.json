@@ -1,0 +1,13 @@
+{
+  "title": "Rapport de la poseuse Ibis",
+  "documentId": "followup-IL-28-fr",
+  "family": "Ibis label applicator",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "IL-28"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "il-28-fr.md"
+}

@@ -1,0 +1,6 @@
+sources/** -text
+public/*.json -text
+*.json -text
+*.jsonl -text
+authoring.txt -text
+build.py -text

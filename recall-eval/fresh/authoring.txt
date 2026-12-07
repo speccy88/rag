@@ -1,0 +1,129 @@
+%% Loom recorder | LR-37 | LR-73 | Weave inspection log | Journal du pupitre de tissage
+E|Sampling|At the inspection loom, the edge camera stores one stripe image for every seventeenth pick. A tick still appears on each pick in the operator display.|every seventeenth pick
+E|Recovery|The LR-37 recorder writes interrupted rolls to the violet tray. A supervisor reconciles those pieces at shift change.|violet tray
+F|Repère|Sur le métier de contrôle, la lisière de référence porte une attache en cuivre. La couleur du fil n’identifie pas le côté témoin.|attache en cuivre
+F|Historique|Le pupitre LR-37 garde les douze derniers défauts de trame en mémoire circulaire. Les photos sont archivées à part.|douze derniers défauts
+D|The LR-73 pilot loom uses the blue tray for interrupted rolls and photographs every ninth pick.
+Q|en_en|A|How often does the inspection loom actually keep a picture when the counter advances on every pick?
+Q|fr_en|B|Dans quel bac récupérer un rouleau interrompu sur l’enregistreur LR 37 ?
+Q|fr_fr|C|Comment reconnaître le bord témoin du tissu au métier de contrôle ?
+Q|en_fr|D|How far back can LR-37 operators scroll through weft faults?
+Q|mixed|B,C|For the LR-37 handover, which tray takes incomplete rolls, et quel repère indique la lisière témoin ?
+U|en_en|What is the LR-37 camera lens focal length?
+
+%% Kestrel print station | KP-62 | KP-26 | Kestrel carton coding trial | Essai de marquage des cartons Kestrel
+E|Restart sample|After a roll splice, the Kestrel carton coder diverts five proof cartons to inspection. Routine production cartons continue on the straight lane.|five proof cartons
+E|Observed fault|A short pale bar repeated at a fixed pitch on the Kestrel samples. The inspection record attributes it to a nick in the transfer roller.|nick in the transfer roller
+F|Épreuve|Au poste KP-62, le témoin de contraste est une pastille gris ardoise, conservée sous enveloppe opaque dans le tiroir à clichés.|pastille gris ardoise
+F|Décompte|Le total de rebuts du marqueur Kestrel est relevé avant le lavage du vendredi. L’opérateur photographie le compteur avant sa remise à zéro.|avant le lavage du vendredi
+D|Sur le poste KP-26, trois cartons de contrôle sont isolés au redémarrage. Une pastille blanche sert au contrôle de contraste.
+Q|en_en|A|A splice has just passed through the Kestrel printer. How many cartons belong in the inspection lane?
+Q|fr_en|B|Sur les cartons Kestrel, quelle avarie expliquait la marque pâle qui revenait à intervalles réguliers ?
+Q|fr_fr|C|Quelle référence colorée faut-il reprendre pour vérifier le contraste sur KP62 ?
+Q|en_fr|D|When does the Kestrel operator capture the reject tally?
+Q|mixed|A,D|Kestrel: how many sample cartons after joining rolls, et quand relève-t-on les rebuts ?
+U|fr_fr|Quelle marque d’encre le poste de marquage Kestrel emploie-t-il ?
+
+%% Alder film gauge | AF-19 | AF-91 | Alder film laboratory memo | Carnet de contrôle de la pellicule Alder
+E|Zero check|For a dry zero check, the film gauge uses the uncoated face of the ceramic coupon. The numbered face is kept upward in the drawer only.|uncoated face
+E|Conditioning|The Alder gauge specimens rest in a closed envelope for 23 minutes before their first reading. The timer starts after the flap is sealed.|23 minutes
+F|Anomalie observée|La jauge de pellicule AF-19 donnait une alternance haut-bas sur un même coupon. Le galet d’appui oscillait sur son axe.|galet d’appui oscillait
+F|Traçabilité|Sur la ligne Alder, la découpe triangulaire désigne le coin de départ des relevés d’épaisseur. Un rond signale uniquement une chute.|découpe triangulaire
+D|The AF-91 wet-film gauge uses the numbered face of its reference plate. Its samples wait eight minutes on an open tray.
+Q|en_en|A|Which side of the reference piece goes against the dry film gauge when zeroing it?
+Q|fr_en|B|Combien de temps l’échantillon du labo Alder reste-t-il sous enveloppe avant la première mesure ?
+Q|fr_fr|C|Pourquoi la mesure de la jauge AF-19 faisait-elle le yo-yo sur le même échantillon ?
+Q|en_fr|D|What shape marks the corner where an Alder film thickness survey begins?
+Q|mixed|B,D|Alder film: how long in the closed envelope, puis par quel repère commence le contrôle ?
+U|en_fr|How much does each Alder thickness coupon weigh?
+
+%% Finch optical sorter | FS-48 | FS-84 | Finch sorting cell shift report | Fiche de tri optique Finch
+E|Timing trace|On the Finch sorter, the sample pocket stays under the lamp for 180 milliseconds per pass. The return stroke is outside the exposure interval.|180 milliseconds
+E|Rejected sample|In the optical sorting cell, amber flecks sent clear beads into the reject bin. The witness swab found dried adhesive on the diffuser.|dried adhesive
+F|Ordre de contrôle|Les lots témoins de FS-48 sont lus dans l’ordre mat, puis brillant. Les étiquettes de l’opérateur reprennent le même ordre.|mat, puis brillant
+F|Exportation|Le réseau de l’atelier reçoit les journaux de tri Finch le mardi à midi. Une copie locale reste accessible sur le pupitre.|mardi à midi
+D|The spare Finch FS-84 lamp exposes a pocket for 240 milliseconds. Glossy beads go first on that cell.
+Q|en_en|A|How much lamp time does each Finch sample pocket get on a pass?
+Q|fr_en|B|Des billes transparentes étaient écartées pour des taches ambrées. Qu’a retrouvé le prélèvement sur le trieur optique ?
+Q|fr_fr|C|Sur FS48, doit-on présenter le lot brillant avant le lot mat lors du contrôle ?
+Q|en_fr|D|When are the Finch sorting logs copied to the workshop network?
+Q|mixed|A,C|Finch FS-48: give the exposure time et l’ordre des deux finitions témoins.
+U|fr_en|Quel est le fabricant de la lampe du trieur optique Finch ?
+
+%% Juniper winding bench | JW-53 | JW-35 | Juniper winding bench run card | Carnet du banc de bobinage Juniper
+E|Reference reel|At the Juniper winding bench the training reel holds 2,400 turns of cotton cord. This count excludes both loose tails.|2,400 turns
+E|Core inspection|The empty Juniper core is rolled across the granite strip. A repeating knock led the inspector to a raised seam on the sleeve.|raised seam
+F|Contrôle de largeur|Sur le banc JW-53, le contrôle au pied à coulisse s’effectue entre les deux joues intérieures. Les bossages externes sont exclus.|deux joues intérieures
+F|Enregistrement|Le bobineur Juniper inscrit la masse de la bobine vide dans la colonne tare du registre de lot. Il renseigne la masse brute après essai.|colonne tare
+D|Le banc JW-35 utilise un mandrin de 1 200 tours et mesure la largeur sur les deux faces externes. Sa fiche d’essai est distincte.
+Q|en_en|A|How many windings are on the Juniper practice reel if I leave off the free ends?
+Q|fr_en|B|D’où venait le choc périodique quand on faisait rouler le mandrin Juniper à vide ?
+Q|fr_fr|C|Entre quelles surfaces prend-on la largeur de la bobine sur JW53 ?
+Q|en_fr|D|Which Juniper log field holds the weight before winding?
+Q|mixed|B,D|Juniper: what made the empty core knock, et où consigne-t-on sa masse à vide ?
+U|mixed|Juniper bobineuse: who supplied the cotton for the training reel?
+
+%% Ibis label applicator | IL-28 | IL-82 | Ibis label cell commissioning record | Rapport de la poseuse Ibis
+E|Backing liner|A used strip from the Ibis applicator is wound with the silicone face outward. The arrow on the rewind hub records the orientation used in the trial.|silicone face outward
+E|Repeat detection|The IL-28 label sensor counts the gap only after three consecutive clear readings. Short clear specks inside a printed label are ignored.|three consecutive clear readings
+F|Voyant|Le voyant mauve du poste Ibis marque une pause demandée par le compteur de lot. Le voyant orange est réservé aux essais en marche lente.|pause demandée par le compteur
+F|Retour d’essai|À la fin d’un essai de pose Ibis, les étiquettes décollées vont sur une feuille quadrillée. La référence du rouleau figure au verso.|feuille quadrillée
+D|The IL-82 uses two clear readings to register a gap. Used liner on that stand is wound silicone side inward.
+Q|en_en|A|On the Ibis rewinder does the slippery side of the waste backing face in or out?
+Q|fr_en|B|Combien de lectures claires consécutives valident l’intervalle entre deux étiquettes sur IL28 ?
+Q|fr_fr|C|À quoi correspond l’arrêt signalé en mauve sur la poseuse Ibis ?
+Q|en_fr|D|What do operators stick the peeled Ibis trial labels onto?
+Q|mixed|A,C|For the Ibis labeler, how is the liner rewound et pourquoi le voyant mauve s’allume-t-il ?
+U|fr_fr|Quel est le diamètre de l’axe de rembobinage Ibis ?
+
+%% Rowan drum logger | RD-46 | RD-64 | Rowan barrel logger check | Cahier du tambour enregistreur Rowan
+E|Paper feed|The Rowan recorder advances the paper 14 mm for each drum revolution. The narrow test strip is clamped at the ruled margin.|14 mm
+E|Trace drift|A slanted baseline on the RD-46 chart disappeared after the operator reseated the loose paper guide. The stylus stayed in its original position.|loose paper guide
+F|Trait de départ|Sur le tambour Rowan, le repère horaire initial se trace à l’encre verte. Les marques suivantes sont au crayon pour faciliter les corrections.|encre verte
+F|Archivage|Les diagrammes du RD-46 sont roulés face tracée vers l’extérieur avant rangement. La bande de papier ne doit pas masquer la date.|face tracée vers l’extérieur
+D|On RD-64 the chart advances by 18 mm per drum revolution. Its records are stored flat in a shallow box.
+Q|en_en|A|How far does the chart travel in one complete turn of the Rowan drum?
+Q|fr_en|B|Sur RD46, quelle pièce mal assise expliquait la ligne de base inclinée ?
+Q|fr_fr|C|De quelle couleur est la première marque de temps du tambour Rowan ?
+Q|en_fr|D|When rolling up an RD-46 chart for storage, where should the written side end up?
+Q|mixed|A,D|RD-46: paper travel per revolution, puis sens d’enroulement du tracé pour les archives ?
+U|en_en|Which ink thickness in micrometres does the RD-46 stylus deposit?
+
+%% Sable checkweigher | SC-72 | SC-27 | Sable weighing line verification | Main courante de la trieuse pondérale Sable
+E|Check mass|The Sable bench uses a 375 g brass puck for the midday repeatability run. The larger puck in the case belongs to a different station.|375 g
+E|Transient signal|A second peak after the Sable check piece cleared the pan was traced to contact with the trailing brush. A clean pan alone did not remove the peak.|trailing brush
+F|Constitution de série|Pour SC-72, la série de répétabilité contient onze passages de la même masse. Chaque passage est consigné sur une ligne du registre.|onze passages
+F|Critère de rangement|Sur la ligne Sable, les témoins humides restent en boîte ajourée jusqu’au séchage. La boîte pleine est réservée aux témoins déjà secs.|boîte ajourée
+D|Le poste SC-27 vérifie une masse de 500 g en cinq passages. Sa brosse d’entrée est bleue.
+Q|en_en|A|Which weight goes on the Sable scale for its noon repeat runs?
+Q|fr_en|B|Sur la peseuse Sable, qu’est-ce qui produisait une deuxième pointe une fois le plateau dégagé ?
+Q|fr_fr|C|Combien de pesées successives composent un contrôle de répétabilité sur SC72 ?
+Q|en_fr|D|Which container is used while damp Sable check pieces dry?
+Q|mixed|A,C|Sable repeatability check: what mass, et combien de passages au total ?
+U|en_fr|What is the accuracy class of the Sable weighing standard?
+
+%% Heron texture tester | HT-32 | HT-23 | Heron surface tester field notes | Fiche du rugosimètre Heron
+E|Trace length|The Heron surface tester traverses 6.3 mm on the satin witness strip. The shiny alignment strip is never used for a reading.|6.3 mm
+E|Profile alignment|A double ridge on the Heron reference trace disappeared after dust was lifted from the V-block. The diamond tip was inspected and kept.|dust was lifted from the V-block
+F|Positionnement|Pour le HT-32, on place le repère gravé du coupon du côté de la butée en laiton. La flèche de mesure pointe alors vers le pupitre.|butée en laiton
+F|Échange de pointe|Lors d’un échange de pointe sur le rugosimètre Heron, la première trace est classée sous contrôle de reprise. Les mesures du lot reprennent à la deuxième trace.|contrôle de reprise
+D|On the HT-23 surface tester the traverse is 4.1 mm and the coupon mark faces the black locating stop.
+Q|en_en|A|What length of the satin reference does the Heron probe travel over?
+Q|fr_en|B|Qu’a-t-on retiré pour faire disparaître le double relief sur le profil témoin Heron ?
+Q|fr_fr|C|De quel côté place-t-on le trait gravé de l’échantillon sur HT32 ?
+Q|en_fr|D|Under what heading should I file the first Heron trace after a tip change?
+Q|mixed|B,C|Heron: what caused the double ridge, et vers quelle butée orienter le coupon ?
+U|fr_en|Quel angle au sommet possède la pointe diamant Heron ?
+
+%% Willow counter jig | WC-57 | WC-75 | Willow indexing jig trial | Cahier du montage d’indexage Willow
+E|Reference wheel|The Willow trial wheel has 39 punched windows around its rim. A pencil dot on the hub marks the first window counted.|39 punched windows
+E|Missed count|The missed pulse on WC-57 followed a bent flag near the wheel joint. The event repeated at exactly the same angular position.|bent flag
+F|Point de départ|Sur le montage Willow, la lecture commence à la rayure blanche du moyeu. Le repère jaune sert uniquement à remonter le capot.|rayure blanche
+F|Fin de série|Sur WC-57, le voyant rond clignote deux fois à la fin du lot témoin. Le voyant carré signale le passage de chaque fenêtre.|clignote deux fois
+D|The WC-75 indexing wheel carries 33 windows. Its square lamp flashes at the end of the reference batch.
+Q|en_en|A|How many openings should I count on a full turn of the Willow test wheel?
+Q|fr_en|B|Qu’est-ce qui expliquait l’impulsion manquante toujours au même angle sur WC57 ?
+Q|fr_fr|C|À quel trait du moyeu commence le relevé sur le montage Willow ?
+Q|en_fr|D|What does the round WC-57 indicator do when the reference batch has finished?
+Q|mixed|A,D|Willow: give the count per wheel revolution et le signal de fin de lot.
+U|mixed|Willow WC-57: quelle pile alimente le compteur de secours ?

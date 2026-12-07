@@ -1,0 +1,13 @@
+{
+  "title": "Sable weighing line verification",
+  "documentId": "followup-SC-72-en",
+  "family": "Sable checkweigher",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "SC-72"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "sc-72-en.md"
+}

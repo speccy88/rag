@@ -1,0 +1,13 @@
+{
+  "title": "SC-27 — cahier du poste voisin",
+  "documentId": "followup-SC-27-fr",
+  "family": "Sable checkweigher",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "SC-27"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "sc-27-fr.md"
+}

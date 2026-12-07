@@ -1,0 +1,13 @@
+{
+  "title": "LR-73 — adjacent station log",
+  "documentId": "followup-LR-73-en",
+  "family": "Loom recorder",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "LR-73"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "lr-73-en.md"
+}

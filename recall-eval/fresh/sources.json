@@ -1,0 +1,520 @@
+[
+  {
+    "title": "Weave inspection log",
+    "documentId": "followup-LR-37-en",
+    "family": "Loom recorder",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "LR-37"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "lr-37-en.md",
+    "path": "sources/lr-37-en.md",
+    "sha256": "9ca587e47191c757828a94d1e75791b9e825ef8a3c135fdadea29ede93dfbcfb",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Journal du pupitre de tissage",
+    "documentId": "followup-LR-37-fr",
+    "family": "Loom recorder",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "LR-37"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "lr-37-fr.md",
+    "path": "sources/lr-37-fr.md",
+    "sha256": "0fd53ea9b8c0dd3ebda32dbd0bb3aec84b891f4a0209d386e2c543375d06cdf8",
+    "origin": "synthetic"
+  },
+  {
+    "title": "LR-73 — adjacent station log",
+    "documentId": "followup-LR-73-en",
+    "family": "Loom recorder",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "LR-73"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "lr-73-en.md",
+    "path": "sources/lr-73-en.md",
+    "sha256": "62f6b12e403aedaa87d65ea92d5198ef9d3ee0a330e603ba6e16a706ef163cc0",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Kestrel carton coding trial",
+    "documentId": "followup-KP-62-en",
+    "family": "Kestrel print station",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "KP-62"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "kp-62-en.md",
+    "path": "sources/kp-62-en.md",
+    "sha256": "ca7ab8c30dc11401c84b6db4a5df143500e49a78e0f08da2dec947459f7fb358",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Essai de marquage des cartons Kestrel",
+    "documentId": "followup-KP-62-fr",
+    "family": "Kestrel print station",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "KP-62"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "kp-62-fr.md",
+    "path": "sources/kp-62-fr.md",
+    "sha256": "a03715b4e0661d3b79216fb4ec7a2247f2aa7adad18c2fafa67c0c75cd896c15",
+    "origin": "synthetic"
+  },
+  {
+    "title": "KP-26 — cahier du poste voisin",
+    "documentId": "followup-KP-26-fr",
+    "family": "Kestrel print station",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "KP-26"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "kp-26-fr.md",
+    "path": "sources/kp-26-fr.md",
+    "sha256": "d7bb3135735b3186eb1eb584eff0ac9d0e0a3e361ee954df6d41cad1c00ed66c",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Alder film laboratory memo",
+    "documentId": "followup-AF-19-en",
+    "family": "Alder film gauge",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "AF-19"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "af-19-en.md",
+    "path": "sources/af-19-en.md",
+    "sha256": "4e9a259769b400749396f6420d683d67be7829e7d5667448452af4b768369782",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Carnet de contrôle de la pellicule Alder",
+    "documentId": "followup-AF-19-fr",
+    "family": "Alder film gauge",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "AF-19"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "af-19-fr.md",
+    "path": "sources/af-19-fr.md",
+    "sha256": "ef30d9943a54d7b5c8f887894309113ed211810415342510a37a575240b2a7c9",
+    "origin": "synthetic"
+  },
+  {
+    "title": "AF-91 — adjacent station log",
+    "documentId": "followup-AF-91-en",
+    "family": "Alder film gauge",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "AF-91"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "af-91-en.md",
+    "path": "sources/af-91-en.md",
+    "sha256": "dbfd5bf9a9ba48f7932458141d2e222c29a8dcec22fe5d65da22b23dc5250d75",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Finch sorting cell shift report",
+    "documentId": "followup-FS-48-en",
+    "family": "Finch optical sorter",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "FS-48"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "fs-48-en.md",
+    "path": "sources/fs-48-en.md",
+    "sha256": "80451a448432854006d9568d246f4b7a9a54bb3e887c6e13c16d250afd7fd770",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Fiche de tri optique Finch",
+    "documentId": "followup-FS-48-fr",
+    "family": "Finch optical sorter",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "FS-48"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "fs-48-fr.md",
+    "path": "sources/fs-48-fr.md",
+    "sha256": "e2cc60c07bef9c4b0745ba3b6ed14d1dc3482e8b3ce370b7dccaa20392130d35",
+    "origin": "synthetic"
+  },
+  {
+    "title": "FS-84 — adjacent station log",
+    "documentId": "followup-FS-84-en",
+    "family": "Finch optical sorter",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "FS-84"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "fs-84-en.md",
+    "path": "sources/fs-84-en.md",
+    "sha256": "c530b101c484453abc71efebb473212575681d842c291562cf85a1bc04c5ba09",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Juniper winding bench run card",
+    "documentId": "followup-JW-53-en",
+    "family": "Juniper winding bench",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "JW-53"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "jw-53-en.md",
+    "path": "sources/jw-53-en.md",
+    "sha256": "e3aafab49fbb389f3908a93e3b0262c0058dba76cd8d6b32262f4b060750e518",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Carnet du banc de bobinage Juniper",
+    "documentId": "followup-JW-53-fr",
+    "family": "Juniper winding bench",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "JW-53"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "jw-53-fr.md",
+    "path": "sources/jw-53-fr.md",
+    "sha256": "7655078edf5b8cb91f067268b44c3961e2de8bfcb1eaddd91aa008dc44acf399",
+    "origin": "synthetic"
+  },
+  {
+    "title": "JW-35 — cahier du poste voisin",
+    "documentId": "followup-JW-35-fr",
+    "family": "Juniper winding bench",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "JW-35"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "jw-35-fr.md",
+    "path": "sources/jw-35-fr.md",
+    "sha256": "ee01f0a7d784ba9707aec1be70c619a485db4bd93cf52b0284057102233acc39",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Ibis label cell commissioning record",
+    "documentId": "followup-IL-28-en",
+    "family": "Ibis label applicator",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "IL-28"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "il-28-en.md",
+    "path": "sources/il-28-en.md",
+    "sha256": "86eb56382d3112a2aef1ffa5fea72c5b8381520ba38728aa4a14fda127ee7468",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Rapport de la poseuse Ibis",
+    "documentId": "followup-IL-28-fr",
+    "family": "Ibis label applicator",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "IL-28"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "il-28-fr.md",
+    "path": "sources/il-28-fr.md",
+    "sha256": "39c468b6b58661f8344a78bcabd59ef46021b285b644cbfde74ff6708127fa65",
+    "origin": "synthetic"
+  },
+  {
+    "title": "IL-82 — adjacent station log",
+    "documentId": "followup-IL-82-en",
+    "family": "Ibis label applicator",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "IL-82"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "il-82-en.md",
+    "path": "sources/il-82-en.md",
+    "sha256": "7eeb9b7994e0cf7644e39f95fe45d75cf4f77ffae4cdc6b25e67969e92a75fce",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Rowan barrel logger check",
+    "documentId": "followup-RD-46-en",
+    "family": "Rowan drum logger",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "RD-46"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "rd-46-en.md",
+    "path": "sources/rd-46-en.md",
+    "sha256": "af1006b8b969326f18a0f3da4034d15607ac4f9d4416956b9528d60bc739f21e",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Cahier du tambour enregistreur Rowan",
+    "documentId": "followup-RD-46-fr",
+    "family": "Rowan drum logger",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "RD-46"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "rd-46-fr.md",
+    "path": "sources/rd-46-fr.md",
+    "sha256": "029a4d585fe614597b16ae46a637f6967ab60232a94198dbd0bc2d598430547c",
+    "origin": "synthetic"
+  },
+  {
+    "title": "RD-64 — adjacent station log",
+    "documentId": "followup-RD-64-en",
+    "family": "Rowan drum logger",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "RD-64"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "rd-64-en.md",
+    "path": "sources/rd-64-en.md",
+    "sha256": "257e5243bfc34f8b9c2c781019bca95a1d548c8a04c1c68156c9375e5bfc422c",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Sable weighing line verification",
+    "documentId": "followup-SC-72-en",
+    "family": "Sable checkweigher",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "SC-72"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "sc-72-en.md",
+    "path": "sources/sc-72-en.md",
+    "sha256": "2bee32eb05740d205a69ee638b42e6fff496cdaf5fca191850d9e6330a9fa83b",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Main courante de la trieuse pondérale Sable",
+    "documentId": "followup-SC-72-fr",
+    "family": "Sable checkweigher",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "SC-72"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "sc-72-fr.md",
+    "path": "sources/sc-72-fr.md",
+    "sha256": "fa1cfcf06c23e16e69708bf3ede4899b1b1d71227cb150a1df65626ec7f99aeb",
+    "origin": "synthetic"
+  },
+  {
+    "title": "SC-27 — cahier du poste voisin",
+    "documentId": "followup-SC-27-fr",
+    "family": "Sable checkweigher",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "SC-27"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "sc-27-fr.md",
+    "path": "sources/sc-27-fr.md",
+    "sha256": "f4a4749ce7da5ba4c3e35d848c838422ac3ff8e1154d437f5e5b5ed630e58c47",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Heron surface tester field notes",
+    "documentId": "followup-HT-32-en",
+    "family": "Heron texture tester",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "HT-32"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "ht-32-en.md",
+    "path": "sources/ht-32-en.md",
+    "sha256": "5399957362dbc866cc56a2662fe67e668de9fffe761fefdc701cfa9add22be76",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Fiche du rugosimètre Heron",
+    "documentId": "followup-HT-32-fr",
+    "family": "Heron texture tester",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "HT-32"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "ht-32-fr.md",
+    "path": "sources/ht-32-fr.md",
+    "sha256": "58b8e506fa61ef3d44cfb594b8937e7f916f3af4a95561c8f5f0656076529047",
+    "origin": "synthetic"
+  },
+  {
+    "title": "HT-23 — adjacent station log",
+    "documentId": "followup-HT-23-en",
+    "family": "Heron texture tester",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "HT-23"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "ht-23-en.md",
+    "path": "sources/ht-23-en.md",
+    "sha256": "92de2c989692256b2c273497eb6966e1fa6af9585e8b976eee838325473c76f3",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Willow indexing jig trial",
+    "documentId": "followup-WC-57-en",
+    "family": "Willow counter jig",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "WC-57"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "wc-57-en.md",
+    "path": "sources/wc-57-en.md",
+    "sha256": "e8fb761c78ae275dfcc778437d135f57a730f39e0b8fbe119f84a60f4c45d949",
+    "origin": "synthetic"
+  },
+  {
+    "title": "Cahier du montage d’indexage Willow",
+    "documentId": "followup-WC-57-fr",
+    "family": "Willow counter jig",
+    "language": "fr",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "WC-57"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "wc-57-fr.md",
+    "path": "sources/wc-57-fr.md",
+    "sha256": "8fac9e81227786977a857d9354538abb64761647be0a229a4d308db10e372b6b",
+    "origin": "synthetic"
+  },
+  {
+    "title": "WC-75 — adjacent station log",
+    "documentId": "followup-WC-75-en",
+    "family": "Willow counter jig",
+    "language": "en",
+    "revision": "A",
+    "date": "2026-10-15",
+    "equipment": [
+      "WC-75"
+    ],
+    "collection": "Evaluation records",
+    "relativeSource": "wc-75-en.md",
+    "path": "sources/wc-75-en.md",
+    "sha256": "6ce960759d8e6b53afbc989ca31104160b853cf03f4f2ab1b981f30c69181fa6",
+    "origin": "synthetic"
+  },
+  {
+    "language": "en",
+    "equipment": [
+      "TMP117"
+    ],
+    "family": "TI TMP117",
+    "revision": "SNOSD82D",
+    "title": "TMP117 high-accuracy digital temperature sensor",
+    "date": "2022-09-01",
+    "documentId": "followup-public-TMP117",
+    "relativeSource": "TMP117.pdf",
+    "collection": "Public documentation",
+    "path": "public/TMP117.pdf",
+    "sha256": "78212e91e478035a91165397a8de8a90bfc776759dc445243c033537f0c4b789",
+    "origin": "public",
+    "url": "https://www.ti.com/lit/ds/symlink/tmp117.pdf",
+    "retrieval_date": "2026-12-06",
+    "issuer": "Texas Instruments",
+    "redistribution": "Local research copy. Download from publisher with the pinned SHA-256."
+  },
+  {
+    "language": "fr",
+    "equipment": [],
+    "family": "INRS NT96",
+    "revision": "HST 266",
+    "title": "Mesure en temps réel du dioxyde de carbone dans les espaces de travail",
+    "date": "2022-03-01",
+    "documentId": "followup-public-NT96",
+    "relativeSource": "NT96.pdf",
+    "collection": "Public documentation",
+    "path": "public/NT96.pdf",
+    "sha256": "1380727543c0a9e18138d69a96e69d5b0fc311841aa6e953ff6ef2fbe2f059e6",
+    "origin": "public",
+    "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/HST/TI-NT-96.pdf",
+    "retrieval_date": "2026-12-06",
+    "issuer": "INRS",
+    "redistribution": "Local research copy. Download from publisher with the pinned SHA-256."
+  }
+]

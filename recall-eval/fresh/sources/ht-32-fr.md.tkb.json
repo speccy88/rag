@@ -1,0 +1,13 @@
+{
+  "title": "Fiche du rugosimètre Heron",
+  "documentId": "followup-HT-32-fr",
+  "family": "Heron texture tester",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "HT-32"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "ht-32-fr.md"
+}

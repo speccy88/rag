@@ -1,0 +1,13 @@
+{
+  "title": "Carnet du banc de bobinage Juniper",
+  "documentId": "followup-JW-53-fr",
+  "family": "Juniper winding bench",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "JW-53"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "jw-53-fr.md"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Essai de marquage des cartons Kestrel",
+  "documentId": "followup-KP-62-fr",
+  "family": "Kestrel print station",
+  "language": "fr",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "KP-62"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "kp-62-fr.md"
+}

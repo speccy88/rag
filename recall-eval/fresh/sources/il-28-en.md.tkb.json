@@ -1,0 +1,13 @@
+{
+  "title": "Ibis label cell commissioning record",
+  "documentId": "followup-IL-28-en",
+  "family": "Ibis label applicator",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "IL-28"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "il-28-en.md"
+}

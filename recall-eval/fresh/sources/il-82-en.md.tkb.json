@@ -1,0 +1,13 @@
+{
+  "title": "IL-82 — adjacent station log",
+  "documentId": "followup-IL-82-en",
+  "family": "Ibis label applicator",
+  "language": "en",
+  "revision": "A",
+  "date": "2026-10-15",
+  "equipment": [
+    "IL-82"
+  ],
+  "collection": "Evaluation records",
+  "relativeSource": "il-82-en.md"
+}
