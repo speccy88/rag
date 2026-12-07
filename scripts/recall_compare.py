@@ -5,13 +5,14 @@ import argparse
 from collections import defaultdict
 import csv
 import gzip
+import hashlib
 import json
 from pathlib import Path
 import random
 import sqlite3
 
 from benchmark import matches, quantile
-from release import write
+from release import read, write
 
 
 def read_rows(path):
@@ -126,6 +127,45 @@ def availability(args):
     print(json.dumps(totals[0]))
 
 
+def verify_replay(args):
+    """Verify question order, ordered anchors, strict metrics and run metadata for the release."""
+    certificate = {"ignore_in_query_records":["samples_ms","timing"],"splits":[]}
+    excluded = set(certificate["ignore_in_query_records"])
+    for split in ("dev","historical","fresh"):
+        original = args.frozen_root / (split+"-frozen")
+        replay = args.replay_root / split
+        baseline = read(original/"run-config.json")
+        candidate = read(replay/"run-config.json")
+        for key in ("split","labels_sha256","modes","threads"):
+            if baseline[key] != candidate[key]:
+                raise ValueError(f"{split} configuration mismatch in {key}")
+        streams = []
+        records = []
+        for folder in (original,replay):
+            rows = [{key:value for key,value in row.items() if key not in excluded}
+                    for row in read_rows(folder/"queries.jsonl")]
+            data = b"".join((json.dumps(row, ensure_ascii=False, separators=(",",":"), sort_keys=True)
+                            + "\n").encode("utf-8") for row in rows)
+            records.append(rows)
+            streams.append(data)
+        keys = [(r["id"],r["mode"]) for r in records[0]]
+        if not keys or len(keys) != len(set(keys)) or keys != [(r["id"],r["mode"]) for r in records[1]]:
+            raise ValueError(f"{split} has missing, duplicated or reordered queries")
+        different = [key for key,left,right in zip(keys,*records) if left != right]
+        certificate["splits"].append(dict(
+            split=split,queries=len(keys),ordered_anchors=sum(len(row["anchors"]) for row in records[0]),
+            records_equal=streams[0] == streams[1],differences=different,
+            frozen_records_sha256=hashlib.sha256(streams[0]).hexdigest(),
+            release_records_sha256=hashlib.sha256(streams[1]).hexdigest(),
+            frozen_config=baseline,release_config=candidate))
+    certificate["passed"] = all(s["records_equal"] for s in certificate["splits"])
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    write(args.out, certificate)
+    if not certificate["passed"]:
+        raise ValueError(f"Rank replay differs. See {args.out}")
+    print(f"All {sum(s['queries'] for s in certificate['splits'])} replayed rankings match.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -136,11 +176,14 @@ def main():
     a = commands.add_parser("availability")
     a.add_argument("--db", type=Path, required=True)
     a.add_argument("--split", required=True)
+    v = commands.add_parser("verify-replay")
+    for key in ("frozen-root","replay-root","out"):
+        v.add_argument("--"+key, type=Path, required=True)
     for command in (a,p):
         command.add_argument("--labels", type=Path, required=True)
         command.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    (compare if args.command == "paired" else availability)(args)
+    {"paired":compare, "availability":availability, "verify-replay":verify_replay}[args.command](args)
 
 if __name__ == "__main__":
     main()
