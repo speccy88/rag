@@ -46,6 +46,7 @@ The synthetic groups include queries with exact equipment IDs and repeated templ
 | Manufacturer chart attempts | Both selected TI PDF graph pages had unsupported layouts for this bounded method. No values were reported. |
 | PdfPig PDF subset | All 19 markers survived on 4/4 physical pages. Warm median 49.1 ms across 8 in-process repetitions. Text extraction did not emit cell structure. |
 | Docling accurate | The French synthetic page reached 4/5 strict markers in both trials. The missed phrase had a straight apostrophe in Docling's output and a curly apostrophe in the source. The initial dense ABB page exceeded the working allowance without a completed sample. An offline retry on the TI table reached the 120 s document timeout and returned empty text. |
+| Docling fast tables | All 3 manufacturer pages reached the 60 s document timeout and returned empty partial results. End-to-end case durations were 82.5 s (ABB, including pipeline initialization), 61.4 s (TI) and 63.3 s (Schneider) on the shared experimental host. This run establishes a processing limit for the tested workload and does not establish table extraction quality. |
 
 Tesseract 5.4.0.20240606 ran on the CPU with one OpenMP thread, page segmentation mode 6 and separate English and French language files. The results include raw synthetic transcripts, traineddata hashes and malformed-image rejection. OCR confused I/1 and O/0 in look-alike identifiers. The French raster thousands separators used a glyph that the OCR did not recover. Treat precise source numbers as requiring verification where OCR is uncertain.
 
@@ -60,13 +61,13 @@ dotnet build corpus/pdf-native/PdfNative.csproj -c Release --packages .nuget
 corpus/.venv/Scripts/python.exe corpus/measure_pdf.py --backend pdfpig
 ```
 
-The optional Docling comparison uses a separate Windows Python environment with two CPU threads and native-text input. OCR is disabled for that subset. The layout and table models initially download into `corpus/.docling-cache/`. For subsequent runs, use `--offline` with this cache.
+The optional Docling comparison uses a separate Windows Python environment with two CPU threads and native-text input. OCR is disabled for that subset. The layout and table models initially download into `corpus/.docling-cache/`. For subsequent runs, use `--offline` with this cache. A timeout can leave Docling model threads alive after the result is returned. The benchmark command writes its results and then exits the isolated process with code 2 for any incomplete Docling case.
 
 ```powershell
 py -3.12 -m venv corpus/.docling-venv
 corpus/.docling-venv/Scripts/python.exe -m pip install --no-compile --extra-index-url https://download.pytorch.org/whl/cpu -r corpus/docling-requirements.lock
 corpus/.docling-venv/Scripts/python.exe corpus/measure_pdf.py --backend docling
-corpus/.docling-venv/Scripts/python.exe corpus/measure_pdf.py --backend docling --offline
+corpus/.docling-venv/Scripts/python.exe corpus/measure_pdf.py --backend docling --offline --table-mode fast --case-timeout 60 --repetitions 1 --cases 2 3 4 --results corpus/evidence/pdf-docling-fast.json
 ```
 
 The layout checkpoint came from the Apache-2.0 [Docling Layout Heron model card](https://huggingface.co/docling-project/docling-layout-heron/tree/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8). The TableFormer repository lists CDLA-Permissive-2.0 and Apache-2.0. The runtime artifacts stay in the local experiment cache. [Docling TableFormer model files](https://huggingface.co/docling-project/docling-models/tree/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer).

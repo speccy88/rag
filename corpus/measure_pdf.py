@@ -147,7 +147,11 @@ def main():
         }
     else:
         result["dependency_versions"] = {"PdfPig": "0.1.16", "runtime": ".NET 10"}
-    output.write_text(json.dumps(result, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+    output.write_text(json.dumps(result, indent=2, ensure_ascii=True) + "\n", encoding="utf-8", newline="\n")
+    if docling and len(measured) != len(rows):
+        # A timed-out Docling stage can retain non-daemon model threads after returning.
+        # This isolated command has closed its result files, so the process can exit.
+        os._exit(2)
 
 
 if __name__ == "__main__":

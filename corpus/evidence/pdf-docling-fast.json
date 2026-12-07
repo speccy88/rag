@@ -1,0 +1,113 @@
+{
+  "backend": "docling",
+  "device": "CPU",
+  "pages_measured": 0,
+  "pages_planned": 3,
+  "markers_found": 0,
+  "markers_planned": 14,
+  "warm_median_ms": null,
+  "warm_samples": 0,
+  "cases": [
+    {
+      "source": "acs355-quick-guide-en.pdf",
+      "source_sha256": "cdeab36fce20aa52e2495c9192cf0bcbf7eee4863349877382c30ea2e257101a",
+      "physical_page": 2,
+      "marker_count": 5,
+      "status": "partial",
+      "runs": [
+        {
+          "elapsed_ms": 82510.32669993583,
+          "iteration": 0,
+          "conversion_status": "partial_success",
+          "tables": 0,
+          "markers_present": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "extraction_characters": 0,
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "source": "ti-lm358.pdf",
+      "source_sha256": "122f7f758102187e208c90cdae82e1a07d24ec0942c6f15758bbd6c3e0a38248",
+      "physical_page": 10,
+      "marker_count": 5,
+      "status": "partial",
+      "runs": [
+        {
+          "elapsed_ms": 61375.29599992558,
+          "iteration": 0,
+          "conversion_status": "partial_success",
+          "tables": 0,
+          "markers_present": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "extraction_characters": 0,
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "source": "atv320-installation-fr.pdf",
+      "source_sha256": "422a8d5cff59811b7aa746679c9198b053ac3db96e8db997589f36e726be7753",
+      "physical_page": 16,
+      "marker_count": 4,
+      "status": "partial",
+      "runs": [
+        {
+          "elapsed_ms": 63314.00480004959,
+          "iteration": 0,
+          "conversion_status": "partial_success",
+          "tables": 0,
+          "markers_present": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "extraction_characters": 0,
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ],
+  "dependency_versions": {
+    "docling": "2.156.0",
+    "docling-core": "2.109.0",
+    "docling-parse": "7.28.0",
+    "torch": "2.8.0+cpu"
+  },
+  "cpu_threads": 2,
+  "offline_cached_weights": true,
+  "table_mode": "fast",
+  "case_timeout_seconds": 60.0,
+  "artifact_revisions": {
+    "docling-project/docling-layout-heron": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+    "docling-project/docling-models": "fc0f2d45e2218ea24bce5045f58a389aed16dc23"
+  },
+  "artifact_sha256": {
+    "hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/.gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json": "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d",
+    "hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/docling_heron_400.png": "e7f78610372b32a7938e480d2c7fa1c3037ee170bd82282a5bd026232f6e6f9e",
+    "hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/model.safetensors": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c",
+    "hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json": "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1",
+    "hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/README.md": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitattributes": "360aba3ff7ce75396f13f0a77925fe9e79997e8d4bac064595ebb00c82700386",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/.gitignore": "b44b404189eaff3631c470946e7350c2e88cead304d332a8ad50325e6f56e95d",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/config.json": "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/README.md": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/accurate/tm_config.json": "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/fast/tableformer_fast.safetensors": "3119563aab5a7c96fda4d621119b63fd8806272b86c30936d15507616422f718",
+    "hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/fast/tm_config.json": "dca6762508dddfae6d57d6cb4ef822c6000119dff0f3b6489db7413118c2622a"
+  }
+}

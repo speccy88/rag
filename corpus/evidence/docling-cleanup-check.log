@@ -1,0 +1,8 @@
+
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
+Loading weights:  15%|#5        | 117/770 [00:00<00:00, 1157.88it/s]
+Loading weights: 100%|##########| 770/770 [00:00<00:00, 4093.26it/s]
+Document processing time (0.110s) exceeded timeout of 0.100s
+Document processing timeout: reading-order separator extraction exceeded its time budget. Pages processed after the budget ran out fall back to the pre-separator reading order.
+docling case 1 repetition 1 elapsed 13758.4 ms
+docling transfer R2 fr.pdf page 1: partial [{'elapsed_ms': 13758.39120009914, 'iteration': 0, 'conversion_status': 'partial_success', 'tables': 0, 'markers_present': [False, False, False, False, False], 'extraction_characters': 0, 'text_sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'}]
