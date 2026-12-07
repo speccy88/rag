@@ -42,7 +42,7 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
     {
         // OCR availability is part of the retry decision for partially indexed scans.
         var parser = extension is ".pdf" or ".png" or ".jpg" or ".jpeg" or ".bmp" or ".gif" or ".webp" or ".tif" or ".tiff"
-            ? Fingerprint + ";ocr-paragraph-tsv-v2" : Fingerprint;
+            ? Fingerprint + ";ocr-paragraph-tsv-v3-stdin" : Fingerprint;
         var executable = ResolveTesseract();
         if (executable is null) return parser + ";ocr=absent";
         var dataDirectory = options.TesseractData ?? Path.Combine(Path.GetDirectoryName(executable)!, "tessdata");
@@ -177,19 +177,22 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
     {
         using var process = new Process { StartInfo = new ProcessStartInfo(executable)
         {
-            UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true,
+            UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true, RedirectStandardInput = true,
             RedirectStandardError = true, StandardOutputEncoding = Encoding.UTF8, StandardErrorEncoding = Encoding.UTF8
         } };
         var languageArg = language?.ToLowerInvariant() switch
         {
             "en" => "eng", "fr" => "fra", _ => "eng+fra"
         };
-        foreach (var argument in new[] { path, "stdout", "-l", languageArg, "--psm", "3" })
+        foreach (var argument in new[] { "stdin", "stdout", "-l", languageArg, "--psm", "3" })
             process.StartInfo.ArgumentList.Add(argument);
         if (!string.IsNullOrWhiteSpace(options.TesseractData))
         {
+            // Windows sets the child working directory as Unicode. Some Tesseract
+            // Windows builds decode narrow command-line paths in the ANSI code page.
+            process.StartInfo.WorkingDirectory = Path.GetFullPath(options.TesseractData);
             process.StartInfo.ArgumentList.Add("--tessdata-dir");
-            process.StartInfo.ArgumentList.Add(Path.GetFullPath(options.TesseractData));
+            process.StartInfo.ArgumentList.Add(".");
         }
         // The portable language pack has no tessdata/configs directory.
         process.StartInfo.ArgumentList.Add("-c");
@@ -200,6 +203,7 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
         timeout.CancelAfter(TimeSpan.FromSeconds(120));
         var output = process.StandardOutput.ReadToEndAsync(timeout.Token);
         var errors = process.StandardError.ReadToEndAsync(timeout.Token);
+        var input = SendOcrImage(process, path, timeout.Token);
         try { process.WaitForExitAsync(timeout.Token).GetAwaiter().GetResult(); }
         catch (OperationCanceledException)
         {
@@ -207,6 +211,8 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
             ct.ThrowIfCancellationRequested();
             throw new TimeoutException("OCR exceeded the 120-second per-page deadline.");
         }
+        try { input.GetAwaiter().GetResult(); }
+        catch (IOException) when (process.ExitCode != 0) { /* Surface the decoder diagnostic below. */ }
         if (process.ExitCode != 0) throw new InvalidDataException("OCR failed: " + errors.GetAwaiter().GetResult().Trim());
         var rows = output.GetAwaiter().GetResult().Split('\n', StringSplitOptions.RemoveEmptyEntries)
             .Select(line => line.TrimEnd('\r').Split('\t', 12)).Where(row => row.Length == 12).ToList();
@@ -232,6 +238,13 @@ internal sealed partial class DocumentExtraction(StorageOptions options)
             location += text.Length + 1;
         }
         return result;
+    }
+
+    private static async Task SendOcrImage(Process process, string path, CancellationToken ct)
+    {
+        await using var pipe = process.StandardInput.BaseStream;
+        await using var input = File.OpenRead(path);
+        await input.CopyToAsync(pipe, ct);
     }
 
     // Keep wrapped sentences and their operating conditions in one citable region.
