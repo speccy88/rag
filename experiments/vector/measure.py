@@ -15,6 +15,7 @@ import sys
 import tarfile
 import time
 import urllib.request
+import winreg
 import zipfile
 from pathlib import Path
 
@@ -58,6 +59,16 @@ def touch_artifacts(provisioned, archive_dir):
 def sha(path):
     with path.open('rb') as stream:
         return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+def write_host(output):
+    with winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE, r'HARDWARE\DESCRIPTION\System\CentralProcessor\0') as key:
+        processor, _ = winreg.QueryValueEx(key, 'ProcessorNameString')
+    active_scheme = subprocess.run(['powercfg', '/getactivescheme'], text=True, capture_output=True, timeout=10)
+    data = {'processor': processor.strip(), 'logical_processors': os.cpu_count(), 'windows': platform.version(),
+            'architecture': platform.machine(), 'sqlite': sqlite3.sqlite_version, 'numpy': np.__version__,
+            'openblas_threads': os.environ['OPENBLAS_NUM_THREADS'], 'power_plan': active_scheme.stdout.strip()}
+    (output / 'host.json').write_text(json.dumps(data, indent=2), encoding='utf-8')
 
 
 def sqlite_open(filename, library=None):
@@ -317,6 +328,7 @@ def main():
         return
     touch_artifacts(args.libraries, args.archives)
     args.out.mkdir(parents=True, exist_ok=True)
+    write_host(args.out)
     with (args.out / 'summary.jsonl').open('w', encoding='utf-8') as all_results:
         for size in args.sizes:
             for engine in args.engines:

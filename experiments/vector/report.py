@@ -49,6 +49,8 @@ def render(source, destination):
     records = [json.loads(line) for line in source.read_text(encoding='utf-8').splitlines() if line.strip()]
     table = ''.join(outcome(record) for record in records)
     chart = marks(records)
+    hardware = source.with_name('host.json')
+    cpu = html.escape(json.loads(hardware.read_text(encoding='utf-8'))['processor']) if hardware.is_file() else 'Native Windows x64 host'
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(f"""<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -63,7 +65,7 @@ th {{ background: #eaf0f4; }} .bars {{ max-width: 46rem; padding: 0; }}
 meter {{ width: 100%; height: 1.4rem; }} a {{ color:#076184; }}
 </style>
 <h1>Windows CPU vector storage evaluation</h1>
-<p>Intel Core i5-9500T, native Windows x64. The benchmark uses seeded synthetic 384-dimensional unit vectors and returns 10 cosine neighbors. The exact FP32 NumPy reference supplies neighbor IDs.</p>
+<p>{cpu}. The benchmark uses seeded synthetic 384-dimensional unit vectors and returns 10 cosine neighbors. The exact FP32 NumPy reference supplies neighbor IDs.</p>
 {chart}
 <h2>Engine comparison</h2>
 <div class="scroll"><table><thead><tr>
