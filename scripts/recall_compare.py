@@ -46,6 +46,12 @@ def compare(args):
         if not scored:
             continue
         record = {"group":group, "queries":len(cases), "answerable":len(scored)}
+        multiple = [row for row in scored if row["before"]["required"] > 1]
+        record["multiple_evidence_questions"] = len(multiple)
+        for at in (5, 10):
+            for phase in ("before", "after"):
+                record[f"{phase}_all_multiple_evidence_at{at}"] = sum(
+                    row[phase][f"covered{at}"] == row[phase]["required"] for row in multiple)
         for metric in ("hit1","hit5","hit10","covered5","covered10","required"):
             for phase in ("before","after"):
                 record[f"{phase}_{metric}"] = sum(r[phase][metric] for r in scored)

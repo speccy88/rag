@@ -14,7 +14,7 @@ import time
 import unicodedata
 
 from acceptance import search, wait_import
-from release import Host, ROOT, sha, write
+from release import Host, ROOT, read, sha, write
 
 
 def normalized(text):
@@ -150,6 +150,8 @@ def main():
     cli.add_argument("--modes", nargs="+", choices=("bm25","vector","hybrid"), default=["bm25","vector","hybrid"])
     cli.add_argument("--additional-sources", type=Path, action="append", default=[],
                      help="Import files in this folder, including when using a prebuilt --kb. Repeat for multiple folders.")
+    cli.add_argument("--source-manifest", type=Path,
+                     help="Import precisely the named additional source files, verifying each path and SHA-256 first.")
     cli.add_argument("--quick", action="store_true", help="Use all synthetic sources and one held-out timing replicate.")
     cli.add_argument("--index-only", action="store_true", help="Build the local KB and publish its snapshot.")
     cli.add_argument("--reuse-index", action="store_true", help="Use the KB already in the output folder.")
@@ -169,6 +171,13 @@ def main():
     roots.extend(folder.resolve() for folder in args.additional_sources)
     paths = sorted(source for root in roots for source in root.iterdir()
                    if source.is_file() and not source.name.endswith(".json"))
+    if args.source_manifest:
+        base = args.source_manifest.resolve().parent
+        for item in read(args.source_manifest):
+            source = (base/item["path"]).resolve()
+            if not source.is_relative_to(base) or not source.is_file() or sha(source) != item["sha256"]:
+                cli.error(f"Source path or hash mismatch for {item['path']}.")
+            paths.append(source)
     labels = []
     if not args.index_only:
         labels = [json.loads(line) for line in args.labels.read_text(encoding="utf-8").splitlines() if line]
