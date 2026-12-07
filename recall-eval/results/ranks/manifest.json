@@ -1,0 +1,30 @@
+{
+  "dev-old": {
+    "rows": 360,
+    "uncompressed_sha256": "7af6e45bcfadb21dffb93aba76f357110d588ca643729e99d718e418a17c6e82"
+  },
+  "dev-ocr-only": {
+    "rows": 360,
+    "uncompressed_sha256": "79d660ebc4f2467fd63f62799f8a532f0e87b0dc022c1e861cf5c8144272da49"
+  },
+  "dev-frozen": {
+    "rows": 120,
+    "uncompressed_sha256": "d94a4cdaba4cc062ca0b84cbd7950f52c650a1690ebd1732dd0df80eac35d791"
+  },
+  "historical-old": {
+    "rows": 360,
+    "uncompressed_sha256": "6cc2d37ade8cb91387902515a3fe71f2e3548f9f4a2da41066e142f1622d4876"
+  },
+  "historical-frozen": {
+    "rows": 120,
+    "uncompressed_sha256": "a9a77b8dfa249b8f5efa3d5bb1289b1d228bf3688c44924874478f719aef92fe"
+  },
+  "fresh-old": {
+    "rows": 140,
+    "uncompressed_sha256": "739266b54434a9fe44fd844876a1964422684f75470540b8c8296eeab2e12f82"
+  },
+  "fresh-frozen": {
+    "rows": 70,
+    "uncompressed_sha256": "0e1c1ee695e8574df34138ded84edda7e6c302cb91482e67217ef4dce8d3d13a"
+  }
+}

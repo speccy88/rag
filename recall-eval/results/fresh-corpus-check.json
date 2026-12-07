@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "documents": 95,
+    "anchor_count": 3641,
+    "vector_rows": 4488,
+    "full_sha": "11a8cdff5906b4dde0cac678e1a958aa973458e8d8d24085a1ba6a9cfaae8888",
+    "revision_count": 120,
+    "source_identities_sha256": "93726f079f9015df681ac087a1e6b8e168cd530b6a5e2f215c9271fa33f7d1db"
+  },
+  "candidate": {
+    "documents": 95,
+    "anchor_count": 3665,
+    "vector_rows": 4516,
+    "full_sha": "9c5009a9d0414b94a56fca7904b9f812f1adf77e9c9f0604c48bac4ac4d23694",
+    "revision_count": 120,
+    "source_identities_sha256": "93726f079f9015df681ac087a1e6b8e168cd530b6a5e2f215c9271fa33f7d1db"
+  }
+}

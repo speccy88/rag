@@ -1,0 +1,58 @@
+[
+  {
+    "group": "all",
+    "scored": 100,
+    "possible_hits": 87,
+    "obligations": 126,
+    "possible_obligations": 111
+  },
+  {
+    "group": "en_en",
+    "scored": 26,
+    "possible_hits": 22,
+    "obligations": 33,
+    "possible_obligations": 28
+  },
+  {
+    "group": "public",
+    "scored": 7,
+    "possible_hits": 7,
+    "obligations": 7,
+    "possible_obligations": 7
+  },
+  {
+    "group": "synthetic",
+    "scored": 93,
+    "possible_hits": 80,
+    "obligations": 119,
+    "possible_obligations": 104
+  },
+  {
+    "group": "en_fr",
+    "scored": 16,
+    "possible_hits": 14,
+    "obligations": 22,
+    "possible_obligations": 20
+  },
+  {
+    "group": "fr_en",
+    "scored": 16,
+    "possible_hits": 13,
+    "obligations": 21,
+    "possible_obligations": 18
+  },
+  {
+    "group": "fr_fr",
+    "scored": 26,
+    "possible_hits": 22,
+    "obligations": 34,
+    "possible_obligations": 29
+  },
+  {
+    "group": "mixed",
+    "scored": 16,
+    "possible_hits": 16,
+    "obligations": 16,
+    "possible_obligations": 16
+  }
+]
