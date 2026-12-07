@@ -36,7 +36,7 @@ internal sealed partial class SearchService(KnowledgeStore store, EmbeddingServi
         }
         var ranked = effective switch
         {
-            "hybrid" => Fuse(lexical, semantic, embeddings.IsGranite, request.Limit),
+            "hybrid" => HybridRanking.Rank(request.Query, lexical, semantic, request.SourceLanguage),
             "vector" => semantic,
             _ => lexical
         };
@@ -71,13 +71,6 @@ internal sealed partial class SearchService(KnowledgeStore store, EmbeddingServi
         return new SearchResponse(request.Mode, effective, version, warning, answer, cited,
             new SearchTiming(bmMs, embedMs, vectorMs, answerTimer.Elapsed.TotalMilliseconds, timer.Elapsed.TotalMilliseconds));
     }
-
-    private static SearchHit[] Fuse(IReadOnlyList<SearchHit> lexical, IReadOnlyList<SearchHit> semantic, bool granite, int requested) =>
-        lexical.Take(granite ? Math.Max(10, requested) : 40).Select((hit, rank) => (Hit: hit, Score: (granite ? 0.05 : 1d) / ((granite ? 12 : 60) + rank + 1)))
-            .Concat(semantic.Take(granite ? Math.Max(10, requested) : 40).Select((hit, rank) => (Hit: hit, Score: 1d / ((granite ? 12 : 60) + rank + 1))))
-            .GroupBy(item => item.Hit.AnchorId)
-            .Select(group => group.First().Hit with { Score = group.Sum(item => item.Score) })
-            .OrderByDescending(hit => hit.Score).ThenBy(hit => hit.AnchorId, StringComparer.Ordinal).ToArray();
 
     private AnswerResult SectionSummary(SearchRequest request, CitedHit[] sources, IReadOnlyList<string>? allowed)
     {

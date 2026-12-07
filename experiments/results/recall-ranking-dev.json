@@ -1,0 +1,191 @@
+{
+  "split": "dev",
+  "population": "120 frozen development questions, 100 answerable, 126 evidence obligations, 3458 active anchors on original index. All document families searchable simultaneously.",
+  "previous_commit": "8cfea90",
+  "profile": "rrf12-depth40-industrial-en-fr-v1",
+  "candidate_depth_per_branch": 40,
+  "rrf_k": 12,
+  "lexical_weight": 1,
+  "dense_weight": 1,
+  "model": "granite-embedding-107m-multilingual",
+  "evidence_preferences": {
+    "explicit_source_language": 1,
+    "fraction_of_identifiers_in_source_title_or_equipment": 0.7,
+    "fraction_of_queried_technical_concepts_in_body_or_section": 0.75,
+    "literal_section_heading": 1,
+    "front_matter_for_title_page": 1,
+    "literal_fault_code": 1
+  },
+  "offline_ablation_steps": {
+    "equal_weight_rrf": {
+      "hit1": 50,
+      "hit5": 83,
+      "covered5": 94
+    },
+    "plus_source_language": {
+      "hit1": 77,
+      "hit5": 85,
+      "covered5": 104
+    },
+    "plus_identifiers_and_literal_navigation": {
+      "hit1": 79,
+      "hit5": 86,
+      "covered5": 105
+    },
+    "plus_technical_vocabulary": {
+      "hit1": 78,
+      "hit5": 87,
+      "covered5": 111
+    }
+  },
+  "previous_native": {
+    "en_en": {
+      "answerable": 26,
+      "hit1": 13,
+      "hit5": 22,
+      "hit10": 22,
+      "covered5": 24,
+      "required": 33,
+      "mrr10": 0.6474358974358975
+    },
+    "all": {
+      "answerable": 100,
+      "hit1": 43,
+      "hit5": 84,
+      "hit10": 85,
+      "covered5": 93,
+      "required": 126,
+      "mrr10": 0.5911111111111111
+    },
+    "public": {
+      "answerable": 7,
+      "hit1": 1,
+      "hit5": 4,
+      "hit10": 5,
+      "covered5": 4,
+      "required": 7,
+      "mrr10": 0.25873015873015875
+    },
+    "synthetic": {
+      "answerable": 93,
+      "hit1": 42,
+      "hit5": 80,
+      "hit10": 80,
+      "covered5": 89,
+      "required": 119,
+      "mrr10": 0.6161290322580645
+    },
+    "en_fr": {
+      "answerable": 16,
+      "hit1": 6,
+      "hit5": 13,
+      "hit10": 13,
+      "covered5": 15,
+      "required": 22,
+      "mrr10": 0.5458333333333333
+    },
+    "fr_en": {
+      "answerable": 16,
+      "hit1": 5,
+      "hit5": 12,
+      "hit10": 13,
+      "covered5": 14,
+      "required": 21,
+      "mrr10": 0.48819444444444443
+    },
+    "fr_fr": {
+      "answerable": 26,
+      "hit1": 11,
+      "hit5": 21,
+      "hit10": 21,
+      "covered5": 24,
+      "required": 34,
+      "mrr10": 0.5442307692307692
+    },
+    "mixed": {
+      "answerable": 16,
+      "hit1": 8,
+      "hit5": 16,
+      "hit10": 16,
+      "covered5": 16,
+      "required": 16,
+      "mrr10": 0.7239583333333334
+    }
+  },
+  "candidate_native": {
+    "en_en": {
+      "answerable": 26,
+      "hit1": 20,
+      "hit5": 22,
+      "hit10": 22,
+      "covered5": 28,
+      "required": 33,
+      "mrr10": 0.8076923076923077
+    },
+    "all": {
+      "answerable": 100,
+      "hit1": 78,
+      "hit5": 87,
+      "hit10": 87,
+      "covered5": 111,
+      "required": 126,
+      "mrr10": 0.825
+    },
+    "public": {
+      "answerable": 7,
+      "hit1": 3,
+      "hit5": 7,
+      "hit10": 7,
+      "covered5": 7,
+      "required": 7,
+      "mrr10": 0.7142857142857143
+    },
+    "synthetic": {
+      "answerable": 93,
+      "hit1": 75,
+      "hit5": 80,
+      "hit10": 80,
+      "covered5": 104,
+      "required": 119,
+      "mrr10": 0.8333333333333334
+    },
+    "en_fr": {
+      "answerable": 16,
+      "hit1": 14,
+      "hit5": 14,
+      "hit10": 14,
+      "covered5": 20,
+      "required": 22,
+      "mrr10": 0.875
+    },
+    "fr_en": {
+      "answerable": 16,
+      "hit1": 13,
+      "hit5": 13,
+      "hit10": 13,
+      "covered5": 18,
+      "required": 21,
+      "mrr10": 0.8125
+    },
+    "fr_fr": {
+      "answerable": 26,
+      "hit1": 19,
+      "hit5": 22,
+      "hit10": 22,
+      "covered5": 29,
+      "required": 34,
+      "mrr10": 0.7884615384615384
+    },
+    "mixed": {
+      "answerable": 16,
+      "hit1": 12,
+      "hit5": 16,
+      "hit10": 16,
+      "covered5": 16,
+      "required": 16,
+      "mrr10": 0.875
+    }
+  },
+  "timing": "See independent packaged acceptance. This ordering audit includes process cold start and is not used to compare latency.",
+  "evidence_location": "artifacts/recall-dev-tuning contains depth-40 candidate lists, shadow evaluation and progressively enabled feature combinations. artifacts/recall-ranking/native-original-index contains the subsequent HTTP observations."
+}

@@ -134,7 +134,6 @@ internal sealed class EmbeddingService(
         indexed < required || Volatile.Read(ref requested) != Volatile.Read(ref completed)
             ? $"Vector index is incomplete ({indexed}/{required} anchors)." : null);
     public string? CurrentFingerprint => catalog.Find(modelId) is { } definition ? Fingerprint(definition) : null;
-    public bool IsGranite => modelId == DefaultModel;
     public bool Accepts(string fingerprint) => catalog.List().Any(item =>
         item.Definition.Role == "embedding" && Fingerprint(item.Definition) == fingerprint);
 

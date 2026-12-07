@@ -17,7 +17,10 @@ internal sealed record SearchRequest(
 
 internal sealed record SearchResponse(
     string RequestedMode, string EffectiveMode, string IndexVersion, string? Warning,
-    AnswerResult Answer, IReadOnlyList<CitedHit> Sources, SearchTiming Timing);
+    AnswerResult Answer, IReadOnlyList<CitedHit> Sources, SearchTiming Timing)
+{
+    public string? RankingProfile => EffectiveMode == "hybrid" ? HybridRanking.Profile : null;
+}
 internal sealed record CitedHit(string Citation, SearchHit Hit);
 internal sealed record AnswerResult(string Kind, string Text, IReadOnlyList<string> Citations, bool Abstained);
 internal sealed record SearchTiming(double Bm25Ms, double EmbeddingMs, double VectorMs, double AnswerMs, double TotalMs);
